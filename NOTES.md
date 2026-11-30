@@ -4,6 +4,17 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-11-30: New course, Machine Learning (DSCI 408/508)
+
+- Added `courses/machine-learning/`, served at `/machine-learning/` and listed last in `site.json`.
+- 15 weeks, 55 lessons, 55 slide decks, and 8 lab pages, drafted from the DSCI 408 lesson and lab
+  notebooks. Each week pairs theory lessons with an "In code" lesson. Settings: `lessonNumbers`,
+  `math`, `sentenceCase`, six stages with the shared colors, no demos yet.
+- 22 figures in `content/images/ml-*.png`, made by `drafts/Figures/make_figures.py`.
+- Slide images use inline `style` on `<img>`, since course `style.css` does not reach decks.
+- Lab pages have no Colab links yet. `drafts/Draft Outline/01 - Course outline.md` lists the
+  editorial decisions and what is left to do.
+
 ## 2026-11-25: Applied AI W1 Lesson 6, shorter model and product section
 
 - The two subsections are now one of about 180 words. The slide says the model "might decide" to search.

@@ -9,6 +9,7 @@ Live site: https://drbeane.vercel.app/
 | Applied AI Essentials (COSC 300/500) | `/applied-ai/` | `courses/applied-ai/` |
 | Math for AI (MATH 309/509) | `/math-for-ai/` | `courses/math-for-ai/` |
 | AI, Ethics, and Society (COSC 443) | `/ai-ethics/` | `courses/ai-ethics/` |
+| Machine Learning (DSCI 408/508) | `/machine-learning/` | `courses/machine-learning/` |
 
 ## Layout
 

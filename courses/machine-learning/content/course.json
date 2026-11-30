@@ -1,0 +1,88 @@
+{
+  "title": "Machine Learning",
+  "code": "DSCI 408 and DSCI 508",
+  "school": "Maryville University",
+  "topicLabel": "Lesson",
+  "lessonNumbers": true,
+  "math": true,
+  "sentenceCase": true,
+  "description": "How machines learn from data: building, evaluating, and tuning supervised learning models in Python, from linear regression to convolutional neural networks.",
+  "stagesNote": "The weeks are grouped by the kind of model or skill they cover. Most weeks pair lessons on how a method works with a lesson that carries it out in code.",
+  "text": {
+    "lessons": "The full text for each lesson, grouped by week. Lessons whose titles begin with \"In code\" carry out the ideas from the week's other lessons in Python. Weeks with a lab end with the lab's page.",
+    "slides": "One deck per lesson. Use the arrow keys to move through a deck, press F for full screen, and press Esc to come back to this page.",
+    "resources": "Textbooks, documentation, and other references that go with each week. Everything listed is free to read online.",
+    "labKicker": "lab"
+  },
+  "stages": [
+    { "n": 1, "name": "Foundations" },
+    { "n": 2, "name": "Linear models and evaluation" },
+    { "n": 3, "name": "Preparing data" },
+    { "n": 4, "name": "Trees, tuning, and ensembles" },
+    { "n": 5, "name": "More models and regularization" },
+    { "n": 6, "name": "Neural networks" }
+  ],
+  "weeks": [
+    {
+      "n": 1, "stage": 1, "topic": "Introduction to machine learning",
+      "topics": ["What is machine learning?", "Types of machine learning", "Regression and classification", "In code: tools for machine learning"]
+    },
+    {
+      "n": 2, "stage": 1, "topic": "The supervised learning workflow", "assignment": "Lab 1",
+      "topics": ["Features, labels, and models", "Training and test sets", "In code: a first model with scikit-learn"]
+    },
+    {
+      "n": 3, "stage": 1, "topic": "Validating models",
+      "topics": ["Overfitting and generalization", "K-fold cross-validation", "In code: cross-validation"]
+    },
+    {
+      "n": 4, "stage": 2, "topic": "Linear regression", "assignment": "Lab 2",
+      "topics": ["Models, loss functions, and training", "Simple linear regression", "Multiple linear regression", "In code: linear regression"]
+    },
+    {
+      "n": 5, "stage": 2, "topic": "Logistic regression",
+      "topics": ["From scores to probabilities", "Training with negative log-likelihood", "Multiclass logistic regression", "In code: logistic regression"]
+    },
+    {
+      "n": 6, "stage": 2, "topic": "Evaluating classifiers", "assignment": "Lab 3",
+      "topics": ["Beyond accuracy: the confusion matrix", "Precision, recall, and F1", "ROC curves and thresholds", "In code: classification metrics"]
+    },
+    {
+      "n": 7, "stage": 3, "topic": "Preparing features",
+      "topics": ["Categorical features and one-hot encoding", "Feature scaling", "Missing values and imputation", "In code: encoding, scaling, and imputation"]
+    },
+    {
+      "n": 8, "stage": 3, "topic": "Pipelines", "assignment": "Lab 4",
+      "topics": ["Why pipelines? Leakage and reproducibility", "Pipelines and column transformers", "In code: building a full pipeline"]
+    },
+    {
+      "n": 9, "stage": 4, "topic": "Decision trees",
+      "topics": ["How decision trees make predictions", "Growing a tree with Gini impurity", "Tree hyperparameters and overfitting", "In code: decision trees"]
+    },
+    {
+      "n": 10, "stage": 4, "topic": "Hyperparameter tuning", "assignment": "Lab 5",
+      "topics": ["Hyperparameters and tuning", "Grid search and randomized search", "In code: grid and randomized search"]
+    },
+    {
+      "n": 11, "stage": 4, "topic": "Ensemble models",
+      "topics": ["Ensembles and voting", "Random forests", "Gradient boosted trees", "In code: random forests and boosting"]
+    },
+    {
+      "n": 12, "stage": 5, "topic": "Distance and margins", "assignment": "Lab 6",
+      "topics": ["K-nearest neighbors", "Support vector machines", "Kernels", "In code: KNN and SVMs"]
+    },
+    {
+      "n": 13, "stage": 5, "topic": "Regularization and automated tuning", "assignment": "Lab 7",
+      "topics": ["Polynomial features and model flexibility", "Ridge, lasso, and elastic net", "Automated tuning with Optuna", "In code: regularization and Optuna"]
+    },
+    {
+      "n": 14, "stage": 6, "topic": "Neural networks",
+      "topics": ["Artificial neurons and activation functions", "Neural network architecture", "Training neural networks", "In code: neural networks in PyTorch"]
+    },
+    {
+      "n": 15, "stage": 6, "topic": "Convolutional neural networks", "assignment": "Lab 8",
+      "topics": ["Images and convolutional filters", "CNN architecture", "In code: building a CNN in PyTorch"]
+    }
+  ],
+  "demos": []
+}
