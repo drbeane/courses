@@ -1,0 +1,19 @@
+## Books and tutorials for the whole course
+
+| Resource | Type | Goes with |
+|---|---|---|
+| [Python Crash Course, 3rd edition, by Eric Matthes](https://nostarch.com/python-crash-course-3rd-edition) | Textbook (not free) | Weeks 1–8 |
+| [The Python Tutorial](https://docs.python.org/3/tutorial/) | Free tutorial | Weeks 1–8 |
+| [Pro Git, by Scott Chacon and Ben Straub](https://git-scm.com/book/en/v2) | Free book | Weeks 1 and 7 |
+
+## Week 1: Getting started
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapters 1 and 2 | Textbook | [Lesson 1](/lessons/w01-t1/) and [Lesson 2](/lessons/w01-t2/) |
+| [GitHub Codespaces documentation](https://docs.github.com/en/codespaces) | Documentation | [Lesson 1: Programs, Python, and your workspace](/lessons/w01-t1/) |
+| [PEP 8: Style Guide for Python Code](https://peps.python.org/pep-0008/) | Reference | [Lesson 2: Values, variables, and types](/lessons/w01-t2/) |
+| [The Python Tutorial: An Informal Introduction to Python](https://docs.python.org/3/tutorial/introduction.html) | Free tutorial | [Lesson 2: Values, variables, and types](/lessons/w01-t2/) |
+| [Formatted string literals (f-strings)](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) | Free tutorial | [Lesson 3: Input and output](/lessons/w01-t3/) |
+| [Pro Git, Chapter 2: Git Basics](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) | Free book | [Lesson 4: Habit: saving your work with git](/lessons/w01-t4/) |
+| [Ruff documentation](https://docs.astral.sh/ruff/) | Documentation | [Lesson 1](/lessons/w01-t1/), optional |

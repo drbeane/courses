@@ -4,6 +4,15 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-02: New course, Introduction to Programming in Python (draft)
+
+- Added `courses/intro-python/`, served at `/intro-python/` and listed last in `site.json`.
+- 8 weeks, each pairing Python with one software engineering habit ("Habit: ..." lessons) and a lab.
+  Week 1 is written: 4 lessons and the Lab 1 page. Weeks 2 to 8 are titles only. No slides yet.
+- Students work in GitHub Codespaces. Exercises put sample solutions in `:::solution` callouts.
+- `drafts/Draft Outline/01 - Course outline.md` lists the decisions to check and what is left to do.
+- No `engine/` changes.
+
 ## 2026-12-02: Applied AI demo, Attention Explorer
 
 - New demo at `/demos/attention/` (Week 1, tagged "new"), listed after the Next-Token Sampler. Three pairs

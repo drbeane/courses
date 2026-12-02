@@ -1,0 +1,56 @@
+{
+  "title": "Introduction to Programming in Python",
+  "school": "Maryville University",
+  "topicLabel": "Lesson",
+  "lessonNumbers": true,
+  "sentenceCase": true,
+  "description": "A first course in programming, in Python. Over eight weeks you will learn to write programs that make decisions, repeat work, and organize data, and you will build the habits working programmers rely on: version control, reading errors, debugging, and testing.",
+  "stagesNote": "Each week teaches a part of the Python language and one working habit. The habit lessons have titles that begin with \"Habit\", and every lab puts that week's habit to use.",
+  "text": {
+    "lessons": "The full text for each lesson, grouped by week. Lessons whose titles begin with \"Habit\" cover a working practice such as version control, debugging, or testing. Each week ends with its lab's page.",
+    "slides": "One deck per lesson. Use the arrow keys to move through a deck, press F for full screen, and press Esc to come back to this page.",
+    "resources": "The textbook chapters, free tutorials, and documentation that go with each week.",
+    "labKicker": "lab"
+  },
+  "stages": [
+    { "n": 1, "name": "Getting started" },
+    { "n": 2, "name": "Control flow" },
+    { "n": 3, "name": "Functions and data" },
+    { "n": 4, "name": "Building larger programs" }
+  ],
+  "weeks": [
+    {
+      "n": 1, "stage": 1, "topic": "Getting started", "assignment": "Lab 1",
+      "topics": ["Programs, Python, and your workspace", "Values, variables, and types", "Input and output", "Habit: saving your work with git"]
+    },
+    {
+      "n": 2, "stage": 2, "topic": "Making decisions", "assignment": "Lab 2",
+      "topics": ["Booleans and comparisons", "if, elif, and else", "Combining conditions", "Habit: reading a traceback"]
+    },
+    {
+      "n": 3, "stage": 2, "topic": "Repeating with loops", "assignment": "Lab 3",
+      "topics": ["while loops", "for loops and range", "Loop patterns: counting, totals, and searching", "Habit: stepping through code with the debugger"]
+    },
+    {
+      "n": 4, "stage": 3, "topic": "Functions", "assignment": "Lab 4",
+      "topics": ["Defining and calling functions", "Parameters and return values", "Docstrings and scope", "Habit: checking your work with assert"]
+    },
+    {
+      "n": 5, "stage": 3, "topic": "Lists and strings", "assignment": "Lab 5",
+      "topics": ["Lists", "Looping over lists", "Working with strings", "Habit: your first pytest file"]
+    },
+    {
+      "n": 6, "stage": 3, "topic": "Dictionaries and files", "assignment": "Lab 6",
+      "topics": ["Dictionaries", "Reading and writing files", "Habit: writing the test first"]
+    },
+    {
+      "n": 7, "stage": 4, "topic": "Errors and modules", "assignment": "Lab 7",
+      "topics": ["Handling errors with try and except", "Modules and imports", "Habit: running tests automatically with GitHub Actions", "Habit: peer code review"]
+    },
+    {
+      "n": 8, "stage": 4, "topic": "Classes", "assignment": "Lab 8",
+      "topics": ["Classes and objects", "Attributes, methods, and __init__", "Habit: testing methods"]
+    }
+  ],
+  "demos": []
+}
