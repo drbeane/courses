@@ -52,6 +52,7 @@
   "demos": [
     { "slug": "tokenizer", "name": "Tokenizer Explorer", "weeks": [1], "lessons": ["w01-t3"], "about": "Split any text with the real tokenizers from OpenAI, Meta, and Google, and compare how many tokens each one uses." },
     { "slug": "next-token-sampler", "name": "Next-Token Sampler", "weeks": [1], "about": "Watch a model pick one token at a time, and see why the same prompt gives different answers on different runs." },
+    { "slug": "attention", "name": "Attention Explorer", "weeks": [1], "tag": "new", "about": "Click a word and see which earlier words it pays attention to, and how that context changes what the word means." },
     { "slug": "context-window", "name": "Context Window Budget", "weeks": [2, 9], "about": "Fill a context window with instructions, files, and conversation, and see what gets crowded out." },
     { "slug": "prompt-injection", "name": "Prompt Injection Sandbox", "weeks": [8], "about": "Hide instructions in a document and see when an agent follows them and which safeguards stop it." },
     { "slug": "tool-use-tracer", "name": "Tool-Use Tracer", "weeks": [11], "about": "Step through one tool call, from the model's request to the program's reply and back." },

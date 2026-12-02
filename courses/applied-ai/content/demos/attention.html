@@ -1,0 +1,298 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+.dx{
+  --f-display:var(--display); --f-body:var(--display);
+  --f-mono:"IBM Plex Mono", ui-monospace, Consolas, monospace;
+  --bg:var(--wash); --line:var(--rule); --panel:var(--paper); --accent:var(--c);
+  --accent-soft:color-mix(in srgb,var(--c) 11%,#fff);
+  color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;
+}
+.dx .wrap{display:grid;gap:20px}
+.dx [hidden]{display:none!important}
+.dx h2{font-family:var(--f-display);font-weight:600;font-size:19px;margin:0;text-wrap:balance}
+.dx .lede{margin:0;max-width:52rem;font:400 1.15rem/1.5 var(--text);color:var(--ink)}
+.dx .panel{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;padding:18px;display:grid;gap:14px;min-width:0}
+.dx .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:start}
+@media (max-width:1000px){.dx .grid{grid-template-columns:1fr}}
+.dx .fine{margin:0;font-size:12.5px;color:var(--muted);max-width:80ch}
+.dx p.note{margin:0;font-size:14px;color:var(--muted);max-width:70ch}
+.dx button{font:inherit;font-size:14px;border-radius:7px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:6px 11px;cursor:pointer}
+.dx button:hover{border-color:var(--accent)}
+.dx button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* sentence picker */
+.dx .pairs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.dx .pair{border:1px solid var(--line);border-radius:8px;padding:8px 10px;display:grid;gap:6px}
+.dx .pair h3{margin:0;font-family:var(--f-mono);font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.dx .pair .row{display:flex;flex-wrap:wrap;gap:6px}
+.dx button.chip{font-size:13px;padding:3px 10px;border-radius:999px}
+.dx button.chip[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* sentence */
+.dx .sentence{display:flex;flex-wrap:wrap;gap:12px 6px;padding:14px 12px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.dx .tk{display:grid;justify-items:center;gap:3px}
+.dx .tk button{font-family:var(--f-mono);font-size:15px;padding:5px 9px;border-radius:6px;background:var(--panel);border-color:var(--line)}
+.dx .tk button.tracked{text-decoration:underline dotted;text-underline-offset:4px}
+.dx .tk button.focus{outline:2px solid var(--ink);outline-offset:1px;font-weight:600}
+.dx .tk .pct{font-family:var(--f-mono);font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;min-height:1.3em}
+.dx .tk.later button{opacity:.38;border-style:dashed}
+.dx .tk.later .pct{opacity:.6}
+.dx .keyline{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted)}
+.dx .sw{display:inline-block;width:12px;height:10px;border-radius:2px;vertical-align:middle;margin-right:5px;border:1px solid var(--line)}
+
+/* tags and score table */
+.dx .tag{display:inline-block;font-family:var(--f-mono);font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin:1px 3px 1px 0;color:var(--muted);white-space:nowrap}
+.dx .tag.hit{border-color:var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:500}
+.dx .seek{font-size:14px}
+.dx .tablewrap{overflow-x:auto}
+.dx table{border-collapse:collapse;width:100%;font-size:14px}
+.dx th,.dx td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+.dx th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.dx td.w{font-family:var(--f-mono);white-space:nowrap}
+.dx td.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.dx td small{display:block;color:var(--muted);font-size:11.5px;white-space:normal}
+.dx .share{display:grid;grid-template-columns:1fr 3rem;gap:8px;align-items:center;min-width:100px}
+.dx .share .track{height:12px;background:var(--bg);border-radius:3px;position:relative}
+.dx .share .fill{position:absolute;inset:0 auto 0 0;background:var(--accent);border-radius:3px;transition:width .25s}
+.dx .share span{font-family:var(--f-mono);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.dx .share .fill,.dx .meter i{transition:none}}
+.dx ol.steps{margin:0;padding-left:20px;display:grid;gap:4px;font-size:14px;max-width:70ch}
+
+/* meaning meter */
+.dx .ask{font-weight:600;margin:0}
+.dx .meter{position:relative;height:46px;margin:4px 8px 0}
+.dx .meter .line{position:absolute;left:0;right:0;top:20px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--bg),var(--line),var(--bg));border:1px solid var(--line)}
+.dx .meter .mid{position:absolute;left:50%;top:14px;width:1px;height:18px;background:var(--line)}
+.dx .meter i{position:absolute;top:13px;width:18px;height:18px;margin-left:-9px;border-radius:50%;transition:left .35s}
+.dx .meter i.alone{border:2px dashed var(--muted);background:var(--panel)}
+.dx .meter i.ctx{background:var(--accent);border:2px solid var(--panel);box-shadow:0 0 0 1px var(--accent)}
+.dx .meter .move{position:absolute;top:22px;height:2px;background:var(--accent);transition:left .35s,width .35s}
+.dx .poles{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:600}
+.dx .poles span:last-child{text-align:right}
+.dx .verdict{margin:0;font-size:15px}
+.dx .verdict b{color:var(--accent)}
+.dx ul.from{margin:0;padding-left:18px;font-size:14px;display:grid;gap:2px}
+
+/* heatmap */
+.dx .hm{border-collapse:separate;border-spacing:2px;width:auto;font-size:12px}
+.dx .hm th,.dx .hm td{border:0;padding:0}
+.dx .hm thead th{font-family:var(--f-mono);font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink);font-size:12px;height:76px;vertical-align:bottom;text-align:left}
+.dx .hm thead th span{display:inline-block;writing-mode:vertical-rl;transform:rotate(180deg);padding-bottom:4px;white-space:nowrap}
+.dx .hm tbody th{padding-right:6px;text-align:right}
+.dx .hm tbody th button{font-family:var(--f-mono);font-size:12px;padding:2px 6px;border-radius:4px;border-color:transparent;background:none;text-transform:none;letter-spacing:0;font-weight:400}
+.dx .hm tbody th button:hover{border-color:var(--accent)}
+.dx .hm tr.focus th button{border-color:var(--ink);font-weight:600}
+.dx .hm td{width:36px;height:28px;text-align:center;font-family:var(--f-mono);font-size:11px;font-variant-numeric:tabular-nums;border-radius:3px}
+.dx .hm td.fut{background:repeating-linear-gradient(135deg,var(--bg),var(--bg) 4px,transparent 4px,transparent 8px)}
+.dx .hm tr.focus td:not(.fut){box-shadow:inset 0 0 0 1px var(--ink)}
+
+.dx .notice{display:grid;gap:8px}
+.dx .notice ol{margin:0;padding-left:20px;display:grid;gap:6px;max-width:75ch}
+</style>
+<div class="wrap">
+  <p class="lede">When a language model reads a word, it decides how much to look at each earlier word in the text. This step is called attention, and it is how a word picks up meaning from its context. Pick a sentence, click a word, and see which earlier words it pays attention to and how that changes what the word means.</p>
+
+  <section class="panel" aria-labelledby="h-pick">
+    <h2 id="h-pick">Choose a Sentence</h2>
+    <p class="note">Each pair of sentences uses the same ambiguous word in two different contexts. Switch between the two and watch how the word's attention and meaning change.</p>
+    <div class="pairs" id="pairs"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="h-sent">
+    <h2 id="h-sent">Click a Word</h2>
+    <div class="sentence" id="sentence"></div>
+    <div class="keyline">
+      <span><i class="sw" style="background:var(--accent)"></i>Darker means a larger share of attention</span>
+      <span><i class="sw" style="background:var(--bg);border-style:dashed"></i>Later word, which the model cannot see yet</span>
+      <span><u style="text-decoration-style:dotted">Dotted underline</u> marks a word whose meaning depends on context</span>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="panel" aria-labelledby="h-score">
+      <h2 id="h-score">How Much Attention Each Word Gets</h2>
+      <p class="seek" id="seek"></p>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Earlier word</th><th>What it offers</th><th style="text-align:right">Match</th><th>Share of attention</th></tr></thead>
+        <tbody id="scores"></tbody>
+      </table></div>
+      <ol class="steps">
+        <li>Every word has a list of what it is looking for (called its <em>query</em>) and a list of what it offers (called its <em>key</em>).</li>
+        <li>The focus word compares what it is looking for with what each earlier word offers. The more they overlap, the higher the match score.</li>
+        <li>The match scores are turned into shares that add up to 100%. A higher score gets a much larger share.</li>
+      </ol>
+    </section>
+
+    <section class="panel" aria-labelledby="h-mean" aria-live="polite">
+      <h2 id="h-mean">What the Word Means Now</h2>
+      <div id="meaning"></div>
+    </section>
+  </div>
+
+  <section class="panel" aria-labelledby="h-all">
+    <h2 id="h-all">Every Word at Once</h2>
+    <p class="note">The model runs the same step for every word in the sentence at the same time. Each row shows how one word splits its attention across the words up to and including itself. The striped cells are later words, which no word can look at. Click a row to focus on that word.</p>
+    <div class="tablewrap"><table class="hm" id="heat"></table></div>
+  </section>
+
+  <section class="panel notice" aria-labelledby="h-notice">
+    <h2 id="h-notice">What to Notice</h2>
+    <p class="note" style="color:var(--ink)">The points below start with the main idea and then turn to how real models differ from this one.</p>
+    <ol>
+      <li>The word "bank" starts out the same in both of its sentences. It ends up with a different meaning because it pays most of its attention to "fishing" in one sentence and to "paycheck" in the other.</li>
+      <li>A word that is looking for something specific, such as "bank", puts most of its attention on one or two words. A word that is looking for nothing in particular, such as "the", spreads its attention evenly. Words such as "the" and "on" offer little that other words look for, so they rarely get a large share.</li>
+      <li>A word can only look back. In the "it" sentences, "it" splits its attention between "animal" and "street", because the word that settles the question ("tired" or "wide") has not appeared yet. The question is settled a few words later, when "tired" or "wide" looks back.</li>
+      <li>Real models work the same way in broad terms, but on a much larger scale. They learn what each word looks for and offers during training rather than having it written by hand, and those lists are thousands of numbers long rather than a few readable labels. They also run dozens of attention steps side by side and stack them in many layers, so each word gathers context many times over before the model predicts the next token.</li>
+    </ol>
+  </section>
+</div>
+<script>
+// A word is [text, offers (key), looks for (query), meaning value, question if tracked].
+// Meaning values sit on the sentence's axis from -1 (first sense) to +1 (second sense).
+const W = (t, k={}, q={}, v=0, ask=null) => ({t, k, q, v, ask});
+const ANIMAL_STREET = ["the animal", "the street"];
+const SETS = [
+  {pair:"bank", id:"bankA", label:"Fishing", poles:["the side of a river","a place that holds money"], words:[
+    W("After"), W("fishing",{water:3},{person:1},-1), W("all"), W("morning",{time:2}), W(","),
+    W("he",{person:3,living:1}), W("rested",{action:1},{person:1}), W("on"), W("the"),
+    W("bank",{thing:1},{water:1,money:1},0,"Which kind of bank?")]},
+  {pair:"bank", id:"bankB", label:"Paycheck", poles:["the side of a river","a place that holds money"], words:[
+    W("After"), W("cashing",{money:2,action:1},{person:1},1), W("his",{person:1}), W("paycheck",{money:3},{person:1},1), W(","),
+    W("he",{person:3,living:1}), W("walked",{action:1},{person:1}), W("into"), W("the"),
+    W("bank",{thing:1},{water:1,money:1},0,"Which kind of bank?")]},
+  {pair:"bat", id:"batA", label:"Cave", poles:["a flying animal","a baseball bat"], words:[
+    W("Deep",{place:1}), W("inside",{place:1}), W("the"), W("dark",{wildlife:1},{place:1},-0.5), W("cave",{wildlife:3,place:2},{},-1), W(","),
+    W("she",{person:3,living:1}), W("saw",{action:1},{person:1}), W("a"),
+    W("bat",{thing:1},{wildlife:1,sports:1},0,"Which kind of bat?")]},
+  {pair:"bat", id:"batB", label:"Baseball", poles:["a flying animal","a baseball bat"], words:[
+    W("At"), W("the"), W("baseball",{sports:3},{},1), W("game",{sports:2},{sports:1},0.7), W(","),
+    W("she",{person:3,living:1}), W("swung",{action:1,sports:1},{person:1},0.8), W("a"),
+    W("bat",{thing:1},{wildlife:1,sports:1},0,"Which kind of bat?")]},
+  {pair:"it", id:"itA", label:"Too tired", poles:ANIMAL_STREET, words:[
+    W("The"), W("animal",{living:2,thing:2},{},-1), W("didn't",{},{living:1}), W("cross",{action:1},{living:1,place:1}),
+    W("the"), W("street",{place:2,thing:2},{},1), W("because"),
+    W("it",{thing:1},{thing:1.5},0,"What does “it” refer to?"), W("was"), W("too"),
+    W("tired",{},{living:1.5,thing:0.5},0,"What is too tired?")]},
+  {pair:"it", id:"itB", label:"Too wide", poles:ANIMAL_STREET, words:[
+    W("The"), W("animal",{living:2,thing:2},{},-1), W("didn't",{},{living:1}), W("cross",{action:1},{living:1,place:1}),
+    W("the"), W("street",{place:2,thing:2},{},1), W("because"),
+    W("it",{thing:1},{thing:1.5},0,"What does “it” refer to?"), W("was"), W("too"),
+    W("wide",{},{place:1.5,thing:0.5},0,"What is too wide?")]},
+];
+const PAIRS = {bank:"The word “bank”", bat:"The word “bat”", it:"The word “it”"};
+
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const q = s => `“${esc(s)}”`;
+let set = SETS[0], focus = 0;
+
+function lastTracked(s){ for (let i = s.words.length-1; i >= 0; i--) if (s.words[i].ask) return i; return s.words.length-1; }
+
+// Match score of word i looking at word j: sum over labels of (looks for) x (offers).
+function match(s, i, j){
+  const qv = s.words[i].q, kv = s.words[j].k; let sc = 0; const parts = [];
+  for (const f in qv) if (kv[f]) { sc += qv[f]*kv[f]; parts.push(`${f} ${qv[f]}×${kv[f]}`); }
+  return {sc, parts};
+}
+// Shares of attention for word i over words 0..i (softmax of the match scores).
+function shares(s, i){
+  const sc = []; for (let j = 0; j <= i; j++) sc.push(match(s,i,j).sc);
+  const ex = sc.map(x => Math.exp(x)), tot = ex.reduce((a,b)=>a+b,0);
+  return ex.map(e => e/tot);
+}
+const pct = v => Math.round(v*100) + "%";
+const tint = v => `color-mix(in srgb, var(--c) ${Math.round(Math.min(1, v*1.4)*85)}%, var(--paper))`;
+const inkOn = v => v > 0.45 ? "var(--paper)" : "var(--ink)";
+
+function renderPairs(){
+  const groups = [...new Set(SETS.map(s=>s.pair))];
+  $("pairs").innerHTML = groups.map(g => `<div class="pair"><h3>${PAIRS[g]}</h3><div class="row">${
+    SETS.filter(s=>s.pair===g).map(s=>`<button class="chip" data-id="${s.id}" aria-pressed="${s===set}">${esc(s.label)}</button>`).join("")
+  }</div></div>`).join("");
+  $("pairs").querySelectorAll("button").forEach(b => b.onclick = () => {
+    set = SETS.find(s => s.id === b.dataset.id); focus = lastTracked(set); render();
+  });
+}
+
+function renderSentence(){
+  const sh = shares(set, focus);
+  $("sentence").innerHTML = set.words.map((w,j) => {
+    const later = j > focus, v = later ? 0 : sh[j];
+    const style = later ? "" : `background:${tint(v)};color:${inkOn(v)}`;
+    return `<span class="tk ${later?"later":""}"><button data-j="${j}" class="${w.ask?"tracked":""} ${j===focus?"focus":""}" style="${style}" aria-pressed="${j===focus}" aria-label="${esc(w.t)}${later?", later word":`, ${pct(v)} of attention`}">${esc(w.t)}</button><span class="pct">${later ? "" : pct(v)}</span></span>`;
+  }).join("");
+  $("sentence").querySelectorAll("button").forEach(b => b.onclick = () => { focus = +b.dataset.j; render(); });
+}
+
+function tags(obj, hit){
+  const ks = Object.keys(obj);
+  if (!ks.length) return `<span class="tag">nothing in particular</span>`;
+  return ks.map(f => `<span class="tag ${hit && hit[f] ? "hit" : ""}">${f} ${obj[f]}</span>`).join("");
+}
+
+function renderScores(){
+  const w = set.words[focus], sh = shares(set, focus);
+  $("h-score").textContent = `How Much Attention “${w.t}” Gives Each Word`;
+  $("seek").innerHTML = Object.keys(w.q).length
+    ? `${q(w.t)} is looking for ${tags(w.q)}`
+    : `${q(w.t)} is not looking for anything in particular, so every word it can see gets an equal share.`;
+  const rows = [];
+  for (let j = 0; j <= focus; j++){
+    const m = match(set, focus, j), o = set.words[j];
+    rows.push(`<tr><td class="w">${esc(o.t)}${j===focus?` <small>(itself)</small>`:""}</td><td>${tags(o.k, w.q)}</td>
+      <td class="num">${m.sc ? +m.sc.toFixed(1) : 0}${m.parts.length?`<small>${m.parts.join(" + ")}</small>`:""}</td>
+      <td><div class="share"><div class="track"><div class="fill" style="width:${(sh[j]*100).toFixed(1)}%"></div></div><span>${pct(sh[j])}</span></div></td></tr>`);
+  }
+  if (focus < set.words.length-1)
+    rows.push(`<tr><td colspan="4" class="fine">The ${set.words.length-1-focus} words after ${q(w.t)} get no share, because the model has not read them yet.</td></tr>`);
+  $("scores").innerHTML = rows.join("");
+}
+
+function renderMeaning(){
+  const w = set.words[focus];
+  if (!w.ask){
+    const tr = set.words.filter(x=>x.ask).map(x=>q(x.t));
+    $("meaning").innerHTML = `<p class="note">Every word gathers context this way, but in this demo only the underlined ${tr.length>1?"words":"word"} (${tr.join(" and ")}) ${tr.length>1?"have":"has"} a meaning that context can change. Click ${tr.length>1?"one of them":"it"} to see its meaning shift.</p>`;
+    return;
+  }
+  const sh = shares(set, focus);
+  let after = 0; const from = [];
+  for (let j = 0; j <= focus; j++){
+    const v = set.words[j].v; after += sh[j]*v;
+    if (v && sh[j] >= 0.005) from.push({t:set.words[j].t, s:sh[j], v});
+  }
+  from.sort((a,b)=>b.s-a.s);
+  const P = set.poles, a = Math.abs(after), side = after < 0 ? P[0] : P[1];
+  const verdict = a < 0.2 ? `Still undecided between <b>${P[0]}</b> and <b>${P[1]}</b>.`
+    : a < 0.5 ? `Leaning toward <b>${side}</b>.` : `Settled on <b>${side}</b>.`;
+  const x = v => ((v+1)/2*100).toFixed(1) + "%";
+  const lo = Math.min(w.v, after), hi = Math.max(w.v, after);
+  $("meaning").innerHTML = `
+    <p class="ask">${esc(w.ask)}</p>
+    <div class="poles"><span>${P[0]}</span><span>${P[1]}</span></div>
+    <div class="meter" aria-hidden="true"><span class="line"></span><span class="mid"></span>
+      <span class="move" style="left:${x(lo)};width:${((hi-lo)/2*100).toFixed(1)}%"></span>
+      <i class="alone" style="left:${x(w.v)}"></i><i class="ctx" style="left:${x(after)}"></i></div>
+    <div class="keyline"><span><i class="sw" style="border:2px dashed var(--muted);border-radius:50%"></i>The word on its own</span>
+      <span><i class="sw" style="background:var(--accent);border-radius:50%"></i>After attention</span></div>
+    <p class="verdict">${verdict}</p>
+    <p class="note">On its own, ${q(w.t)} sits in the middle. Its new meaning is a blend of the meanings of the words it pays attention to, weighted by their shares.${from.length ? " The words that pull it toward one side are listed below." : " None of the words it can see carries a clue yet."}</p>
+    ${from.length ? `<ul class="from">${from.map(f=>`<li>${q(f.t)} gets ${pct(f.s)} of the attention and points toward ${f.v<0?P[0]:P[1]}.</li>`).join("")}</ul>` : ""}`;
+}
+
+function renderHeat(){
+  const ws = set.words;
+  const head = `<thead><tr><th></th>${ws.map(w=>`<th scope="col"><span>${esc(w.t)}</span></th>`).join("")}</tr></thead>`;
+  const body = ws.map((w,i) => {
+    const sh = shares(set, i);
+    return `<tr class="${i===focus?"focus":""}"><th scope="row"><button data-i="${i}">${esc(w.t)}</button></th>${ws.map((_,j) => j > i
+      ? `<td class="fut" aria-label="cannot see"></td>`
+      : `<td style="background:${tint(sh[j])};color:${inkOn(sh[j])}" title="${esc(w.t)} → ${esc(ws[j].t)}: ${pct(sh[j])}">${Math.round(sh[j]*100)}</td>`).join("")}</tr>`;
+  }).join("");
+  $("heat").innerHTML = head + `<tbody>${body}</tbody>`;
+  $("heat").querySelectorAll("tbody button").forEach(b => b.onclick = () => { focus = +b.dataset.i; render(); });
+}
+
+function render(){ renderPairs(); renderSentence(); renderScores(); renderMeaning(); renderHeat(); }
+focus = lastTracked(set); render();
+</script>

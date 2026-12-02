@@ -4,6 +4,13 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-02: Applied AI demo, Attention Explorer
+
+- New demo at `/demos/attention/` (Week 1, tagged "new"), listed after the Next-Token Sampler. Three pairs
+  of sentences ("bank", "bat", "it") show how a word splits its attention over earlier words, how the
+  match scores become shares, and how an ambiguous word's meaning shifts. Queries, keys and meaning
+  values are hand-set labels, not learned. Not linked from a lesson yet.
+
 ## 2026-12-02: Applied AI Tokenizer Explorer shows real tokenizers
 
 - New "Real Tokenizers" section in `demos/tokenizer.html`: GPT-2, GPT-4 (cl100k), GPT-4o (o200k), Llama 3 and Gemma. Each is loaded only when the student selects it, then run in the browser.
