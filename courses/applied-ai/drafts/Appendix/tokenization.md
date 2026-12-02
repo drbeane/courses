@@ -46,7 +46,7 @@ Because of this, token counts are not directly comparable between vendors. A pri
 
 ## Try It
 
-The [Tokenizer Explorer](/demos/tokenizer/) demo splits any text you type using three small, made-up tokenizers, and steps through how one of them chooses its pieces. It can also show how the tokenizers from real models, including GPT-2, GPT-4, GPT-4o, Llama 3, and Gemma, split the same text. The three made-up tokenizers are simplified teaching models and do not match any real vendor's. Try the same sentence in each, then try a rare word, a number, and a sentence in another language.
+The [Tokenizer Explorer](/demos/tokenizer/) demo splits any text you type using the tokenizers from real models, including GPT-2, GPT-4, GPT-4o, Llama 3, and Gemma, so that you can compare how each one divides the same text. Try the same sentence in each, then try a rare word, a number, and a sentence in another language.
 
 ## Further Reading
 

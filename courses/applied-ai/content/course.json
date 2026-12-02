@@ -50,7 +50,7 @@
     { "slug": "history-of-ai", "name": "The History of AI", "about": "From the first ideas about thinking machines to today's large language models: the main approaches, the booms and winters, and the breakthroughs behind modern AI." }
   ],
   "demos": [
-    { "slug": "tokenizer", "name": "Tokenizer Explorer", "weeks": [1], "lessons": ["w01-t3"], "about": "Split any text with three small tokenizers, compare the result with real tokenizers from OpenAI, Meta, and Google, and step through how one of the small ones chooses its pieces." },
+    { "slug": "tokenizer", "name": "Tokenizer Explorer", "weeks": [1], "lessons": ["w01-t3"], "about": "Split any text with the real tokenizers from OpenAI, Meta, and Google, and compare how many tokens each one uses." },
     { "slug": "next-token-sampler", "name": "Next-Token Sampler", "weeks": [1], "about": "Watch a model pick one token at a time, and see why the same prompt gives different answers on different runs." },
     { "slug": "context-window", "name": "Context Window Budget", "weeks": [2, 9], "about": "Fill a context window with instructions, files, and conversation, and see what gets crowded out." },
     { "slug": "prompt-injection", "name": "Prompt Injection Sandbox", "weeks": [8], "about": "Hide instructions in a document and see when an agent follows them and which safeguards stop it." },
