@@ -38,9 +38,21 @@
 .dx .stepbox .rest{white-space:pre-wrap}
 .dx .fine{margin:0;font-size:12.5px;color:var(--muted);max-width:80ch}
 .dx ol.notice{margin:0;padding-left:20px;display:grid;gap:6px;max-width:75ch}
+.dx .intro{margin:0;max-width:75ch}
+.dx .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.dx .opt{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer}
+.dx .opt:hover,.dx .opt:has(input:checked){border-color:var(--accent)}
+.dx .opt:has(input:checked){background:var(--accent-soft)}
+.dx .opt:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+.dx .opt input{grid-row:1 / span 2;margin:3px 0 0;accent-color:var(--accent)}
+.dx .opt b{font-size:14.5px}
+.dx .opt span{font-size:12.5px;color:var(--muted)}
+.dx .state{font-size:13px;color:var(--muted)}
+.dx .state.err{color:#a4262c}
+.dx .t.bad{background:repeating-linear-gradient(135deg,#eee,#eee 4px,#e1e1e1 4px,#e1e1e1 8px)}
 </style>
 <div class="wrap">
-  <p class="lede">A tokenizer cuts text into pieces taken from a fixed list, its vocabulary. Type some text and see how three small tokenizers split it. They split the same text differently, as different models do.</p>
+  <p class="lede">A tokenizer cuts text into pieces taken from a fixed list, its vocabulary. Type some text and see how three small teaching tokenizers split it. Then add tokenizers from real models, from OpenAI, Meta, and Google, and compare how each one splits the same text.</p>
 
   <section class="panel" aria-labelledby="h-in">
     <h2 id="h-in">Your Text</h2>
@@ -50,7 +62,7 @@
   </section>
 
   <section class="panel" aria-labelledby="h-res">
-    <h2 id="h-res">Three Ways to Split It</h2>
+    <h2 id="h-res">Three Teaching Tokenizers</h2>
     <div id="results" aria-live="polite"></div>
     <p class="fine">Each colored box is one token. A dot (·) marks a space at the front of a token. Real tokenizers usually attach the space to the word that follows it.</p>
   </section>
@@ -69,15 +81,25 @@
     <p class="fine">At each step the tokenizer looks at the text that is left and takes the longest piece from its vocabulary that matches the start. If nothing matches, it takes a single character.</p>
   </section>
 
+  <section class="panel" aria-labelledby="h-real">
+    <h2 id="h-real">Real Tokenizers</h2>
+    <p class="intro">These are the actual tokenizers from several well-known models. Each one is a file of tens of thousands to hundreds of thousands of pieces, which your browser downloads the first time you select it. The text you type never leaves your browser. Anthropic has not published the tokenizer for its current Claude models, so Claude is not on this list. To count tokens for Claude, use the <a href="https://platform.claude.com/docs/en/build-with-claude/token-counting" target="_blank" rel="noopener">token counting feature in the Claude API</a>.</p>
+    <div class="opts" id="realOpts" role="group" aria-label="Real tokenizers to compare"></div>
+    <div id="realResults" aria-live="polite"></div>
+  </section>
+
   <section class="panel" aria-labelledby="h-not">
     <h2 id="h-not">What to Notice</h2>
     <ol class="notice">
       <li>Common words are usually one token in the large vocabulary and several in the small one. The count changes with the tokenizer even though the text does not.</li>
       <li>Rare words, names, and typos break into many small pieces. Try "Supercalifragilistic" or a misspelled word.</li>
       <li>Numbers, code, and text in other languages usually take more tokens than plain English of the same length.</li>
+      <li>The real tokenizers with larger vocabularies tend to use fewer tokens for the same text, especially for text in other languages. Try the Japanese sample with GPT-2 and then with Gemma.</li>
+      <li>Some real tokenizers treat numbers differently. Gemma cuts every number into single digits, while the GPT-4 family cuts numbers into groups of up to three digits.</li>
+      <li>A gray box with the symbol � means that the token holds only part of a character. Characters such as emoji and many Japanese characters are stored as several bytes, and a tokenizer sometimes splits them between tokens.</li>
       <li>The model never sees the letters inside a token, only its ID. That is why questions about spelling and letter counts are hard for it.</li>
     </ol>
-    <p class="fine">These are teaching tokenizers with short hand-made vocabularies. Real tokenizers have tens of thousands to hundreds of thousands of pieces, and no real model will split text exactly as shown here.</p>
+    <p class="fine">The three teaching tokenizers have short hand-made vocabularies, so no real model will split text exactly as they do. The real tokenizers show how those models split text, but newer versions of a model may use a different tokenizer.</p>
   </section>
 </div>
 <script>
@@ -129,6 +151,7 @@
     ["Numbers", "In 2026 the price rose from 1234567 to 7654321 dollars."],
     ["Code", "def add(a, b):\n    return a + b"],
     ["Another language", "Bonjour tout le monde, comment allez-vous aujourd'hui?"],
+    ["Japanese", "日本語のテキストを分割します。 😀"],
     ["A typo", "Tokenizaton is hlepful for undrestanding models."],
   ];
   $("samples").innerHTML = SAMPLES.map((s, i) => `<button class="chip" data-i="${i}">${s[0]}</button>`).join("");
@@ -161,7 +184,89 @@
   $("btnAll").onclick = () => { pos = $("txt").value.length; renderStep(); };
   $("btnRestart").onclick = () => { pos = 0; renderStep(); };
 
-  function update() { pos = 0; renderResults(); renderStep(); }
+  // Real tokenizers. Each one is a tokenizer.json file from the Hugging Face Hub, loaded when the
+  // student selects it and run in the browser by the Hugging Face "tokenizers" library.
+  const LIB = "https://cdn.jsdelivr.net/npm/@huggingface/tokenizers@0.2.0/dist/tokenizers.min.mjs";
+  const hub = (repo, rev, file) => `https://huggingface.co/${repo}/resolve/${rev}/${file}`;
+  const REAL = [
+    { key: "gpt2", name: "GPT-2", by: "OpenAI, 2019", size: "50,000 pieces", mb: 2, kind: "bytes", repo: "Xenova/gpt2", rev: "bf2c7f02e0b826c60d03af341171bde20893da66",
+      note: "An older OpenAI tokenizer. Numbers, code, and text in other languages break into many small pieces." },
+    { key: "gpt4", name: "GPT-4", by: "OpenAI, 2023", size: "100,000 pieces", mb: 4, kind: "bytes", repo: "Xenova/gpt-4", rev: "1d9f1f1b1fae88c0e4df1dab0a397f8de6229075",
+      note: "The tokenizer used by GPT-4 and GPT-3.5 Turbo (called cl100k_base). Its vocabulary is about twice the size of the GPT-2 vocabulary." },
+    { key: "gpt4o", name: "GPT-4o", by: "OpenAI, 2024", size: "200,000 pieces", mb: 10, kind: "bytes", repo: "Xenova/gpt-4o", rev: "7956d98f2a83b2751a98ea7136fdf7fe6cf54e69",
+      note: "The tokenizer used by GPT-4o (called o200k_base). Its vocabulary is about twice the size of the GPT-4 vocabulary, which usually helps with languages other than English." },
+    { key: "llama3", name: "Llama 3", by: "Meta, 2024", size: "128,000 pieces", mb: 9, kind: "bytes", repo: "Xenova/llama3-tokenizer", rev: "72bff9ee09897a16b3b4b2b9995fecb0bfa7dbe6",
+      note: "The tokenizer for Meta's Llama 3 models. It uses the same method as the GPT-4 tokenizer, with a larger vocabulary built from Meta's own training text." },
+    { key: "gemma", name: "Gemma", by: "Google, 2024", size: "256,000 pieces", mb: 17, kind: "sp", repo: "Xenova/gemma-tokenizer", rev: "fbc8c39d11899b177f1fe8f1d25bd25fbee66fad",
+      note: "The tokenizer for Google's open Gemma models. It has the largest vocabulary here, cuts every number into single digits, and is the closest public relative of the tokenizer Google uses for Gemini." },
+  ];
+  const state = {}; // key -> { status: "idle" | "loading" | "ready" | "error", tok }
+  REAL.forEach((r) => { state[r.key] = { status: "idle", tok: null }; });
+  let libPromise = null;
+
+  $("realOpts").innerHTML = REAL.map((r) => `<label class="opt"><input type="checkbox" data-k="${r.key}"><b>${r.name}</b><span>${r.by} · ${r.size} · about ${r.mb} MB to load</span></label>`).join("");
+  $("realOpts").onchange = (e) => {
+    const k = e.target.dataset.k;
+    if (e.target.checked && state[k].status !== "ready" && state[k].status !== "loading") loadReal(k);
+    renderReal();
+  };
+
+  async function loadReal(k) {
+    const r = REAL.find((x) => x.key === k), s = state[k];
+    s.status = "loading"; renderReal();
+    try {
+      libPromise = libPromise || import(LIB);
+      const [{ Tokenizer }, json, cfg] = await Promise.all([
+        libPromise,
+        fetch(hub(r.repo, r.rev, "tokenizer.json")).then((x) => { if (!x.ok) throw new Error(x.status); return x.json(); }),
+        fetch(hub(r.repo, r.rev, "tokenizer_config.json")).then((x) => { if (!x.ok) throw new Error(x.status); return x.json(); }),
+      ]);
+      s.tok = new Tokenizer(json, cfg); s.status = "ready";
+    } catch (err) {
+      libPromise = null; s.status = "error";
+    }
+    renderReal();
+  }
+
+  // Byte-level tokenizers (GPT-2, GPT-4, GPT-4o, Llama 3) write each byte as a printable character.
+  // This table undoes that, so a token can be shown as the text it stands for.
+  const BYTE_OF = (() => {
+    const bs = []; for (let b = 33; b <= 126; b++) bs.push(b); for (let b = 161; b <= 172; b++) bs.push(b); for (let b = 174; b <= 255; b++) bs.push(b);
+    const cs = bs.slice(); let n = 0;
+    for (let b = 0; b < 256; b++) if (!bs.includes(b)) { bs.push(b); cs.push(256 + n++); }
+    const m = new Map(); cs.forEach((c, i) => m.set(String.fromCharCode(c), bs[i])); return m;
+  })();
+  const strict = new TextDecoder("utf-8", { fatal: true });
+  function readable(tok, kind) {
+    if (kind === "sp") {
+      const m = /^<0x([0-9A-F]{2})>$/.exec(tok);
+      if (m) { const b = parseInt(m[1], 16); return b < 128 ? { text: String.fromCharCode(b) } : { text: "�", partial: true }; }
+      return { text: tok.replace(/▁/g, " ") };
+    }
+    const bytes = [...tok].map((c) => BYTE_OF.get(c));
+    if (bytes.some((b) => b === undefined)) return { text: tok }; // a special token written out as text
+    try { return { text: strict.decode(new Uint8Array(bytes)) }; } catch (e) { return { text: "�", partial: true }; }
+  }
+  const realChips = (toks, kind) => toks.map((p, i) => {
+    const r = readable(p, kind);
+    return `<span class="t ${r.partial ? "bad" : "c" + (i % 5)}">${show(r.text)}</span>`;
+  }).join("");
+
+  function renderReal() {
+    const text = $("txt").value, words = (text.match(/\S+/g) || []).length;
+    const chosen = REAL.filter((r) => $("realOpts").querySelector(`[data-k="${r.key}"]`).checked);
+    $("realResults").innerHTML = chosen.length ? chosen.map((r) => {
+      const s = state[r.key];
+      if (s.status === "loading" || s.status === "idle") return `<div class="tk"><div class="tk-head"><b>${r.name}</b></div><p class="state">Loading the ${r.name} tokenizer (about ${r.mb} MB). This can take a few seconds.</p></div>`;
+      if (s.status === "error") return `<div class="tk"><div class="tk-head"><b>${r.name}</b></div><p class="state err">The ${r.name} tokenizer could not be loaded. Check your connection, then clear its box and select it again to retry.</p></div>`;
+      const toks = text ? s.tok.encode(text, { add_special_tokens: false }).tokens : [];
+      const per = words ? (toks.length / words).toFixed(1) : "0.0";
+      return `<div class="tk"><div class="tk-head"><b>${r.name}</b><span><strong>${toks.length}</strong> tokens · ${per} per word</span></div>
+        <p class="tk-note">${r.note}</p><div class="toks">${realChips(toks, r.kind) || '<span class="tk-note">Type some text above.</span>'}</div></div>`;
+    }).join("") : `<p class="state">Select one or more tokenizers above to see how each one splits your text.</p>`;
+  }
+
+  function update() { pos = 0; renderResults(); renderStep(); renderReal(); }
   $("txt").oninput = update;
   $("txt").value = SAMPLES[0][1];
   update();
