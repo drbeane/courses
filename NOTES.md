@@ -4,6 +4,15 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-02: Applied AI Tokenizer Explorer shows real tokenizers
+
+- New "Real Tokenizers" section in `demos/tokenizer.html`: GPT-2, GPT-4 (cl100k), GPT-4o (o200k), Llama 3 and Gemma. Each is loaded only when the student selects it, then run in the browser.
+- Source: the `tokenizer.json` files of the Xenova mirrors on the Hugging Face Hub, pinned to commit hashes, run by `@huggingface/tokenizers@0.2.0` from jsDelivr. The files are not in the repo. About 2, 4, 10, 9 and 17 MB.
+- Checked against the Rust `tokenizers` package (all five) and `js-tiktoken` (GPT-2, GPT-4, GPT-4o): identical token IDs on nine test strings. If a mirror disappears, repoint `repo` and `rev` in the `REAL` list.
+- Claude is not included because Anthropic has not published its tokenizer. The panel links to the Claude API token counting docs.
+- Also: "Three Ways to Split It" is now "Three Teaching Tokenizers", a Japanese sample, new "What to Notice" items, and updated text in the appendix page (`Try It`) and the demo's `about` line in `course.json`.
+- Only the Applied AI course changed. No `engine/` changes. Demos have no draft copy, so only `content/` was edited, and the appendix change is in both `drafts/` and `content/`.
+
 ## 2026-11-30: New course, Machine Learning (DSCI 408/508)
 
 - Added `courses/machine-learning/`, served at `/machine-learning/` and listed last in `site.json`.
