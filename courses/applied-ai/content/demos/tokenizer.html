@@ -26,9 +26,12 @@
 .dx .tk-head span strong{color:var(--ink);font-size:18px;font-variant-numeric:tabular-nums}
 .dx .tk-note{margin:0;color:var(--muted);font-size:13px}
 .dx .toks{line-height:2.2;word-break:break-word}
-.dx .t{display:inline-block;font-family:var(--f-mono);font-size:13.5px;border-radius:4px;padding:1px 4px;margin:0 2px 2px 0;white-space:pre}
+.dx .t{display:inline-block;font-family:var(--f-mono);font-size:13.5px;border:1px solid #999;border-radius:4px;padding:0 4px;margin:0 3px 3px 0;white-space:pre}
 .dx .t i{font-style:normal;color:var(--muted);opacity:.8}
-.dx .c0{background:#dbe7ff}.dx .c1{background:#ffe3c2}.dx .c2{background:#d8f0dd}.dx .c3{background:#f6d9ec}.dx .c4{background:#fff1b8}
+.dx .m-gpt2{background:#dbe7ff;border-color:#6f93d9}.dx .m-gpt4{background:#ffe3c2;border-color:#d99a4a}.dx .m-gpt4o{background:#d8f0dd;border-color:#5fb273}.dx .m-llama3{background:#f6d9ec;border-color:#cf7fb2}.dx .m-gemma{background:#fff1b8;border-color:#c9a92c}
+.dx .tk-head b::before{content:"";display:inline-block;width:11px;height:11px;margin-right:7px;border:1px solid #999;border-radius:3px;vertical-align:-1px}
+.dx .tk-head b.m-gpt2::before{background:#dbe7ff;border-color:#6f93d9}.dx .tk-head b.m-gpt4::before{background:#ffe3c2;border-color:#d99a4a}.dx .tk-head b.m-gpt4o::before{background:#d8f0dd;border-color:#5fb273}.dx .tk-head b.m-llama3::before{background:#f6d9ec;border-color:#cf7fb2}.dx .tk-head b.m-gemma::before{background:#fff1b8;border-color:#c9a92c}
+.dx .tk-head b[class^="m-"]{background:none;border:0}
 .dx .fine{margin:0;font-size:12.5px;color:var(--muted);max-width:80ch}
 .dx ol.notice{margin:0;padding-left:20px;display:grid;gap:6px;max-width:75ch}
 .dx .intro{margin:0;max-width:75ch}
@@ -42,7 +45,7 @@
 .dx .opt span{font-size:12.5px;color:var(--muted)}
 .dx .state{margin:0;font-size:13px;color:var(--muted)}
 .dx .state.err{color:#a4262c}
-.dx .t.bad{background:repeating-linear-gradient(135deg,#eee,#eee 4px,#e1e1e1 4px,#e1e1e1 8px)}
+.dx .t.bad{background:repeating-linear-gradient(135deg,#eee,#eee 4px,#e1e1e1 4px,#e1e1e1 8px);border-color:#999}
 </style>
 <div class="wrap">
   <p class="lede">A tokenizer cuts text into pieces taken from a fixed list, its vocabulary. Type some text and compare how the tokenizers from real models, from OpenAI, Meta, and Google, split it.</p>
@@ -59,7 +62,7 @@
     <p class="intro">Each tokenizer is a file of tens of thousands to hundreds of thousands of pieces, which your browser downloads the first time you select it. The text you type never leaves your browser. Anthropic has not published the tokenizer for its current Claude models, so Claude is not on this list. To count tokens for Claude, use the <a href="https://platform.claude.com/docs/en/build-with-claude/token-counting" target="_blank" rel="noopener">token counting feature in the Claude API</a>.</p>
     <div class="opts" id="realOpts" role="group" aria-label="Real tokenizers to compare"></div>
     <div id="realResults" aria-live="polite"></div>
-    <p class="fine">Each colored box is one token. A dot (·) marks a space at the front of a token.</p>
+    <p class="fine">Each outlined box is one token, and each tokenizer has its own color. A dot (·) marks a space at the front of a token.</p>
   </section>
 
   <section class="panel" aria-labelledby="h-not">
@@ -156,9 +159,9 @@
     if (bytes.some((b) => b === undefined)) return { text: tok }; // a special token written out as text
     try { return { text: strict.decode(new Uint8Array(bytes)) }; } catch (e) { return { text: "�", partial: true }; }
   }
-  const chips = (toks, kind) => toks.map((p, i) => {
+  const chips = (toks, kind, key) => toks.map((p) => {
     const r = readable(p, kind);
-    return `<span class="t ${r.partial ? "bad" : "c" + (i % 5)}">${show(r.text)}</span>`;
+    return `<span class="t ${r.partial ? "bad" : "m-" + key}">${show(r.text)}</span>`;
   }).join("");
 
   function renderReal() {
@@ -170,8 +173,8 @@
       if (s.status === "error") return `<div class="tk"><div class="tk-head"><b>${r.name}</b></div><p class="state err">The ${r.name} tokenizer could not be loaded. Check your connection, then clear its box and select it again to retry.</p></div>`;
       const toks = text ? s.tok.encode(text, { add_special_tokens: false }).tokens : [];
       const per = words ? (toks.length / words).toFixed(1) : "0.0";
-      return `<div class="tk"><div class="tk-head"><b>${r.name}</b><span><strong>${toks.length}</strong> tokens · ${per} per word</span></div>
-        <p class="tk-note">${r.note}</p><div class="toks">${chips(toks, r.kind) || '<span class="tk-note">Type some text above.</span>'}</div></div>`;
+      return `<div class="tk"><div class="tk-head"><b class="m-${r.key}">${r.name}</b><span><strong>${toks.length}</strong> tokens · ${per} per word</span></div>
+        <p class="tk-note">${r.note}</p><div class="toks">${chips(toks, r.kind, r.key) || '<span class="tk-note">Type some text above.</span>'}</div></div>`;
     }).join("") : `<p class="state">Select one or more tokenizers above to see how each one splits your text.</p>`;
   }
 
