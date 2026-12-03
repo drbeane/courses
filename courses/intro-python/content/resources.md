@@ -17,3 +17,11 @@
 | [Formatted string literals (f-strings)](https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals) | Free tutorial | [Lesson 3: Input and output](/lessons/w01-t3/) |
 | [Pro Git, Chapter 2: Git Basics](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository) | Free book | [Lesson 4: Habit: saving your work with git](/lessons/w01-t4/) |
 | [Ruff documentation](https://docs.astral.sh/ruff/) | Documentation | [Lesson 1](/lessons/w01-t1/), optional |
+
+## Week 2: Making decisions
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 5 | Textbook | [Lesson 1](/lessons/w02-t1/) to [Lesson 3](/lessons/w02-t3/) |
+| [The Python Tutorial: if Statements](https://docs.python.org/3/tutorial/controlflow.html#if-statements) | Free tutorial | [Lesson 2: if, elif, and else](/lessons/w02-t2/) |
+| [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html) | Reference | [Lesson 4: Habit: reading a traceback](/lessons/w02-t4/) |
