@@ -25,3 +25,11 @@
 | Python Crash Course, Chapter 5 | Textbook | [Lesson 1](/lessons/w02-t1/) to [Lesson 3](/lessons/w02-t3/) |
 | [The Python Tutorial: if Statements](https://docs.python.org/3/tutorial/controlflow.html#if-statements) | Free tutorial | [Lesson 2: if, elif, and else](/lessons/w02-t2/) |
 | [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html) | Reference | [Lesson 4: Habit: reading a traceback](/lessons/w02-t4/) |
+
+## Week 3: Repeating with loops
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 7 (while loops) and Chapter 4 (for loops and range) | Textbook | [Lesson 1](/lessons/w03-t1/) to [Lesson 3](/lessons/w03-t3/) |
+| [The Python Tutorial: for Statements and range()](https://docs.python.org/3/tutorial/controlflow.html#for-statements) | Free tutorial | [Lesson 2: for loops and range](/lessons/w03-t2/) |
+| [Python debugging in VS Code](https://code.visualstudio.com/docs/python/debugging) | Documentation | [Lesson 4: Habit: stepping through code with the debugger](/lessons/w03-t4/) |
