@@ -80,5 +80,5 @@
 | Resource | Type | Goes with |
 |---|---|---|
 | Python Crash Course, Chapter 9 | Textbook | [Lesson 1](/lessons/w08-t1/) and [Lesson 2](/lessons/w08-t2/) |
-| [The Python Tutorial: Classes](https://docs.python.org/3/tutorial/classes.html) | Free tutorial | [Lesson 2: Attributes, methods, and __init__](/lessons/w08-t2/) |
+| [The Python Tutorial: Classes](https://docs.python.org/3/tutorial/classes.html) | Free tutorial | [Lesson 2: Attributes, methods, and `__init__`](/lessons/w08-t2/) |
 | Python Crash Course, Chapter 11 (testing a class) | Textbook | [Lesson 3: Habit: testing methods](/lessons/w08-t3/) |

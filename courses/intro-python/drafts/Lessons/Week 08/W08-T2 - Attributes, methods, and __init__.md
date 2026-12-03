@@ -50,7 +50,7 @@ That is how one class can serve many objects. With two rectangles, `a.area()` an
 
 `self` is only a convention, but it is such a strong one that you should never call it anything else. And forgetting it is a common mistake: a method defined as `def area():` gives `TypeError: Rectangle.area() takes 0 positional arguments but 1 was given` when called, because Python always passes the object.
 
-## __init__, in detail
+## `__init__`, in detail
 
 `__init__` is a special method that Python calls automatically when a new object is made. Its job is to set up the object's attributes. When you write `Rectangle(3, 4)`, Python:
 
@@ -129,7 +129,7 @@ print(cart.total())
 
 A good rule of thumb, the same one as for functions: a method should either **return** a value or **change** the object, not both. `area()` returns, `scale()` changes. Then a reader can tell from the name what a call will do.
 
-## Printing nicely with __str__
+## Printing nicely with `__str__`
 
 Another special method, `__str__`, says what an object should look like as a string. `print()` and f-strings call it automatically. It must return a string.
 
