@@ -33,3 +33,12 @@
 | Python Crash Course, Chapter 7 (while loops) and Chapter 4 (for loops and range) | Textbook | [Lesson 1](/lessons/w03-t1/) to [Lesson 3](/lessons/w03-t3/) |
 | [The Python Tutorial: for Statements and range()](https://docs.python.org/3/tutorial/controlflow.html#for-statements) | Free tutorial | [Lesson 2: for loops and range](/lessons/w03-t2/) |
 | [Python debugging in VS Code](https://code.visualstudio.com/docs/python/debugging) | Documentation | [Lesson 4: Habit: stepping through code with the debugger](/lessons/w03-t4/) |
+
+## Week 4: Functions
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 8 | Textbook | [Lesson 1](/lessons/w04-t1/) to [Lesson 3](/lessons/w04-t3/) |
+| [The Python Tutorial: Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions) | Free tutorial | [Lesson 2: Parameters and return values](/lessons/w04-t2/) |
+| [PEP 257: Docstring Conventions](https://peps.python.org/pep-0257/) | Reference | [Lesson 3: Docstrings and scope](/lessons/w04-t3/) |
+| [The assert statement](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement) | Reference | [Lesson 4: Habit: checking your work with assert](/lessons/w04-t4/) |
