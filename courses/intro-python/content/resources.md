@@ -53,3 +53,13 @@
 | Python Crash Course, Chapter 11 | Textbook | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
 | [Get Started with pytest](https://docs.pytest.org/en/stable/getting-started.html) | Documentation | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
 | [Python testing in VS Code](https://code.visualstudio.com/docs/python/testing) | Documentation | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
+
+## Week 6: Dictionaries and files
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 6 | Textbook | [Lesson 1: Dictionaries](/lessons/w06-t1/) |
+| [The Python Tutorial: Dictionaries](https://docs.python.org/3/tutorial/datastructures.html#dictionaries) | Free tutorial | [Lesson 1: Dictionaries](/lessons/w06-t1/) |
+| Python Crash Course, Chapter 10 (reading and writing files) | Textbook | [Lesson 2: Reading and writing files](/lessons/w06-t2/) |
+| [The Python Tutorial: Reading and Writing Files](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) | Free tutorial | [Lesson 2: Reading and writing files](/lessons/w06-t2/) |
+| [Project Gutenberg](https://www.gutenberg.org/) | Free texts | [Lab 6](/lessons/w06-lab/) |
