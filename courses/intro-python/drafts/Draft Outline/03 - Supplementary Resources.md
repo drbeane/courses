@@ -46,3 +46,14 @@ _Compiled 2026-12-02._
 | [The Python Tutorial: Defining Functions](https://docs.python.org/3/tutorial/controlflow.html#defining-functions) | Free tutorial | [Lesson 2: Parameters and return values](/lessons/w04-t2/) |
 | [PEP 257: Docstring Conventions](https://peps.python.org/pep-0257/) | Reference | [Lesson 3: Docstrings and scope](/lessons/w04-t3/) |
 | [The assert statement](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement) | Reference | [Lesson 4: Habit: checking your work with assert](/lessons/w04-t4/) |
+
+## Week 5: Lists and strings
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapters 3 and 4 | Textbook | [Lesson 1](/lessons/w05-t1/) and [Lesson 2](/lessons/w05-t2/) |
+| [The Python Tutorial: More on Lists](https://docs.python.org/3/tutorial/datastructures.html#more-on-lists) | Free tutorial | [Lesson 1: Lists](/lessons/w05-t1/) |
+| [String Methods](https://docs.python.org/3/library/stdtypes.html#string-methods) | Reference | [Lesson 3: Working with strings](/lessons/w05-t3/) |
+| Python Crash Course, Chapter 11 | Textbook | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
+| [Get Started with pytest](https://docs.pytest.org/en/stable/getting-started.html) | Documentation | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
+| [Python testing in VS Code](https://code.visualstudio.com/docs/python/testing) | Documentation | [Lesson 4: Habit: your first pytest file](/lessons/w05-t4/) |
