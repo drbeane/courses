@@ -63,3 +63,14 @@
 | Python Crash Course, Chapter 10 (reading and writing files) | Textbook | [Lesson 2: Reading and writing files](/lessons/w06-t2/) |
 | [The Python Tutorial: Reading and Writing Files](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) | Free tutorial | [Lesson 2: Reading and writing files](/lessons/w06-t2/) |
 | [Project Gutenberg](https://www.gutenberg.org/) | Free texts | [Lab 6](/lessons/w06-lab/) |
+
+## Week 7: Errors and modules
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 10 (exceptions) | Textbook | [Lesson 1: Handling errors with try and except](/lessons/w07-t1/) |
+| [The Python Tutorial: Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html) | Free tutorial | [Lesson 1: Handling errors with try and except](/lessons/w07-t1/) |
+| [The Python Tutorial: Modules](https://docs.python.org/3/tutorial/modules.html) | Free tutorial | [Lesson 2: Modules and imports](/lessons/w07-t2/) |
+| [The Python Standard Library](https://docs.python.org/3/library/index.html) | Reference | [Lesson 2: Modules and imports](/lessons/w07-t2/) |
+| [Building and testing Python with GitHub Actions](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-python) | Documentation | [Lesson 3: Habit: running tests automatically with GitHub Actions](/lessons/w07-t3/) |
+| [About pull request reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) | Documentation | [Lesson 4: Habit: peer code review](/lessons/w07-t4/) |
