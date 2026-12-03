@@ -74,3 +74,11 @@
 | [The Python Standard Library](https://docs.python.org/3/library/index.html) | Reference | [Lesson 2: Modules and imports](/lessons/w07-t2/) |
 | [Building and testing Python with GitHub Actions](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-python) | Documentation | [Lesson 3: Habit: running tests automatically with GitHub Actions](/lessons/w07-t3/) |
 | [About pull request reviews](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews) | Documentation | [Lesson 4: Habit: peer code review](/lessons/w07-t4/) |
+
+## Week 8: Classes
+
+| Resource | Type | Goes with |
+|---|---|---|
+| Python Crash Course, Chapter 9 | Textbook | [Lesson 1](/lessons/w08-t1/) and [Lesson 2](/lessons/w08-t2/) |
+| [The Python Tutorial: Classes](https://docs.python.org/3/tutorial/classes.html) | Free tutorial | [Lesson 2: Attributes, methods, and __init__](/lessons/w08-t2/) |
+| Python Crash Course, Chapter 11 (testing a class) | Textbook | [Lesson 3: Habit: testing methods](/lessons/w08-t3/) |
