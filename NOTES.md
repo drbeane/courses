@@ -27,6 +27,7 @@ merge on 15 November 2026. Their history was not carried over, so this log start
 - Checked against the Rust `tokenizers` package (all five) and `js-tiktoken` (GPT-2, GPT-4, GPT-4o): identical token IDs on nine test strings. If a mirror disappears, repoint `repo` and `rev` in the `REAL` list.
 - Claude is not included because Anthropic has not published its tokenizer. The panel links to the Claude API token counting docs.
 - The three teaching tokenizers and the step-through were then removed at Robbie's request, so the demo shows only the real tokenizers. GPT-2 and GPT-4 (about 6 MB) are selected when the page opens. Also added a Japanese sample and new "What to Notice" items, and updated text in the appendix page (`Try It`) and the demo's `about` line in `course.json`.
+- Token boxes now have a border, and each tokenizer uses one color for all its tokens (the old pattern cycled five colors within a result). The tokenizer name in each result carries a small swatch of its color. Partial-character tokens keep the gray hatch.
 - Only the Applied AI course changed. No `engine/` changes. Demos have no draft copy, so only `content/` was edited, and the appendix change is in both `drafts/` and `content/`.
 
 ## 2026-11-30: New course, Machine Learning (DSCI 408/508)
