@@ -20,11 +20,11 @@ These are the parts of the course the project draws on. The final list will be s
 
 | You'll need | Where it's covered |
 |---|---|
-| Writing clear instructions | Week 2, Writing Strong Prompts and Memory and Custom Instructions |
-| Markdown files and handoffs | Week 2, Markdown and Handoffs |
-| Projects and project instructions | Week 4, Projects |
-| Standing instruction files | Week 7, Standing Instructions |
-| Connectors and their risks | Week 8, Connectors, and Prompt Injection and Defenses |
+| Writing clear instructions | [Writing Strong Prompts](/lessons/writing-strong-prompts/) and [Memory and Custom Instructions](/lessons/memory-and-custom-instructions/) |
+| Markdown files and handoffs | [Markdown and Handoffs](/lessons/markdown-and-handoffs/) |
+| Projects and project instructions | [Projects](/lessons/projects/) |
+| Standing instruction files | [Standing Instructions](/lessons/standing-instructions/) |
+| Connectors and their risks | [Connectors](/lessons/connectors/) and [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/) |
 
 You will also need accounts on the tools you connect. Todoist and Notion both have free plans that are enough for this project.
 
@@ -37,7 +37,7 @@ Create a Claude project for the assistant. Its instructions are the most importa
 - **How it should behave**: how much detail you want, when it should ask before acting, and what it should never do (for example, never delete a task without asking).
 - **Where things live**: which tool holds your tasks, which holds your notes, and how they're organized.
 
-Test the instructions with a set of five realistic requests, as you did in Week 2, and revise them at least twice.
+Test the instructions with a set of five realistic requests, as you did in [Testing and Revising Prompts](/lessons/testing-and-revising-prompts/), and revise them at least twice.
 
 ## Part 2: Connectors
 
@@ -49,7 +49,7 @@ For each connector, record:
 - which actions you have set to require your approval, and
 - one way the connection could go wrong, and what you've done about it.
 
-Be careful about what you connect. A connector gives the assistant access to everything in that account, and text in a task or note could contain instructions the assistant might follow (Week 8). Start with read access where you can, and turn on changes only after you trust how it behaves.
+Be careful about what you connect. A connector gives the assistant access to everything in that account, and text in a task or note could contain instructions the assistant might follow (see [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/)). Start with read access where you can, and turn on changes only after you trust how it behaves.
 
 ## Part 3: Markdown Files
 

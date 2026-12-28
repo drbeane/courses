@@ -1,16 +1,18 @@
 # COSC-300/500 Applied AI Essentials: lesson texts
 
-Full lesson text, organized by topic within each week. A week has three to six topic files (`WNN-TN - Title.md`) and one lab and assignment file (`WNN-Lab - Title.md`). Topics are not tied to a class meeting: cover as many in a day as fit. Each file matches the slide deck of the same name in `../Slides/`, and both are built from `../Draft Outline/`.
+Full lesson text, with one folder per chapter. Lessons and labs are named for their page address, such as `writing-strong-prompts.md`. Lessons are not tied to a week or a class meeting: cover as many in a day as fit. Each file matches the slide deck of the same name in `../Slides/`, and both are built from `../Draft Outline/`.
 
-The order and titles of a week's topics are set in `content/course.json`. If you add, remove, rename or reorder a topic, change it there and renumber the files to match.
+The order and titles of chapters and lessons are set in `content/course.json`, and the site numbers them from that order. To move a lesson, move its entry there; its address stays the same. The numbered folders here are only for browsing, so rename them to match when convenient.
+
+In lesson text, refer to another lesson by its title with a link, such as `[Writing Strong Prompts](/lessons/writing-strong-prompts/)`, and to a chapter by its name. Avoid chapter and week numbers, which go out of date when something moves.
 
 ## How each lesson is organized
-- A header line with the week's 4D focus.
+- A header line with the lesson's 4D focus.
 - "What you will be able to do."
 - The topic's subtopics as sections, in the order they are taught, written as prose students can read.
 - Key terms, for the terms that topic introduces. The site's glossary is built from these.
 
-The lab and assignment file holds the week's guided practice, lab, share-out, and responsible-use note, then the assignment in full, followed by "Before next week."
+A lab and assignment file holds the guided practice, lab, share-out, and responsible-use note, then the assignment in full, followed by "What to Do Next."
 
 ## Collapsible callouts
 Some material is useful to have but breaks up the reading, such as click-by-click steps. Put it in a callout, which the site shows folded until the reader opens it:
@@ -37,4 +39,4 @@ Preparation notes (materials, demos to set up, timing) sit at the top of the fir
 To make a student version, delete every blockquote that starts with `> **Instructor note`. The other blockquotes are example prompts that belong in the student text.
 
 ## Before each class
-Notes flag claims about products, plans, prices, and eligibility that change quickly. Recheck them the week you teach. Week 13 (Muse) relies on third-party reports that still need checking on Meta's own pages. Weeks 11–12 depend on the API access decision, which is still open.
+Notes flag claims about products, plans, prices, and eligibility that change quickly. Recheck them the week you teach. The always-on lessons (Muse) rely on third-party reports that still need checking on Meta's own pages. The Building AI Applications chapter depends on the API access decision, which is still open.

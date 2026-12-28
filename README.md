@@ -19,8 +19,8 @@ Live site: https://drbeane.vercel.app/
 - `courses/<course>/`
   - `drafts/`: the working drafts, which are the source of truth for course content.
   - `content/`: what the site publishes, cleaned of instructor and speaker notes.
-    - `course.json`: weeks, topics, stages, demos, and the course's settings and page text.
-    - `lessons/wNN-tN.md` and `slides/wNN-tN.md`: a topic appears as posted once its file exists.
+    - `course.json`: weeks or chapters, topics, stages, demos, and the course's settings and page text.
+    - `lessons/wNN-tN.md` and `slides/wNN-tN.md`: a topic appears as posted once its file exists. In a course with chapters, the files are named for each lesson's `id` instead.
     - `demos/<slug>.html`, `widgets/<name>.html`, `images/`.
     - `resources.md`, and `assessments.md` where a course has one.
     - `changes.md` (optional): becomes a "What changed" page at `/changes/`. Its intro is `text.changes`.
@@ -32,7 +32,7 @@ Live site: https://drbeane.vercel.app/
 
 - Build: `npm install` once, then `node engine/build.mjs`. It prints one "Built N lessons and N decks" line per course.
 - Preview: `node tools/serve.mjs`, then open http://localhost:4173.
-- Publish from drafts: `node tools/sync.mjs <course> [week numbers]`. Without week numbers it copies every lesson and deck in the drafts, so check `git status` before committing.
+- Publish from drafts: `node tools/sync.mjs <course> [week numbers]`, or lesson ids in place of week numbers for a course in chapters. Without them it copies every lesson and deck in the drafts, so check `git status` before committing.
 - Edit `drafts/` first, then sync. A change made only in `content/` is undone by the next sync.
 
 ## Course settings in course.json
@@ -50,7 +50,17 @@ Live site: https://drbeane.vercel.app/
 | `math` | Turns `$...$` and `$$...$$` into typeset math. |
 | `sentenceCase` | Uses sentence case for built-in labels such as "On this page". |
 | `demoHelper` | Loads `engine/demo.js` on demo pages. |
-| `draftLayout` | How the drafts folder is laid out: `weeks` (the default) or `modules`. |
+| `chapters` | Used in place of `weeks` to organize a course in chapters. See below. |
+| `draftLayout` | How the drafts folder is laid out: `weeks` (the default), `chapters` or `modules`. |
+
+## Courses in chapters
+
+Applied AI uses `chapters` instead of `weeks`. Each chapter has a `key`, a `title`, a `stage`, an optional `focus`, and its `lessons` in order.
+
+- Chapters and lessons are numbered by their order, so moving one means moving its entry. `"unnumbered": true` leaves a chapter out of the numbering.
+- Each lesson has an `id`, which is its file name and its address. Labs carry `"lab": true` and can sit anywhere in the list.
+- `"was"` holds a lesson's old address, such as `w02-t1`, and the build adds a page there that redirects to the new one.
+- Demos and projects list the chapters they go with in `chapters`, by key.
 
 ## Adding a course
 

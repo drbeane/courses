@@ -4,6 +4,16 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-28: Applied AI moves from weeks to chapters
+
+- 13 numbered chapters in five parts, plus Course Information, Final Project and a Closing Lesson. All 58 lessons and 15 labs are kept. The mapping to weeks and due dates will follow.
+- Pages are named by title (`/lessons/writing-strong-prompts/`). The old addresses (`/lessons/w02-t1/`, `/slides/w02-t1/`) redirect. `was` in `course.json` records them.
+- Week references in lessons, decks, labs, the glossary, resources, demos, the appendix and the project page now name a lesson or chapter. Transitions were rewritten where lessons moved. The "Before Next Week" lists are now "What to Do Next", and those for the midterm, always-on and RAG/MCP labs were swapped to match the new order.
+- Week and due-date mentions for the midterm and final project now point to the course schedule, which is not written yet.
+- The Three-Vendor Comparison lab now asks students to go through Privacy Settings first, since that lesson comes after the lab.
+- `engine/build.mjs` and `tools/sync.mjs`: a course can list `chapters` instead of `weeks` (see the README). The other four courses build to identical files.
+- The 15 week outlines are kept unchanged in `drafts/Draft Outline/Archive - Week outlines/`.
+
 ## 2026-12-02: New course, Introduction to Programming in Python (draft)
 
 - Added `courses/intro-python/`, served at `/intro-python/` and listed last in `site.json`.

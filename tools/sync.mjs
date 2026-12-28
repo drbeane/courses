@@ -1,11 +1,15 @@
 // Copies a course's drafts into its content/, removing anything meant only for the instructor.
-// Usage: node tools/sync.mjs <course> [week numbers]
+// Usage: node tools/sync.mjs <course> [week numbers, or lesson names for a course in chapters]
 // For example, "node tools/sync.mjs applied-ai 1 2" copies only the lessons and slides of weeks 1
 // and 2. Without week numbers, every lesson and deck in the drafts is copied.
 //
-// The drafts are laid out in one of two ways, set by "draftLayout" in the course's course.json:
+// The drafts are laid out in one of three ways, set by "draftLayout" in the course's course.json:
 //   weeks (the default)  Lessons/Week NN/WNN-TN - Title.md and WNN-Lab - Title.md, the same under
 //                        Slides/, and Draft Outline/03 - Supplementary Resources.md.
+//   chapters             Lessons/<any folder>/<lesson id>.md, the same under Slides/, and the same
+//                        resources file as weeks. The file name is the page's address. The folder is
+//                        only for browsing: the order of chapters and lessons comes from course.json.
+//                        "node tools/sync.mjs applied-ai prompt-revision-log" copies one lesson.
 //   modules              Module MM - Name/MM-LL - Title.md, the same under Slides/, and
 //                        Course Docs/03 - Assessments.md and Course Docs/Resources.md.
 import fs from 'node:fs';
@@ -19,8 +23,9 @@ if (!name || !fs.existsSync(path.join(dir, 'content/course.json'))) {
 }
 const src = path.join(dir, 'drafts');
 const out = path.join(dir, 'content');
-const only = process.argv.slice(3).map(Number);
-const layout = JSON.parse(fs.readFileSync(path.join(out, 'course.json'), 'utf8')).draftLayout || 'weeks';
+const course = JSON.parse(fs.readFileSync(path.join(out, 'course.json'), 'utf8'));
+const layout = course.draftLayout || 'weeks';
+const only = process.argv.slice(3).map((a) => (layout === 'chapters' ? a : Number(a)));
 
 // The lesson or deck files under a folder, with the page id each one becomes.
 function pageFiles(folder, isFolder, toId) {
@@ -31,7 +36,7 @@ function pageFiles(folder, isFolder, toId) {
     if (!isFolder(sub) || !fs.statSync(sdir).isDirectory()) continue;
     for (const f of fs.readdirSync(sdir)) {
       const page = toId(f);
-      if (page && (!only.length || only.includes(page.week))) found.push({ id: page.id, file: path.join(sdir, f) });
+      if (page && (!only.length || only.includes(page.week ?? page.id))) found.push({ id: page.id, file: path.join(sdir, f) });
     }
   }
   return found;
@@ -43,12 +48,11 @@ function cleanSlides(md) {
 }
 
 const layouts = {
-  weeks() {
-    // Topic files are named WNN-TN. Each week's lab and assignment page is WNN-Lab.
-    const toId = (f) => {
-      const m = f.match(/^W(\d\d)-(T\d+|Lab)\b.*\.md$/);
-      return m && { week: +m[1], id: `w${m[1]}-${m[2].toLowerCase()}` };
-    };
+  // Topic files are named WNN-TN. Each week's lab and assignment page is WNN-Lab.
+  weeks(toId = (f) => {
+    const m = f.match(/^W(\d\d)-(T\d+|Lab)\b.*\.md$/);
+    return m && { week: +m[1], id: `w${m[1]}-${m[2].toLowerCase()}` };
+  }) {
     // Drop "> **Instructor note..." blockquotes.
     const stripInstructorNotes = (md) => {
       const keep = [];
@@ -86,6 +90,19 @@ const layouts = {
       cleanLesson: stripInstructorNotes,
       docs: [['Draft Outline/03 - Supplementary Resources.md', 'resources.md', cleanResources]],
     };
+  },
+
+  // Files are named for the lesson's id in course.json. A file that matches no lesson stops the sync.
+  chapters() {
+    const ids = new Set(course.chapters.flatMap((c) => c.lessons.map((l) => l.id)));
+    const plan = layouts.weeks((f) => (f.endsWith('.md') ? { id: f.slice(0, -3) } : null));
+    const stray = [...plan.lessons, ...plan.slides].filter((p) => !ids.has(p.id)).map((p) => p.file);
+    const unknown = only.filter((id) => !ids.has(id));
+    if (stray.length || unknown.length) {
+      console.error(`Not in course.json: ${[...stray, ...unknown].join(', ')}`);
+      process.exit(1);
+    }
+    return plan;
   },
 
   modules() {

@@ -1,5 +1,7 @@
 # Lesson and slide review progress
 
+_The course moved from weeks to chapters on 2026-12-28. The open items below use lesson titles. The status table at the end is a record of the November review and keeps the old codes, such as W02-T5; the `was` value on each lesson in `content/course.json` shows which lesson each code became._
+
 Tracks the review of every lesson and deck after all 15 weeks were posted (started 2026-11-13). If work stops partway, resume at the first row marked "to do".
 
 ## How the review works
@@ -20,19 +22,19 @@ Items the lesson review left open, because they depend on a product, a price or 
 
 | # | What to review | Where | Status | Notes |
 |---|---|---|---|---|
-| 1 | Memory, custom instructions and temporary chat: the lesson describes them without menu paths, and the steps callout is generic. Check against the current Claude and ChatGPT settings, and decide whether to add exact steps. | W02-T5 lesson and deck | open | |
-| 2 | Context window sizes ("hundreds of thousands of tokens, and for some models a million or more"). Check against the vendors' model pages. | W02-T2 lesson and deck | open | |
-| 3 | Notebook features (citations to passages, refusals, study materials). Check against the current product. | W04-T4 lesson and deck | open | |
-| 4 | The claim that published tests found a meaningful share of AI citations unsupported. It names no study. Add a source or reword. | W04-T3 lesson | open | |
-| 5 | Generative media: the statement that Claude does not generate raster images, and the note on U.S. copyright for AI-generated work. | W05-T3 lesson and deck | open | |
-| 6 | Hand-off wording: whether a handed-off task runs on the vendor's servers or needs the computer left on, for the tools used in class. | W08-T2 lesson | open | |
-| 7 | Claude Code commands and shortcuts (`/context`, `/usage`, `/compact`, `/plan`, Shift+Tab), and the list of coding assistant products used as examples. | W09-T2 lesson and deck; W09-T3 lesson | open | |
-| 8 | The sample API program uses Anthropic's Python library and a placeholder model ID. Replace once the API access route is settled (Bedrock or direct). | W11-T2 lesson and deck; W11-T1 response example | open | |
-| 9 | Example token rates ($3 and $15 per million) and the $486 monthly estimate. Replace with the current price list for the model in use and redo the sum. | W11-T2 lesson and deck | open | |
-| 10 | The example MCP server code is illustrative. Check it against the current MCP SDK, including the resource address format. | W12-T3 lesson and deck | open | |
-| 11 | Facts about Meta Muse, OpenAI dots and OpenClaw. The review added none, and the existing ones still come from third-party reports. Verify on the vendors' own pages. | W13-T1, W13-T2, W13-T3 lessons and decks | open | |
-| 12 | Workforce effects: the section says the size and speed are uncertain and cites no statistics. Decide whether to add sourced figures. It has no instructor note. | W14-T4 lesson | open | |
-| 13 | Accountability examples (a customer's claim against a company, a lawyer sanctioned for invented citations, vendors' terms of service). Stated in general terms with no source. Add sources or keep general. | W14-T3 lesson | open | |
+| 1 | Memory, custom instructions and temporary chat: the lesson describes them without menu paths, and the steps callout is generic. Check against the current Claude and ChatGPT settings, and decide whether to add exact steps. | Memory and Custom Instructions lesson and deck | open | |
+| 2 | Context window sizes ("hundreds of thousands of tokens, and for some models a million or more"). Check against the vendors' model pages. | Tokens and the Context Window lesson and deck | open | |
+| 3 | Notebook features (citations to passages, refusals, study materials). Check against the current product. | Grounded Notebooks and How Tools Find Sources lesson and deck | open | |
+| 4 | The claim that published tests found a meaningful share of AI citations unsupported. It names no study. Add a source or reword. | Research Agents lesson | open | |
+| 5 | Generative media: the statement that Claude does not generate raster images, and the note on U.S. copyright for AI-generated work. | Creating Files, Multimodal Input, and Generative Media lesson and deck | open | |
+| 6 | Hand-off wording: whether a handed-off task runs on the vendor's servers or needs the computer left on, for the tools used in class. | Browser Agents and Scheduled Tasks lesson | open | |
+| 7 | Claude Code commands and shortcuts (`/context`, `/usage`, `/compact`, `/plan`, Shift+Tab), and the list of coding assistant products used as examples. | The Development Environment and Claude Code lesson and deck; Comparing Coding Assistants lesson | open | |
+| 8 | The sample API program uses Anthropic's Python library and a placeholder model ID. Replace once the API access route is settled (Bedrock or direct). | A First API Program and What It Costs lesson and deck; From Chat to API response example | open | |
+| 9 | Example token rates ($3 and $15 per million) and the $486 monthly estimate. Replace with the current price list for the model in use and redo the sum. | A First API Program and What It Costs lesson and deck | open | |
+| 10 | The example MCP server code is illustrative. Check it against the current MCP SDK, including the resource address format. | MCP From the Inside lesson and deck | open | |
+| 11 | Facts about Meta Muse, OpenAI dots and OpenClaw. The review added none, and the existing ones still come from third-party reports. Verify on the vendors' own pages. | Always-On Agents, Setting Up an Always-On Agent Safely, Always-On Risks and When It Is Worth It lessons and decks | open | |
+| 12 | Workforce effects: the section says the size and speed are uncertain and cites no statistics. Decide whether to add sourced figures. It has no instructor note. | Workforce Effects and AI-Use Policy lesson | open | |
+| 13 | Accountability examples (a customer's claim against a company, a lawyer sanctioned for invented citations, vendors' terms of service). Stated in general terms with no source. Add sources or keep general. | Bias, Reliability, and Accountability lesson | open | |
 | 14 | Lab pages were left as written. Read them against the expanded topics, for terms the topics now use and for cross-references. | All 15 lab pages | open | |
 | 15 | Live site: only a handful of pages were opened after the review. Look through the rest, especially slides with wide tables or code. | Lessons and Slides pages | open | |
 

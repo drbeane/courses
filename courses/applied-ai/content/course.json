@@ -5,57 +5,148 @@
   "school": "Maryville University",
   "topicLabel": "Lesson",
   "homeLessonCounts": true,
+  "draftLayout": "chapters",
   "meets": "Tuesdays and Thursdays, 8:00 to 9:15",
   "description": "Learn to use modern AI tools for real work: research, writing, analysis, coding, and automation.",
-  "stagesNote": "The weeks are grouped by how much the AI does on its own, from chat to agents that work while you are away.",
+  "stagesNote": "The chapters are grouped into five parts. They move from chatting with an AI, to agents that work on their own, to building software and AI programs.",
   "text": {
-    "lessons": "The full text for each lesson, grouped by week. Each week ends with its lab and assignment. Read a lesson before class or use it to review afterward.",
+    "lessons": "The full text for each lesson, grouped by chapter. Labs and assignments sit beside the lessons they draw on. Read a lesson before class or use it to review afterward.",
     "slides": "The decks presented in class, one per lesson. Use the arrow keys to move through a deck press F for full screen, and press Esc to come back to this page.",
-    "resources": "Videos, short courses, articles, and standards that go with each week. Everything is free unless it says otherwise.",
+    "resources": "Videos, short courses, articles, and standards that go with each chapter. Everything is free unless it says otherwise.",
     "labKicker": "Lab and Assignment",
-    "projects": "Longer projects that put several weeks of the course to work on something you will keep using. Each page says what the project involves and what you need to have covered first.",
-    "appendix": "Material outside the weekly outline, for background and further reading. Nothing here is assigned."
+    "projects": "Longer projects that put several chapters of the course to work on something you will keep using. Each page says what the project involves and what you need to have covered first.",
+    "appendix": "Material outside the chapters, for background and further reading. Nothing here is assigned."
   },
   "stages": [
-    { "n": 1, "name": "Chat With an AI" },
-    { "n": 2, "name": "Ground It in Sources and Files" },
-    { "n": 3, "name": "Let It Act on Your Computer" },
-    { "n": 4, "name": "Have It Build Software" },
-    { "n": 5, "name": "Build With It Directly" },
-    { "n": 6, "name": "Agents That Work While You're Away" },
-    { "n": 7, "name": "Put It All Together" }
+    { "n": 1, "name": "Start Here" },
+    { "n": 2, "name": "Chat With an AI" },
+    { "n": 3, "name": "Work With Sources and Files" },
+    { "n": 4, "name": "Work With Agents" },
+    { "n": 5, "name": "Build Software" },
+    { "n": 6, "name": "AI in the Workplace" },
+    { "n": 7, "name": "Final Project and Wrap-Up" }
   ],
-  "weeks": [
-    { "n": 1, "stage": 1, "topic": "How AI Systems Work", "focus": "Delegation", "assignment": "Three-Vendor Comparison", "topics": ["About This Course", "Introduction to AI", "Large Language Models", "AI Surfaces", "The 4D Framework", "Companies, Models, and Products", "Reasoning and Choosing a Model", "Privacy Settings"] },
-    { "n": 2, "stage": 1, "topic": "Prompting and Context", "focus": "Description", "assignment": "Prompt Revision Log", "topics": ["Writing Strong Prompts", "Tokens and the Context Window", "Markdown and Handoffs", "Managing Usage Limits", "Memory and Custom Instructions", "Voice Mode and Dictation", "Testing and Revising Prompts"] },
-    { "n": 3, "stage": 1, "topic": "Evaluating AI Output", "focus": "Discernment", "assignment": "Fact-Check and Failure Report", "topics": ["Why AI Output Is Wrong", "Verification Habits", "Effort, Models, and the Description–Discernment Loop"] },
-    { "n": 4, "stage": 2, "topic": "Research and Grounded Knowledge Work", "focus": "Discernment", "assignment": "Research Brief With Citation Audit", "topics": ["AI as a Writing Partner", "Projects", "Research Agents", "Grounded Notebooks and How Tools Find Sources"] },
-    { "n": 5, "stage": 2, "topic": "Documents, Data, and Media", "focus": "Description", "assignment": "Data-to-Deliverable Package", "topics": ["Structured Files", "Data Analysis With Code Execution", "Creating Files, Multimodal Input, and Generative Media", "AI Inside an Application"] },
-    { "n": 6, "stage": 3, "topic": "Local Agents", "focus": "Delegation", "assignment": "Folder-Scale Delegation Task", "topics": ["From Chat to Agent", "The Task Brief", "Autonomy Controls and Usage"] },
-    { "n": 7, "stage": 3, "topic": "Instruction Files and Skills", "focus": "Description", "assignment": "Write and Test a Skill", "topics": ["Standing Instructions", "Skills", "Plugins and Where Skills Work"] },
-    { "n": 8, "stage": 3, "topic": "Connectors, Browser Agents, and Agent Security", "focus": "Diligence", "assignment": "Midterm Project: Agent Workflow", "topics": ["Connectors", "Browser Agents and Scheduled Tasks", "Prompt Injection and Defenses"] },
-    { "n": 9, "stage": 4, "topic": "Coding With AI I", "focus": "Delegation", "assignment": "First App From a Spec", "topics": ["From Chat Window to Coding Assistant", "The Development Environment and Claude Code", "Comparing Coding Assistants"] },
-    { "n": 10, "stage": 4, "topic": "Coding With AI II", "focus": "Discernment", "assignment": "Spec-Driven Build With Tests", "topics": ["Specifications and Tests", "Reviewing AI-Written Code", "Debugging, Changing Code, and Sub-Agents", "The Final Project"] },
-    { "n": 11, "stage": 5, "topic": "AI Engineering I", "focus": "Description", "assignment": "First API Program With Tool Use", "topics": ["From Chat to API", "A First API Program and What It Costs", "Tool Use", "Workflows and Agents"] },
-    { "n": 12, "stage": 5, "topic": "AI Engineering II", "focus": "Discernment", "assignment": "Mini RAG App or MCP Server With an Eval", "topics": ["Retrieval-Augmented Generation", "Evaluation", "MCP From the Inside"] },
-    { "n": 13, "stage": 6, "topic": "Always-On Assistants", "focus": "Diligence", "assignment": "Always-On Agent Field Test", "topics": ["Always-On Agents", "Setting Up an Always-On Agent Safely", "Always-On Risks and When It Is Worth It"] },
-    { "n": 14, "stage": 7, "topic": "AI in Organizations", "focus": "Diligence", "assignment": "Final Project Draft and Peer Review", "topics": ["Choosing Tools for an Organization", "Data Governance and Local Models", "Bias, Reliability, and Accountability", "Workforce Effects and AI-Use Policy"] },
-    { "n": 15, "stage": 7, "topic": "Final Project and Synthesis", "focus": "All four", "assignment": "Final Project Submission", "topics": ["Final Project Presentations", "Course Synthesis"] }
+  "chapters": [
+    { "key": "course-information", "unnumbered": true, "stage": 1, "title": "Course Information", "lessons": [
+      { "id": "about-this-course", "title": "About This Course", "was": "w01-t1" }
+    ] },
+    { "key": "ai-models", "stage": 2, "title": "AI Models", "focus": "Delegation", "lessons": [
+      { "id": "introduction-to-ai", "title": "Introduction to AI", "was": "w01-t2" },
+      { "id": "large-language-models", "title": "Large Language Models", "was": "w01-t3" },
+      { "id": "companies-models-and-products", "title": "Companies, Models, and Products", "was": "w01-t6" },
+      { "id": "reasoning-and-choosing-a-model", "title": "Reasoning and Choosing a Model", "was": "w01-t7" },
+      { "id": "three-vendor-comparison", "title": "Three-Vendor Comparison", "lab": true, "was": "w01-lab" }
+    ] },
+    { "key": "getting-started", "stage": 2, "title": "Getting Started With AI Tools", "focus": "Delegation", "lessons": [
+      { "id": "ai-surfaces", "title": "AI Surfaces", "was": "w01-t4" },
+      { "id": "the-4d-framework", "title": "The 4D Framework", "was": "w01-t5" },
+      { "id": "privacy-settings", "title": "Privacy Settings", "was": "w01-t8" }
+    ] },
+    { "key": "prompting", "stage": 2, "title": "Prompting", "focus": "Description", "lessons": [
+      { "id": "writing-strong-prompts", "title": "Writing Strong Prompts", "was": "w02-t1" },
+      { "id": "testing-and-revising-prompts", "title": "Testing and Revising Prompts", "was": "w02-t7" },
+      { "id": "voice-mode-and-dictation", "title": "Voice Mode and Dictation", "was": "w02-t6" },
+      { "id": "prompt-revision-log", "title": "Prompt Revision Log", "lab": true, "was": "w02-lab" }
+    ] },
+    { "key": "evaluating-output", "stage": 2, "title": "Evaluating AI Output", "focus": "Discernment", "lessons": [
+      { "id": "why-ai-output-is-wrong", "title": "Why AI Output Is Wrong", "was": "w03-t1" },
+      { "id": "verification-habits", "title": "Verification Habits", "was": "w03-t2" },
+      { "id": "description-discernment-loop", "title": "Effort, Models, and the Description–Discernment Loop", "was": "w03-t3" },
+      { "id": "fact-check-and-failure-report", "title": "Fact-Check and Failure Report", "lab": true, "was": "w03-lab" }
+    ] },
+    { "key": "context-and-memory", "stage": 2, "title": "Context and Memory", "focus": "Description", "lessons": [
+      { "id": "tokens-and-the-context-window", "title": "Tokens and the Context Window", "was": "w02-t2" },
+      { "id": "markdown-and-handoffs", "title": "Markdown and Handoffs", "was": "w02-t3" },
+      { "id": "managing-usage-limits", "title": "Managing Usage Limits", "was": "w02-t4" },
+      { "id": "memory-and-custom-instructions", "title": "Memory and Custom Instructions", "was": "w02-t5" },
+      { "id": "projects", "title": "Projects", "was": "w04-t2" }
+    ] },
+    { "key": "research-and-writing", "stage": 3, "title": "Research and Writing", "focus": "Discernment", "lessons": [
+      { "id": "ai-as-a-writing-partner", "title": "AI as a Writing Partner", "was": "w04-t1" },
+      { "id": "research-agents", "title": "Research Agents", "was": "w04-t3" },
+      { "id": "grounded-notebooks", "title": "Grounded Notebooks and How Tools Find Sources", "was": "w04-t4" },
+      { "id": "research-brief-with-citation-audit", "title": "Research Brief With Citation Audit", "lab": true, "was": "w04-lab" }
+    ] },
+    { "key": "documents-data-media", "stage": 3, "title": "Documents, Data, and Media", "focus": "Description", "lessons": [
+      { "id": "structured-files", "title": "Structured Files", "was": "w05-t1" },
+      { "id": "data-analysis-with-code-execution", "title": "Data Analysis With Code Execution", "was": "w05-t2" },
+      { "id": "creating-files-and-media", "title": "Creating Files, Multimodal Input, and Generative Media", "was": "w05-t3" },
+      { "id": "ai-inside-an-application", "title": "AI Inside an Application", "was": "w05-t4" },
+      { "id": "data-to-deliverable-package", "title": "Data-to-Deliverable Package", "lab": true, "was": "w05-lab" }
+    ] },
+    { "key": "delegating-to-agents", "stage": 4, "title": "Delegating to Agents", "focus": "Delegation", "lessons": [
+      { "id": "from-chat-to-agent", "title": "From Chat to Agent", "was": "w06-t1" },
+      { "id": "the-task-brief", "title": "The Task Brief", "was": "w06-t2" },
+      { "id": "autonomy-controls-and-usage", "title": "Autonomy Controls and Usage", "was": "w06-t3" },
+      { "id": "folder-scale-delegation-task", "title": "Folder-Scale Delegation Task", "lab": true, "was": "w06-lab" }
+    ] },
+    { "key": "customizing-agents", "stage": 4, "title": "Customizing Agents", "focus": "Description and Diligence", "lessons": [
+      { "id": "standing-instructions", "title": "Standing Instructions", "was": "w07-t1" },
+      { "id": "skills", "title": "Skills", "was": "w07-t2" },
+      { "id": "plugins-and-where-skills-work", "title": "Plugins and Where Skills Work", "was": "w07-t3" },
+      { "id": "write-and-test-a-skill", "title": "Write and Test a Skill", "lab": true, "was": "w07-lab" },
+      { "id": "connectors", "title": "Connectors", "was": "w08-t1" }
+    ] },
+    { "key": "unattended-agents", "stage": 4, "title": "Unattended Agents and Security", "focus": "Diligence", "lessons": [
+      { "id": "browser-agents-and-scheduled-tasks", "title": "Browser Agents and Scheduled Tasks", "was": "w08-t2" },
+      { "id": "prompt-injection-and-defenses", "title": "Prompt Injection and Defenses", "was": "w08-t3" },
+      { "id": "midterm-project", "title": "Midterm Project: Agent Workflow", "lab": true, "was": "w08-lab" },
+      { "id": "always-on-agents", "title": "Always-On Agents", "was": "w13-t1" },
+      { "id": "setting-up-an-always-on-agent", "title": "Setting Up an Always-On Agent Safely", "was": "w13-t2" },
+      { "id": "always-on-risks", "title": "Always-On Risks and When It Is Worth It", "was": "w13-t3" },
+      { "id": "always-on-agent-field-test", "title": "Always-On Agent Field Test", "lab": true, "was": "w13-lab" }
+    ] },
+    { "key": "coding-with-ai", "stage": 5, "title": "Coding With AI", "focus": "Delegation and Discernment", "lessons": [
+      { "id": "from-chat-window-to-coding-assistant", "title": "From Chat Window to Coding Assistant", "was": "w09-t1" },
+      { "id": "the-development-environment", "title": "The Development Environment and Claude Code", "was": "w09-t2" },
+      { "id": "comparing-coding-assistants", "title": "Comparing Coding Assistants", "was": "w09-t3" },
+      { "id": "first-app-from-a-spec", "title": "First App From a Spec", "lab": true, "was": "w09-lab" },
+      { "id": "specifications-and-tests", "title": "Specifications and Tests", "was": "w10-t1" },
+      { "id": "reviewing-ai-written-code", "title": "Reviewing AI-Written Code", "was": "w10-t2" },
+      { "id": "debugging-and-sub-agents", "title": "Debugging, Changing Code, and Sub-Agents", "was": "w10-t3" },
+      { "id": "spec-driven-build-with-tests", "title": "Spec-Driven Build With Tests", "lab": true, "was": "w10-lab" }
+    ] },
+    { "key": "building-ai-applications", "stage": 5, "title": "Building AI Applications", "focus": "Description and Discernment", "lessons": [
+      { "id": "from-chat-to-api", "title": "From Chat to API", "was": "w11-t1" },
+      { "id": "a-first-api-program", "title": "A First API Program and What It Costs", "was": "w11-t2" },
+      { "id": "tool-use", "title": "Tool Use", "was": "w11-t3" },
+      { "id": "workflows-and-agents", "title": "Workflows and Agents", "was": "w11-t4" },
+      { "id": "first-api-program-with-tool-use", "title": "First API Program With Tool Use", "lab": true, "was": "w11-lab" },
+      { "id": "retrieval-augmented-generation", "title": "Retrieval-Augmented Generation", "was": "w12-t1" },
+      { "id": "evaluation", "title": "Evaluation", "was": "w12-t2" },
+      { "id": "mcp-from-the-inside", "title": "MCP From the Inside", "was": "w12-t3" },
+      { "id": "mini-rag-app-or-mcp-server", "title": "Mini RAG App or MCP Server With an Eval", "lab": true, "was": "w12-lab" }
+    ] },
+    { "key": "ai-in-organizations", "stage": 6, "title": "AI in Organizations", "focus": "Diligence", "lessons": [
+      { "id": "choosing-tools-for-an-organization", "title": "Choosing Tools for an Organization", "was": "w14-t1" },
+      { "id": "data-governance-and-local-models", "title": "Data Governance and Local Models", "was": "w14-t2" },
+      { "id": "bias-reliability-and-accountability", "title": "Bias, Reliability, and Accountability", "was": "w14-t3" },
+      { "id": "workforce-effects-and-ai-use-policy", "title": "Workforce Effects and AI-Use Policy", "was": "w14-t4" }
+    ] },
+    { "key": "final-project", "unnumbered": true, "stage": 7, "title": "Final Project", "lessons": [
+      { "id": "the-final-project", "title": "The Final Project", "was": "w10-t4" },
+      { "id": "final-project-draft-and-peer-review", "title": "Final Project Draft and Peer Review", "lab": true, "was": "w14-lab" },
+      { "id": "final-project-presentations", "title": "Final Project Presentations", "was": "w15-t1" },
+      { "id": "final-project-submission", "title": "Final Project Submission", "lab": true, "was": "w15-lab" }
+    ] },
+    { "key": "closing-lesson", "unnumbered": true, "stage": 7, "title": "Closing Lesson", "lessons": [
+      { "id": "course-synthesis", "title": "Course Synthesis", "was": "w15-t2" }
+    ] }
   ],
   "projects": [
-    { "slug": "personal-assistant", "name": "Build a Personal Assistant", "weeks": [4, 8], "tag": "draft", "about": "Set up a Claude project that knows how you work and can reach your task list and notes through connectors such as Todoist and Notion." }
+    { "slug": "personal-assistant", "name": "Build a Personal Assistant", "chapters": ["context-and-memory", "customizing-agents"], "tag": "draft", "about": "Set up a Claude project that knows how you work and can reach your task list and notes through connectors such as Todoist and Notion." }
   ],
   "appendix": [
     { "slug": "tokenization", "name": "How Tokenization Works", "about": "How text is split into tokens, how a tokenizer is built, and why different models count the same text differently." },
     { "slug": "history-of-ai", "name": "The History of AI", "about": "From the first ideas about thinking machines to today's large language models: the main approaches, the booms and winters, and the breakthroughs behind modern AI." }
   ],
   "demos": [
-    { "slug": "tokenizer", "name": "Tokenizer Explorer", "weeks": [1], "lessons": ["w01-t3"], "about": "Split any text with the real tokenizers from OpenAI, Meta, and Google, and compare how many tokens each one uses." },
-    { "slug": "next-token-sampler", "name": "Next-Token Sampler", "weeks": [1], "about": "Watch a model pick one token at a time, and see why the same prompt gives different answers on different runs." },
-    { "slug": "attention", "name": "Attention Explorer", "weeks": [1], "tag": "new", "about": "Click a word and see which earlier words it pays attention to, and how that context changes what the word means." },
-    { "slug": "context-window", "name": "Context Window Budget", "weeks": [2, 9], "about": "Fill a context window with instructions, files, and conversation, and see what gets crowded out." },
-    { "slug": "prompt-injection", "name": "Prompt Injection Sandbox", "weeks": [8], "about": "Hide instructions in a document and see when an agent follows them and which safeguards stop it." },
-    { "slug": "tool-use-tracer", "name": "Tool-Use Tracer", "weeks": [11], "about": "Step through one tool call, from the model's request to the program's reply and back." },
-    { "slug": "rag-explorer", "name": "Retrieval and Evaluation Explorer", "weeks": [12], "about": "Change how documents are chunked and retrieved, then score the answers against a test set." }
+    { "slug": "tokenizer", "name": "Tokenizer Explorer", "chapters": ["ai-models"], "lessons": ["large-language-models"], "about": "Split any text with the real tokenizers from OpenAI, Meta, and Google, and compare how many tokens each one uses." },
+    { "slug": "next-token-sampler", "name": "Next-Token Sampler", "chapters": ["ai-models"], "about": "Watch a model pick one token at a time, and see why the same prompt gives different answers on different runs." },
+    { "slug": "attention", "name": "Attention Explorer", "chapters": ["ai-models"], "tag": "new", "about": "Click a word and see which earlier words it pays attention to, and how that context changes what the word means." },
+    { "slug": "context-window", "name": "Context Window Budget", "chapters": ["context-and-memory", "coding-with-ai"], "about": "Fill a context window with instructions, files, and conversation, and see what gets crowded out." },
+    { "slug": "prompt-injection", "name": "Prompt Injection Sandbox", "chapters": ["unattended-agents"], "about": "Hide instructions in a document and see when an agent follows them and which safeguards stop it." },
+    { "slug": "tool-use-tracer", "name": "Tool-Use Tracer", "chapters": ["building-ai-applications"], "about": "Step through one tool call, from the model's request to the program's reply and back." },
+    { "slug": "rag-explorer", "name": "Retrieval and Evaluation Explorer", "chapters": ["building-ai-applications"], "about": "Change how documents are chunked and retrieved, then score the answers against a test set." }
   ]
 }

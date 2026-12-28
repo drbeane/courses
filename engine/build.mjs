@@ -79,25 +79,51 @@ function buildCourse(base) {
   const T = (titleCase, sentence) => (course.sentenceCase ? sentence : titleCase);
   const hasAssess = has('content/assessments.md');
 
+  // A course is divided into weeks or into chapters. Weeks are listed in "weeks" in course.json, and
+  // their lesson pages are named wNN-tN. Chapters are listed in "chapters", each with a key, a title,
+  // a stage and its lessons in order. Chapters are numbered here, by their place in the list, so they
+  // can be reordered without renaming anything; one marked "unnumbered" goes by its title. A lesson in
+  // a chapter has its own "id", which is its file name and address, and "was" lists an old address
+  // that should redirect to it.
+  const byChapter = !!course.chapters;
+  if (byChapter) {
+    let n = 0;
+    course.weeks = course.chapters.map((c) => ({ key: c.key, n: c.unnumbered ? 0 : ++n, stage: c.stage, topic: c.title, focus: c.focus, topics: c.lessons }));
+  }
+  const UNIT = byChapter ? 'Chapter' : 'Week';
+  const unitName = (wk) => (wk.n ? `${UNIT} ${wk.n}` : wk.topic);
+  const unitId = (wk) => wk.key || `w${pad(wk.n)}`;
+  // The weeks or chapters a demo or project goes with: "weeks" holds numbers, "chapters" holds keys.
+  const unitsFor = (d) => (byChapter ? (d.chapters || []).map((k) => {
+    const wk = course.weeks.find((w) => w.key === k);
+    if (!wk) throw new Error(`${base}: "${d.slug}" names a chapter that is not in course.json: ${k}`);
+    return wk;
+  }) : (d.weeks || []).map((n) => course.weeks.find((w) => w.n === n) || { n }));
+
   // Every topic in order, with what has been posted for it. A topic is a title, or an object with
   // a title and optionally "lab", "optional", "assess" and "tag". A week with an "assignment" also gets a lab page.
   // "tag" is "new" or "updated", and shows that label beside the lesson. A demo can carry one too.
   // With "lessonNumbers", lesson L of week NN has the course number NN-LL.
   const items = course.weeks.flatMap((wk) => {
     const make = (key, t, label, n) => {
-      const id = `w${pad(wk.n)}-${key}`;
+      const id = t.id || `w${pad(wk.n)}-${key}`;
       return {
-        id, wk, label, title: t.title ?? t, num: n ? `${pad(wk.n)}-${pad(n)}` : '', assess: t.assess || [], optional: !!t.optional, tag: STATUS[t.tag] ? t.tag : '',
+        id, wk, label, was: t.was, title: t.title ?? t, num: n ? `${pad(wk.n)}-${pad(n)}` : '', assess: t.assess || [], optional: !!t.optional, tag: STATUS[t.tag] ? t.tag : '',
         lesson: has(`content/lessons/${id}.md`), slides: has(`content/slides/${id}.md`),
       };
     };
+    if (byChapter) {
+      let n = 0;
+      return wk.topics.map((t) => make('', t, t.lab ? 'Lab' : `${course.topicLabel || 'Topic'} ${++n}`, t.lab ? 0 : n));
+    }
     const list = wk.topics.map((t, i) => make(`t${i + 1}`, t, t.lab ? 'Lab' : `${course.topicLabel || 'Topic'} ${i + 1}`, i + 1));
     if (wk.assignment) list.push(make('lab', wk.assignment, 'Lab'));
     return list;
   });
   const statusTag = (x) => (STATUS[x.tag] ? `<span class="tag ${x.tag}">${STATUS[x.tag]}</span>` : '');
   const byNum = new Map(items.map((s) => [s.num, s]));
-  const kicker = (s) => `Week ${s.wk.n}, ${s.label === 'Lab' ? text.labKicker || 'Lab' : s.label}${s.optional ? ', Optional' : ''}${s.tag ? `, ${STATUS[s.tag]}` : ''}`;
+  const place = (s) => [unitName(s.wk), s.label === 'Lab' ? text.labKicker || 'Lab' : s.wk.n || !byChapter ? s.label : ''].filter(Boolean).join(', ');
+  const kicker = (s) => `${place(s)}${s.optional ? ', Optional' : ''}${s.tag ? `, ${STATUS[s.tag]}` : ''}`;
   // The posted demos that list this lesson under "lessons" in course.json.
   const demosFor = (s) => course.demos.filter((d) => (d.lessons || []).includes(s.id) && has(`content/demos/${d.slug}.html`));
 
@@ -250,8 +276,10 @@ ${frag}
   function home() {
     const steps = course.stages.map((st) => {
       const weeks = course.weeks.filter((w) => w.stage === st.n).map((w) =>
-        `<li><a href="/lessons/#w${pad(w.n)}"><span class="wk">Week ${w.n}</span><span class="tp">${esc(w.topic)}</span><span class="as">${w.assignment && !course.homeLessonCounts ? esc(w.assignment) : `${w.topics.length} ${w.topics.length === 1 ? 'lesson' : 'lessons'}`}</span></a></li>`
-      ).join('');
+        {
+        const count = byChapter ? w.topics.filter((t) => !t.lab).length : w.topics.length;
+        return `<li><a href="/lessons/#${unitId(w)}"><span class="wk">${w.n ? unitName(w) : ''}</span><span class="tp">${esc(w.topic)}</span><span class="as">${w.assignment && !course.homeLessonCounts ? esc(w.assignment) : `${count} ${count === 1 ? 'lesson' : 'lessons'}`}</span></a></li>`;
+      }).join('');
       return `<section class="step s${st.n}"><h2>${esc(st.name)}</h2><ol>${weeks}</ol></section>`;
     }).join('\n');
     return page({
@@ -276,10 +304,14 @@ ${steps}
         const name = posted ? `<a href="/${kind}/${s.id}/">${esc(s.title)}</a>` : `<span>${esc(s.title)}</span>`;
         return `<li><span class="sn">${s.label}</span><span class="nm">${name}${isLessons ? tags(s) : ''}</span>${posted ? '' : '<span class="soon">Not posted yet</span>'}</li>`;
       }).join('');
-      return `<section class="week s${wk.stage}" id="w${pad(wk.n)}">
-  <header><p class="wk">Week ${wk.n}</p><h2>${esc(wk.topic)}</h2></header>
+      const labs = byChapter ? wk.topics.filter((t) => t.lab).map((t) => t.title) : [];
+      const about = byChapter
+        ? [labs.length ? `Assignment${labs.length > 1 ? 's' : ''}: ${labs.join('; ')}.` : '', wk.focus ? `4D focus: ${wk.focus}.` : ''].filter(Boolean).join(' ')
+        : wk.focus ? `Assignment: ${wk.assignment}. This week's focus: ${wk.focus}.` : '';
+      return `<section class="week s${wk.stage}" id="${unitId(wk)}">
+  <header>${wk.n ? `<p class="wk">${unitName(wk)}</p>` : ''}<h2>${esc(wk.topic)}</h2></header>
   <ul class="sess">${rows}</ul>
-  ${isLessons && wk.focus ? `<p class="about">Assignment: ${esc(wk.assignment)}. This week's focus: ${esc(wk.focus)}.</p>` : ''}
+  ${isLessons && about ? `<p class="about">${esc(about)}</p>` : ''}
 </section>`;
     }).join('\n');
     return page({
@@ -344,8 +376,10 @@ ${blocks}
     }
     // A slide holding only {{widget name}} shows that lesson widget, titled from the widget's own
     // header, with the header itself hidden (see "Widgets on slides" in deck.css).
-    const slides = parts.map((part) => {
-      const html = mdToHtml(part.trim(), `slides ${s.id}`);
+    const slides = parts.map((part, i) => {
+      let html = mdToHtml(part.trim(), `slides ${s.id}`);
+      // A course in chapters gets each deck's chapter and lesson number here, under the title.
+      if (byChapter && i === 0) html = html.replace('</h1>', `</h1>\n<h3>${esc(place(s))}</h3>`);
       const w = html.trim().match(/^<p>\{\{widget ([a-z0-9-]+)\}\}<\/p>$/);
       if (w) {
         const frag = read(`content/widgets/${w[1]}.html`);
@@ -368,7 +402,7 @@ ${DECK_FONTS}
 ${slides}
 </div>
 <div class="bar">
-  <a href="/slides/#w${pad(s.wk.n)}">All slides</a>
+  <a href="/slides/#${unitId(s.wk)}">All slides</a>
   ${s.lesson ? `<a href="/lessons/${s.id}/">Read the lesson</a>` : ''}
   <span class="grow"></span>
   <button id="prev" aria-label="Previous slide">Back</button>
@@ -384,11 +418,14 @@ ${diagramScript(slides)}</body>
   }
 
   // ---------- Demos ----------
-  const demoWeeks = (d) => `Week${d.weeks.length > 1 ? 's' : ''} ${d.weeks.join(' and ')}`;
+  const demoWeeks = (d) => {
+    const units = unitsFor(d);
+    return `${UNIT}${units.length > 1 ? 's' : ''} ${units.map((w) => w.n || w.topic).join(' and ')}`;
+  };
   function demos() {
     const list = course.demos.map((d) => {
       const posted = has(`content/demos/${d.slug}.html`);
-      const wk = course.weeks.find((w) => w.n === d.weeks[0]);
+      const wk = unitsFor(d)[0];
       return `<li class="demo s${wk.stage}">
   <h2>${posted ? `<a href="/demos/${d.slug}/">${esc(d.name)}</a>` : esc(d.name)}${statusTag(d)}</h2>
   <p>${esc(d.about)}</p>
@@ -408,7 +445,7 @@ ${list ? `<ul class="demos">\n${list}\n</ul>` : '<p class="empty">No demos yet. 
   // demo's name. Its styles are scoped to ".dx", and it takes the color of its first week's stage.
   // A course with "demoHelper" loads the shared drawing helper, engine/demo.js, before the demo.
   function demoPage(d, fragment) {
-    const wk = course.weeks.find((w) => w.n === d.weeks[0]);
+    const wk = unitsFor(d)[0];
     const goes = (d.lessons || []).map((id) => items.find((s) => s.id === id && s.lesson)).filter(Boolean);
     if (course.demoHelper) fragment = `<script src="/assets/demo.js"></script>\n${fragment}`;
     return page({
@@ -418,7 +455,7 @@ ${list ? `<ul class="demos">\n${list}\n</ul>` : '<p class="empty">No demos yet. 
 <div class="dx s${wk.stage}">
 ${fragment}
 </div>
-${goes.length ? `<p class="goes s${wk.stage}">Goes with ${goes.map((s) => `<a href="/lessons/${s.id}/">Week ${s.wk.n}: ${esc(s.title)}</a>`).join(', ')}.</p>` : ''}`,
+${goes.length ? `<p class="goes s${wk.stage}">Goes with ${goes.map((s) => `<a href="/lessons/${s.id}/">${unitName(s.wk)}: ${esc(s.title)}</a>`).join(', ')}.</p>` : ''}`,
     });
   }
 
@@ -475,10 +512,11 @@ ${goes.length ? `<p class="goes s${wk.stage}">Goes with ${goes.map((s) => `<a hr
 
   function glossary() {
     const terms = glossTerms;
-    const lessonName = (s) => course.lessonNumbers ? `${s.num}: ${esc(s.title)}` : `Week ${s.wk.n}, ${s.label}: ${esc(s.title)}`;
+    const where = (s) => (byChapter ? place(s) : `Week ${s.wk.n}, ${s.label}`);
+    const lessonName = (s) => course.lessonNumbers ? `${s.num}: ${esc(s.title)}` : `${esc(where(s))}: ${esc(s.title)}`;
     const list = terms.map((t) => {
       const id = slug(t.term);
-      const from = t.from.map((s) => `<a href="/lessons/${s.id}/">${course.lessonNumbers ? s.num : `Week ${s.wk.n}`}: ${esc(s.title)}</a>`).join(', ');
+      const from = t.from.map((s) => `<a href="/lessons/${s.id}/">${course.lessonNumbers ? s.num : unitName(s.wk)}: ${esc(s.title)}</a>`).join(', ');
       const def = marked.parseInline(t.def.replace(/^[a-z]/, (c) => c.toUpperCase()));
       const d = details.get(t.term.toLowerCase());
       const name = marked.parseInline(t.term);
@@ -520,10 +558,10 @@ ${terms.length ? `<div class="gfilter">
   // ---------- Projects and Appendix ----------
   function listPage({ section, title, intro, entries, cls }) {
     const list = entries.map((p) => {
-      const wk = p.weeks && course.weeks.find((w) => w.n === p.weeks[0]);
+      const wk = unitsFor(p)[0];
       return `<li class="demo${wk ? ` s${wk.stage}` : ''}">
   <h2><a href="/${section}/${p.slug}/">${esc(p.name)}</a>${statusTag(p)}</h2>
-  <p>${esc(p.about)}</p>${p.weeks ? `\n  <p class="about">Draws on ${demoWeeks(p)}</p>` : ''}
+  <p>${esc(p.about)}</p>${unitsFor(p).length ? `\n  <p class="about">Draws on ${demoWeeks(p)}</p>` : ''}
 </li>`;
     }).join('\n');
     return page({
@@ -537,7 +575,7 @@ ${terms.length ? `<div class="gfilter">
   function entryPage({ section, title, p }) {
     const md = read(`content/${section}/${p.slug}.md`).replace(/^# .*\n+/, '');
     const { html, toc } = render(md, `${section} ${p.slug}`);
-    const wk = p.weeks && course.weeks.find((w) => w.n === p.weeks[0]);
+    const wk = unitsFor(p)[0];
     return page({
       title: p.name,
       section,
@@ -583,10 +621,28 @@ ${terms.length ? `<div class="gfilter">
       return { u: `/${base}${url}`, t: title, w: where, h: heads, x: plain(md.replace(/^# .*\n+/, '')) };
     };
     return JSON.stringify([
-      ...items.filter((s) => s.lesson).map((s) => entry(`/lessons/${s.id}/`, s.title, `Week ${s.wk.n}, ${s.label}`, read(`content/lessons/${s.id}.md`))),
+      ...items.filter((s) => s.lesson).map((s) => entry(`/lessons/${s.id}/`, s.title, byChapter ? place(s) : `Week ${s.wk.n}, ${s.label}`, read(`content/lessons/${s.id}.md`))),
       ...projects.map((p) => entry(`/projects/${p.slug}/`, p.name, 'Project', read(`content/projects/${p.slug}.md`))),
       ...appendix.map((p) => entry(`/appendix/${p.slug}/`, p.name, 'Appendix', read(`content/appendix/${p.slug}.md`))),
     ]);
+  }
+
+  // A lesson's old address, from "was" in course.json, sends the reader to the new one. The script
+  // keeps any "#section" in the link.
+  function moved(s, kind) {
+    const to = `/${base}/${kind}/${s.id}/`;
+    return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>${esc(`${s.title} | ${course.title}`)}</title>
+<meta name="robots" content="noindex">
+<script>location.replace(${JSON.stringify(to)} + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=${to}"></noscript>
+</head>
+<body><p>This page has moved to <a href="/${kind}/${s.id}/">${esc(s.title)}</a>.</p></body>
+</html>
+`;
   }
 
   // ---------- Write the course ----------
@@ -615,6 +671,8 @@ ${terms.length ? `<div class="gfilter">
   for (const s of items) {
     if (s.lesson) out(`lessons/${s.id}/index.html`, lesson(s));
     if (s.slides) out(`slides/${s.id}/index.html`, deck(s));
+    if (s.was && s.lesson) out(`lessons/${s.was}/index.html`, moved(s, 'lessons'));
+    if (s.was && s.slides) out(`slides/${s.was}/index.html`, moved(s, 'slides'));
   }
   for (const d of course.demos) {
     const src = `content/demos/${d.slug}.html`;

@@ -105,7 +105,7 @@ A model knows nothing about events after its cutoff unless a tool, such as web s
 
 How a model chooses each next token.
 
-Instead of always taking the single most likely token, the model picks from the likely options at random, weighted by their probabilities. Sampling is why the same prompt can give different answers on different runs, and why a model's wording varies even when its facts don't. Settings such as temperature (Week 11) control how much randomness there is.
+Instead of always taking the single most likely token, the model picks from the likely options at random, weighted by their probabilities. Sampling is why the same prompt can give different answers on different runs, and why a model's wording varies even when its facts don't. Settings such as temperature (see [A First API Program and What It Costs](/lessons/a-first-api-program/)) control how much randomness there is.
 
 ### Resources
 
@@ -151,7 +151,7 @@ Two products can use the same model and still feel very different because their 
 
 A framework for working with AI from Anthropic's AI Fluency course, created by Rick Dakan and Joseph Feller.
 
-Its four skills are Delegation (what to hand to AI), Description (how to communicate the task), Discernment (judging what comes back), and Diligence (taking responsibility for the result). The skills work as a cycle rather than a checklist, and each week of this course emphasizes one of them.
+Its four skills are Delegation (what to hand to AI), Description (how to communicate the task), Discernment (judging what comes back), and Diligence (taking responsibility for the result). The skills work as a cycle rather than a checklist, and each lesson in this course emphasizes one of them.
 
 ### Resources
 
@@ -184,7 +184,7 @@ That means stating the goal, the context the AI can't know, the constraints, the
 
 The third D: judging what comes back.
 
-Discernment means checking facts and sources, noticing what is missing, spotting when the AI has misunderstood the task, and deciding whether the output is fit for its purpose. It applies to the process as well as the product: whether an agent took sensible steps, not just whether its result looks right. Week 3 is about this skill.
+Discernment means checking facts and sources, noticing what is missing, spotting when the AI has misunderstood the task, and deciding whether the output is fit for its purpose. It applies to the process as well as the product: whether an agent took sensible steps, not just whether its result looks right. The Evaluating AI Output chapter is about this skill.
 
 ### Resources
 
@@ -360,7 +360,7 @@ It holds the system prompt, instructions, memory, the conversation so far, files
 
 Instructions placed in the context before the conversation begins.
 
-In a chat product the vendor writes it: it can give the date, list the tools the model can use, and set how it should behave. You usually can't see it, and it is one reason the same model behaves differently in different products. When you build with the API (Week 11), you write the system prompt yourself.
+In a chat product the vendor writes it: it can give the date, list the tools the model can use, and set how it should behave. You usually can't see it, and it is one reason the same model behaves differently in different products. When you build with the API (see [A First API Program and What It Costs](/lessons/a-first-api-program/)), you write the system prompt yourself.
 
 ### Resources
 
@@ -506,7 +506,7 @@ Running every version against the same inputs shows whether a change helped, ins
 
 An unusual input that is likely to expose a weakness.
 
-Examples: an empty document, a very long one, a request in another language, a question with no good answer, or data in an unexpected format. Including a few in a test set catches problems that ordinary inputs miss. In software (Week 10), edge cases are where tests earn their keep.
+Examples: an empty document, a very long one, a request in another language, a question with no good answer, or data in an unexpected format. Including a few in a test set catches problems that ordinary inputs miss. In software (see [Specifications and Tests](/lessons/specifications-and-tests/)), edge cases are where tests earn their keep.
 
 ### Resources
 
@@ -516,7 +516,7 @@ Examples: an empty document, a very long one, a request in another language, a q
 
 Measuring how well a prompt or system performs against stated criteria, using a test set and a way to score the results.
 
-Evaluation turns "it seems better" into evidence. In Week 2 it means checking a prompt's outputs against a short list of criteria; in Week 12 it becomes a systematic test of an AI application, graded by code, by a model, or by people.
+Evaluation turns "it seems better" into evidence. In [Testing and Revising Prompts](/lessons/testing-and-revising-prompts/) it means checking a prompt's outputs against a short list of criteria; in [Evaluation](/lessons/evaluation/) it becomes a systematic test of an AI application, graded by code, by a model, or by people.
 
 ### Resources
 
@@ -764,7 +764,7 @@ The first line usually holds the column names. Every spreadsheet and data tool r
 
 A plain-text format for structured records, written with curly braces, square brackets, and `"name": value` pairs.
 
-JSON can hold nested data, such as a person with a list of addresses, which a CSV table can't. Programs and APIs exchange data as JSON, and in Week 11 you'll ask models to answer in it so a program can read the result.
+JSON can hold nested data, such as a person with a list of addresses, which a CSV table can't. Programs and APIs exchange data as JSON, and in [A First API Program and What It Costs](/lessons/a-first-api-program/) you'll ask models to answer in it so a program can read the result.
 
 ### Resources
 

@@ -5,6 +5,11 @@ entry when a decision is made, and mark each item's status.
 
 ## Log
 
+- **2026-12-28: Weeks become chapters.** The course is organized in 13 chapters in five parts, so that
+  content is not tied to the calendar. Chapters, due dates, and milestones will be mapped to weeks later.
+  All 58 lessons and 15 labs are kept. Always-on agents moved ahead of coding, into Unattended Agents and
+  Security. Getting Started With AI Tools, Context and Memory, and AI in Organizations have no lab for now.
+  Older entries below use the week and topic numbers of the time. **Done.** Still open: the schedule.
 - **2026-11-15: Markdown moves to Week 2.** Students have had a week of basic chat by then, so Markdown
   is introduced as an output format alongside the context window, ahead of the source work in Week 4.
   The new lesson covers Markdown as a good format for AI output (for example, a research summary saved

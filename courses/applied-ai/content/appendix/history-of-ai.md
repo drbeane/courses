@@ -94,13 +94,13 @@ On November 30, 2022, OpenAI released **ChatGPT**, a free chat interface to a tu
 
 Competitors followed quickly. Anthropic released **Claude** in March 2023, and Google, Meta, Microsoft, and others released or built on their own models. Several of the main developments since then are topics in this course:
 
-- **Larger context windows**, from a few thousand tokens to hundreds of thousands and more (Week 2).
-- **Multimodal models** that read images, documents, and audio as well as text (Week 5).
-- **Reasoning models** that work through a problem step by step before answering, usually at greater cost (Weeks 1 and 3).
-- **Tool use and agents**: models that search the web, run code, use connectors, and take actions on a computer (Weeks 6 to 13).
+- **Larger context windows**, from a few thousand tokens to hundreds of thousands and more (see [Tokens and the Context Window](/lessons/tokens-and-the-context-window/)).
+- **Multimodal models** that read images, documents, and audio as well as text (see [Creating Files, Multimodal Input, and Generative Media](/lessons/creating-files-and-media/)).
+- **Reasoning models** that work through a problem step by step before answering, usually at greater cost (see [Reasoning and Choosing a Model](/lessons/reasoning-and-choosing-a-model/)).
+- **Tool use and agents**: models that search the web, run code, use connectors, and take actions on a computer (see [From Chat to Agent](/lessons/from-chat-to-agent/)).
 - **Open-weight models** whose parameters are published, so anyone can run and modify them.
 
-Concern grew alongside capability. Researchers, companies, and governments began to take seriously questions about misinformation, bias, privacy, jobs, copyright, security, and the risks of increasingly capable systems. The European Union passed the **AI Act** in 2024, and many organizations now publish rules for how their people may use AI. Week 14 looks at AI in organizations.
+Concern grew alongside capability. Researchers, companies, and governments began to take seriously questions about misinformation, bias, privacy, jobs, copyright, security, and the risks of increasingly capable systems. The European Union passed the **AI Act** in 2024, and many organizations now publish rules for how their people may use AI. The AI in Organizations chapter looks at these questions, starting with [Choosing Tools for an Organization](/lessons/choosing-tools-for-an-organization/).
 
 ## Patterns Worth Noticing
 
