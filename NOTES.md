@@ -4,6 +4,11 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-28: Applied AI dataset for the Data-to-Deliverable lab
+
+- Added `content/files/workshop-attendance.csv`, 612 rows of synthetic data, with a description on the lab page. The Research Brief lab and Data Analysis lesson link to it. The answer key is not in this repo.
+- `engine/build.mjs`: a course's `content/files/` is now served at `/<course>/files/`. No other course has that folder yet.
+
 ## 2026-12-28: Applied AI fixes after an outside review
 
 - Research Brief lab: the citation audit now comes before the brief, and the audit table records what the student did with each claim.

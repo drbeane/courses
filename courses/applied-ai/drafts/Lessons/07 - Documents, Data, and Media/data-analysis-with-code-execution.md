@@ -100,7 +100,7 @@ An uploaded file goes to the vendor's servers. Before uploading data, think abou
 
 A useful test: if you wouldn't email it to a stranger, don't upload it to a consumer AI tool.
 
-When a dataset has sensitive columns that the analysis doesn't need, remove them first. For example, delete the name and email columns before you upload. Replacing names with ID numbers is not enough, because an ID can still be traced to a person. So can a combination of ordinary details, such as major, hometown, and graduation year. For this course, use public data or the dataset provided.
+When a dataset has sensitive columns that the analysis doesn't need, remove them first. For example, delete the name and email columns before you upload. Replacing names with ID numbers is not enough, because an ID can still be traced to a person. So can a combination of ordinary details, such as major, hometown, and graduation year. For this course, use public data or the provided [Workshop Attendance dataset](/lessons/data-to-deliverable-package/#provided-dataset).
 
 ## Key Terms
 

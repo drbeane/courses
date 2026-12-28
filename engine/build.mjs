@@ -651,6 +651,8 @@ ${terms.length ? `<div class="gfilter">
   if (has('style.css')) fs.copyFileSync(path.join(dir, 'style.css'), path.join(dist, base, 'style.css'));
   // Lesson images are served from /<course>/images/.
   if (has('content/images')) fs.cpSync(path.join(dir, 'content/images'), path.join(dist, base, 'images'), { recursive: true });
+  // Files for students to download, such as datasets, are served from /<course>/files/.
+  if (has('content/files')) fs.cpSync(path.join(dir, 'content/files'), path.join(dist, base, 'files'), { recursive: true });
   out('index.html', home());
   out('lessons/index.html', index('lessons'));
   out('slides/index.html', index('slides'));

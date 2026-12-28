@@ -51,4 +51,4 @@ Audit at least **10**. Start with the claims your brief is likely to depend on, 
 - Claude Academy: **Claude 101**, lessons on files and creating content
 - Finish **AI capabilities and limitations**
 - Optional: **AI Fluency for creative work**
-- Find a messy dataset (500+ rows), or use the one provided
+- Find a messy dataset (500+ rows), or use the provided [Workshop Attendance dataset](/lessons/data-to-deliverable-package/#provided-dataset)

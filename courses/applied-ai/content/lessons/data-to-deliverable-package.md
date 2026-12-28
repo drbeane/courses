@@ -2,12 +2,31 @@
 
 **COSC-300/500 Applied AI Essentials** · 4D focus: Description
 
+## Provided Dataset
+
+You can bring your own dataset or use the [Workshop Attendance dataset](/files/workshop-attendance.csv), a CSV file with 612 rows. It is synthetic: it was made up for this course and describes no real people or events, so you can upload it to any of the tools we use.
+
+The file is an export from a program that ran workshops from January through June 2026. The coordinator is planning the next round and wants to know which format, online or in person, has better attendance. Each row describes one scheduled session. The export hasn't been cleaned.
+
+| Column | What it holds |
+|---|---|
+| `session_id` | The permanent ID of the session |
+| `session_date` | The scheduled date, as year-month-day |
+| `format` | Online or in person |
+| `session_type` | A lecture or a small-group studio |
+| `status` | Whether the session was held or cancelled |
+| `registered` | The number of people who registered for the session |
+| `attended` | The number of registered people who came |
+| `feedback_forms` | The number of feedback forms returned. A blank means the count wasn't recorded. |
+
+Keep the original file unchanged, and work on a copy.
+
 ## Guided Practice
 
-Using your dataset (or the provided one):
+Using your dataset or the provided one:
 
 1. Upload it and ask for a cleaning plan. Approve it or change it.
-2. Run two analyses that answer questions you care about.
+2. Run two analyses that answer questions you care about. If you use the provided dataset, make one of them the coordinator's question, and say exactly what you mean by "better attendance."
 3. Start your **verification log**: which numbers you recomputed, and anything you found wrong.
 
 This is the first half of the assignment.
@@ -23,7 +42,7 @@ Complete the deliverable from the analysis you did in the guided practice:
 
 ## Assignment: Data-to-Deliverable Package
 
-Take a provided or self-sourced dataset of at least 500 rows, with some mess. Have AI clean and analyze it, then produce the report, deck, labeled image or diagram, and verification log described above.
+Take the provided dataset, or one you found yourself with at least 500 rows and some mess. Have AI clean and analyze it, then produce the report, deck, labeled image or diagram, and verification log described above.
 
 **500 extension:** add a methods appendix explaining each analysis step the AI ran and one alternative analysis you considered and rejected.
 

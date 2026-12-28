@@ -5,7 +5,9 @@ COSC-300/500 Applied AI Essentials
 
 ## Guided Practice
 
-1. Load your dataset and ask for a first look: rows, columns, missing values, and problems.
+Use your own dataset or the [Workshop Attendance dataset](/files/workshop-attendance.csv) (612 rows, synthetic).
+
+1. Load the dataset and ask for a first look: rows, columns, missing values, and problems.
 2. Get a cleaning plan, then approve or change each step before it runs.
 3. Run two analyses that answer specific questions about the data.
 4. Start your verification log by recomputing one number yourself.

@@ -21,7 +21,7 @@ Live site: https://drbeane.vercel.app/
   - `content/`: what the site publishes, cleaned of instructor and speaker notes.
     - `course.json`: weeks or chapters, topics, stages, demos, and the course's settings and page text.
     - `lessons/wNN-tN.md` and `slides/wNN-tN.md`: a topic appears as posted once its file exists. In a course with chapters, the files are named for each lesson's `id` instead.
-    - `demos/<slug>.html`, `widgets/<name>.html`, `images/`.
+    - `demos/<slug>.html`, `widgets/<name>.html`, `images/`, and `files/` for downloads such as datasets. These have no draft copy.
     - `resources.md`, and `assessments.md` where a course has one.
     - `changes.md` (optional): becomes a "What changed" page at `/changes/`. Its intro is `text.changes`.
   - `style.css` (optional): rules this course adds to the shared styles.

@@ -1,0 +1,613 @@
+session_id,session_date,format,session_type,status,registered,attended,feedback_forms
+WS-0366,2026-04-20,Online,Lecture,Held,89,72,10
+WS-0096,2026-01-30,Online,"Studio, small group",Held,15,5,0
+WS-0298,2026-03-31,Online,Lecture,Held,107,86,39
+WS-0340,2026-04-12,Online,"Studio, small group",Held,16,13,
+WS-0367,2026-04-20,In person,"Studio, small group",Held,18,17,7
+WS-0549,2026-06-15,In person,Lecture,Held,82,60,25
+WS-0060,2026-01-19,Online,"Studio, small group",Held,19,9,1
+WS-0229,2026-03-09,In person,Lecture,Held,94,63,13
+WS-0486,2026-05-27,Online,Lecture,Held,105,83,8
+WS-0332,2026-04-10,Online,"Studio, small group",Held,17,13,6
+WS-0256,2026-03-18,Online,"Studio, small group",Held,17,10,0
+WS-0395,2026-04-29,In person,"Studio, small group",Held,18,17,0
+WS-0573,2026-06-22,In person,Lecture,Held,84,65,4
+WS-0247,2026-03-15,In-person,"Studio, small group",Held,11,11,0
+WS-0153,2026-02-15,In person,Lecture,Held,91,63,
+WS-0102,2026-02-01,Online,Lecture,Held,81,64,
+WS-0437,2026-05-12,In person,Lecture,Held,103,78,36
+WS-0274,2026-03-23,Online,Lecture,Held,107,94,13
+WS-0263,2026-03-20,In person,"Studio, small group",Held,10,8,4
+WS-0393,2026-04-28,In person,Lecture,Held,87,62,10
+WS-0591,2026-06-28,In person,"Studio, small group",Held,15,15,0
+WS-0147,2026-02-13,In person,"Studio, small group",Held,20,18,3
+WS-0536,2026-06-11,Online,"Studio, small group",Held,19,13,1
+WS-0439,2026-05-12,In person,"Studio, small group",Held,18,17,8
+WS-0020,2026-01-06,Online,"Studio, small group",Held,20,10,2
+WS-0284,2026-03-26,Online,"Studio, small group",Held,20,10,4
+WS-0244,2026-03-14,Online,"Studio, small group",Held,20,12,3
+WS-0184,2026-02-24,Online,"Studio, small group",Held,16,12,5
+WS-0255,2026-03-17,In person,"Studio, small group",Held,13,11,
+WS-0196,2026-02-27,Online,"Studio, small group",Held,18,11,0
+WS-0578,2026-06-24,Online,Lecture,Held,84,74,
+WS-0405,2026-05-02,In person,Lecture,Held,93,55,15
+WS-0169,2026-02-20,In-person,Lecture,Held,85,65,13
+WS-0527,2026-06-08,In person,"Studio, small group",Held,18,17,
+WS-0072,2026-01-23,Online,"Studio, small group",Held,20,11,4
+WS-0398,2026-04-30,Online,Lecture,Held,83,68,33
+WS-0404,2026-05-01,Online,"Studio, small group",Held,19,13,4
+WS-0025,2026-01-08,In person,Lecture,Held,115,80,15
+WS-0517,2026-06-05,IN PERSON,Lecture,Held,87,56,23
+WS-0130,2026-02-09,online ,Lecture,Held,105,80,0
+WS-0136,2026-02-10,Online,"Studio, small group",Held,13,8,
+WS-0477,2026-05-24,In person,Lecture,Held,87,54,27
+WS-0368,2026-04-21,Online,"Studio, small group",Held,17,9,1
+WS-0546,2026-06-14,online ,Lecture,Held,114,95,21
+WS-0347,2026-04-14,In person,"Studio, small group",Held,13,13,6
+WS-0520,2026-06-06,online ,"Studio, small group",Held,18,12,6
+WS-0388,2026-04-27,Online,"Studio, small group",Held,11,7,1
+WS-0371,2026-04-22,In person,"Studio, small group",Held,17,17,5
+WS-0010,2026-01-03,Online,Lecture,Held,105,82,4
+WS-0538,2026-06-12,Online,Lecture,Held,83,66,9
+WS-0551,2026-06-16,In person,"Studio, small group",Held,20,20,9
+WS-0195,2026-02-27,In-person,"Studio, small group",Held,15,15,2
+WS-0043,2026-01-14,In person,"Studio, small group",Held,11,11,3
+WS-0375,2026-04-23,In person,"Studio, small group",Held,18,16,0
+WS-0204,2026-03-01,Online,"Studio, small group",Held,12,5,
+WS-0212,2026-03-04,Online,"Studio, small group",Held,12,8,0
+WS-0233,2026-03-10,In person,Lecture,Held,103,69,15
+WS-0452,2026-05-16,Online,"Studio, small group",Held,18,15,0
+WS-0123,2026-02-07,In person,"Studio, small group",Held,12,12,2
+WS-0358,2026-04-18,Online,Lecture,Held,116,92,31
+WS-0234,2026-03-11,online ,Lecture,Held,108,90,26
+WS-0291,2026-03-28,In person,"Studio, small group",Held,11,11,2
+WS-0558,2026-06-18,Online,Lecture,Held,99,80,30
+WS-0216,2026-03-05,Online,"Studio, small group",Held,18,11,1
+WS-0278,2026-03-24,Online,Lecture,Held,118,93,22
+WS-0378,2026-04-24,Online,Lecture,Held,91,71,23
+WS-0177,2026-02-22,In person,Lecture,Held,119,82,27
+WS-0481,2026-05-25,In-person,Lecture,Held,98,74,19
+WS-0045,2026-01-14,In person,Lecture,Held,84,49,24
+WS-0365,2026-04-20,In person,Lecture,Held,80,59,14
+WS-0544,2026-06-13,Online,"Studio, small group",Held,12,9,
+WS-0268,2026-03-21,Online,"Studio, small group",Held,11,7,1
+WS-0407,2026-05-02,IN PERSON,"Studio, small group",Held,10,10,3
+WS-0023,2026-01-07,In person,"Studio, small group",Held,15,13,6
+WS-0296,2026-03-30,Online,"Studio, small group",Held,18,9,3
+WS-0310,2026-04-03,Online,Lecture,Held,87,72,2
+WS-0458,2026-05-18,Online,Lecture,Held,87,74,30
+WS-0201,2026-03-01,In person,Lecture,Held,118,84,39
+WS-0387,2026-04-26,In person,"Studio, small group",Held,11,10,0
+WS-0132,2026-02-09,ONLINE,"Studio, small group",Held,14,6,3
+WS-0133,2026-02-09,In person,Lecture,Held,84,54,3
+WS-0490,2026-05-28,Online,Lecture,Held,91,75,2
+WS-0022,2026-01-07,ONLINE,Lecture,Held,107,85,21
+WS-0425,2026-05-08,In person,Lecture,Held,115,82,
+WS-0283,2026-03-26,In person,"Studio, small group",Held,14,12,1
+WS-0259,2026-03-18,In person,"Studio, small group",Held,11,9,3
+WS-0435,2026-05-11,In person,"Studio, small group",Held,17,16,4
+WS-0357,2026-04-17,In person,Lecture,Held,81,57,
+WS-0172,2026-02-20,Online,"Studio, small group",Held,16,8,4
+WS-0430,2026-05-09,Online,Lecture,Held,91,68,27
+WS-0209,2026-03-03,IN PERSON,Lecture,Held,104,79,29
+WS-0023,2026-01-07,In person,"Studio, small group",Held,15,13,6
+WS-0533,2026-06-10,In-person,Lecture,Held,105,77,1
+WS-0295,2026-03-30,In person,"Studio, small group",Held,16,15,3
+WS-0166,2026-02-19,Online,Lecture,Held,92,75,22
+WS-0390,2026-04-27,online ,Lecture,Held,102,87,19
+WS-0582,2026-06-25,Online,Lecture,Held,85,74,35
+WS-0188,2026-02-25,Online,"Studio, small group",Held,16,9,1
+WS-0434,2026-05-11,Online,Lecture,Held,120,108,15
+WS-0473,2026-05-23,IN PERSON,Lecture,Held,82,57,3
+WS-0495,2026-05-30,IN PERSON,"Studio, small group",Held,11,10,0
+WS-0168,2026-02-19,Online,"Studio, small group",Held,13,6,3
+WS-0453,2026-05-17,In person,Lecture,Held,97,68,12
+WS-0455,2026-05-17,In-person,"Studio, small group",Held,19,19,3
+WS-0064,2026-01-20,Online,"Studio, small group",Held,16,6,0
+WS-0165,2026-02-18,IN PERSON,Lecture,Held,104,66,16
+WS-0069,2026-01-22,In person,Lecture,Held,112,78,11
+WS-0463,2026-05-20,In person,"Studio, small group",Held,20,20,4
+WS-0042,2026-01-13,Online,Lecture,Held,91,69,33
+WS-0461,2026-05-19,In person,Lecture,Held,112,85,5
+WS-0315,2026-04-05,In person,"Studio, small group",Cancelled,15,,
+WS-0422,2026-05-07,Online,Lecture,Held,92,73,5
+WS-0230,2026-03-09,Online,Lecture,Held,118,82,16
+WS-0258,2026-03-18,Online,Lecture,Held,116,89,42
+WS-0319,2026-04-06,IN PERSON,"Studio, small group",Held,11,11,0
+WS-0103,2026-02-01,In person,"Studio, small group",Held,13,12,5
+WS-0460,2026-05-19,Online,"Studio, small group",Held,10,2,1
+WS-0149,2026-02-14,In person,Lecture,Held,86,65,17
+WS-0218,2026-03-06,Online,Lecture,Held,91,66,30
+WS-0313,2026-04-04,In person,Lecture,Cancelled,80,,
+WS-0557,2026-06-17,In person,Lecture,Held,108,70,0
+WS-0129,2026-02-08,In person,Lecture,Held,99,67,25
+WS-0499,2026-05-31,In person,"Studio, small group",Held,13,13,1
+WS-0074,2026-01-23,Online,Lecture,Held,85,71,19
+WS-0155,2026-02-16,In person,"Studio, small group",Held,16,15,4
+WS-0057,2026-01-18,In person,Lecture,Held,102,69,17
+WS-0303,2026-04-01,In person,"Studio, small group",Held,19,16,8
+WS-0199,2026-02-28,In person,"Studio, small group",Held,14,14,3
+WS-0456,2026-05-18,Online,"Studio, small group",Held,13,10,1
+WS-0569,2026-06-21,In person,Lecture,Cancelled,115,,
+WS-0044,2026-01-14,ONLINE,"Studio, small group",Held,12,6,3
+WS-0381,2026-04-25,In person,Lecture,Held,109,73,18
+WS-0514,2026-06-04,Online,Lecture,Held,117,102,49
+WS-0328,2026-04-09,Online,"Studio, small group",Held,15,8,0
+WS-0474,2026-05-23,Online,Lecture,Held,107,90,1
+WS-0101,2026-02-01,In person,Lecture,Held,105,71,17
+WS-0363,2026-04-19,IN PERSON,"Studio, small group",Held,11,11,5
+WS-0301,2026-04-01,In person,Lecture,Held,83,61,13
+WS-0503,2026-06-01,In person,"Studio, small group",Held,13,12,3
+WS-0142,2026-02-12,Online,Lecture,Held,106,83,11
+WS-0063,2026-01-20,In person,"Studio, small group",Held,17,15,3
+WS-0270,2026-03-22,Online,Lecture,Held,117,91,21
+WS-0093,2026-01-29,In person,Lecture,Held,99,66,3
+WS-0348,2026-04-15,Online,"Studio, small group",Held,11,8,4
+WS-0175,2026-02-21,In person,"Studio, small group",Held,12,12,1
+WS-0091,2026-01-28,In-person,"Studio, small group",Held,12,11,1
+WS-0181,2026-02-23,In person,Lecture,Held,112,84,21
+WS-0189,2026-02-25,In person,Lecture,Held,87,59,18
+WS-0309,2026-04-03,In person,Lecture,Held,116,84,40
+WS-0041,2026-01-13,In person,Lecture,Held,116,69,15
+WS-0529,2026-06-09,In person,Lecture,Held,112,79,25
+WS-0329,2026-04-09,In person,Lecture,Held,107,77,28
+WS-0250,2026-03-16,Online,Lecture,Held,97,74,14
+WS-0584,2026-06-25,Online,"Studio, small group",Held,19,13,1
+WS-0440,2026-05-13,ONLINE,"Studio, small group",Held,18,14,6
+WS-0576,2026-06-23,Online,"Studio, small group",Held,18,12,5
+WS-0445,2026-05-14,In person,Lecture,Held,111,88,36
+WS-0374,2026-04-22,ONLINE,Lecture,Held,112,95,
+WS-0484,2026-05-26,ONLINE,"Studio, small group",Held,13,7,2
+WS-0396,2026-04-29,ONLINE,"Studio, small group",Held,17,12,5
+WS-0014,2026-01-05,Online,Lecture,Held,109,82,15
+WS-0525,2026-06-08,In person,Lecture,Held,104,69,30
+WS-0535,2026-06-11,In person,"Studio, small group",Held,13,12,4
+WS-0004,2026-01-01,Online,"Studio, small group",Held,13,9,2
+WS-0221,2026-03-07,In-person,Lecture,Held,91,62,
+WS-0597,2026-06-29,In person,Lecture,Held,101,73,0
+WS-0066,2026-01-21,ONLINE,Lecture,Held,113,90,19
+WS-0282,2026-03-26,Online,Lecture,Held,83,65,28
+WS-0287,2026-03-27,In person,"Studio, small group",Cancelled,20,,
+WS-0308,2026-04-03,ONLINE,"Studio, small group",Held,11,7,0
+WS-0528,2026-06-09,ONLINE,"Studio, small group",Held,18,11,5
+WS-0018,2026-01-06,Online,Lecture,Held,90,65,30
+WS-0421,2026-05-07,In person,Lecture,Held,97,71,32
+WS-0302,2026-04-01,Online,Lecture,Held,118,93,44
+WS-0207,2026-03-02,In person,"Studio, small group",Held,17,13,5
+WS-0087,2026-01-27,In person,"Studio, small group",Held,11,11,4
+WS-0151,2026-02-15,In person,"Studio, small group",Held,18,16,4
+WS-0220,2026-03-06,ONLINE,"Studio, small group",Held,12,6,1
+WS-0203,2026-03-01,In person,"Studio, small group",Held,16,15,2
+WS-0124,2026-02-07,Online,"Studio, small group",Held,13,5,0
+WS-0408,2026-05-03,Online,"Studio, small group",Held,15,7,
+WS-0488,2026-05-27,Online,"Studio, small group",Held,10,6,3
+WS-0117,2026-02-05,In-person,Lecture,Held,110,86,35
+WS-0128,2026-02-08,Online,"Studio, small group",Held,20,10,1
+WS-0465,2026-05-20,In person,Lecture,Held,83,64,31
+WS-0107,2026-02-02,In person,"Studio, small group",Held,10,10,5
+WS-0154,2026-02-15,ONLINE,Lecture,Held,109,85,38
+WS-0318,2026-04-06,Online,Lecture,Held,86,74,22
+WS-0210,2026-03-03,Online,Lecture,Held,107,81,9
+WS-0531,2026-06-10,In person,"Studio, small group",Held,20,18,4
+WS-0389,2026-04-27,In person,Lecture,Held,112,83,9
+WS-0277,2026-03-24,In person,Lecture,Held,117,77,19
+WS-0143,2026-02-12,IN PERSON,"Studio, small group",Held,17,15,0
+WS-0135,2026-02-10,In person,"Studio, small group",Held,13,12,0
+WS-0238,2026-03-12,Online,Lecture,Held,84,73,
+WS-0469,2026-05-22,In person,Lecture,Held,95,77,18
+WS-0115,2026-02-04,In person,"Studio, small group",Held,16,15,5
+WS-0304,2026-04-01,Online,"Studio, small group",Held,14,8,4
+WS-0593,2026-06-28,In person,Lecture,Held,83,58,0
+WS-0385,2026-04-26,IN PERSON,Lecture,Held,103,74,3
+WS-0297,2026-03-30,IN PERSON,Lecture,Held,103,72,12
+WS-0349,2026-04-15,In person,Lecture,Held,82,53,21
+WS-0565,2026-06-20,In person,Lecture,Held,97,66,32
+WS-0555,2026-06-17,In person,"Studio, small group",Held,17,16,4
+WS-0137,2026-02-11,In person,Lecture,Held,120,82,28
+WS-0575,2026-06-23,In person,"Studio, small group",Held,17,17,8
+WS-0079,2026-01-25,In person,"Studio, small group",Held,18,17,8
+WS-0487,2026-05-27,In person,"Studio, small group",Held,11,11,5
+WS-0596,2026-06-29,Online,"Studio, small group",Held,16,10,2
+WS-0335,2026-04-11,In person,"Studio, small group",Held,16,14,0
+WS-0126,2026-02-08,Online,Lecture,Held,107,80,22
+WS-0354,2026-04-16,Online,Lecture,Held,114,86,8
+WS-0497,2026-05-30,In person,Lecture,Held,109,81,26
+WS-0436,2026-05-11,Online,"Studio, small group",Held,14,8,4
+WS-0243,2026-03-14,In person,"Studio, small group",Held,20,19,7
+WS-0316,2026-04-05,Online,"Studio, small group",Cancelled,16,,
+WS-0539,2026-06-12,IN PERSON,"Studio, small group",Held,12,11,1
+WS-0418,2026-05-06,ONLINE,Lecture,Held,114,95,16
+WS-0292,2026-03-29,Online,"Studio, small group",Held,12,8,4
+WS-0442,2026-05-13,online ,Lecture,Cancelled,116,,
+WS-0231,2026-03-10,IN PERSON,"Studio, small group",Held,18,16,5
+WS-0198,2026-02-28,ONLINE,Lecture,Held,105,86,31
+WS-0561,2026-06-19,IN PERSON,Lecture,Held,118,86,
+WS-0267,2026-03-21,In person,"Studio, small group",Held,11,10,4
+WS-0173,2026-02-21,In person,Lecture,Held,91,60,7
+WS-0466,2026-05-21,Online,Lecture,Held,82,68,33
+WS-0280,2026-03-25,Online,"Studio, small group",Held,19,12,1
+WS-0176,2026-02-22,ONLINE,"Studio, small group",Held,12,8,0
+WS-0595,2026-06-29,In person,"Studio, small group",Held,16,15,
+WS-0088,2026-01-27,ONLINE,"Studio, small group",Held,17,10,4
+WS-0179,2026-02-22,In person,"Studio, small group",Held,16,15,1
+WS-0100,2026-01-31,Online,"Studio, small group",Held,20,10,0
+WS-0052,2026-01-16,online ,"Studio, small group",Held,14,10,2
+WS-0472,2026-05-23,Online,"Studio, small group",Held,16,10,5
+WS-0185,2026-02-24,In person,Lecture,Held,103,73,9
+WS-0451,2026-05-16,IN PERSON,"Studio, small group",Held,20,19,2
+WS-0049,2026-01-15,In person,Lecture,Held,118,82,14
+WS-0510,2026-06-03,Online,Lecture,Held,97,79,
+WS-0391,2026-04-28,In person,"Studio, small group",Held,10,10,
+WS-0500,2026-05-31,Online,"Studio, small group",Held,14,9,2
+WS-0191,2026-02-26,In person,"Studio, small group",Held,15,12,4
+WS-0589,2026-06-27,In person,Lecture,Held,95,74,32
+WS-0513,2026-06-04,In person,Lecture,Held,113,83,17
+WS-0483,2026-05-26,In person,"Studio, small group",Held,16,16,2
+WS-0182,2026-02-23,online ,Lecture,Held,97,76,21
+WS-0492,2026-05-29,Online,"Studio, small group",Held,10,8,4
+WS-0545,2026-06-14,In person,Lecture,Held,111,84,29
+WS-0563,2026-06-19,In person,"Studio, small group",Held,17,17,6
+WS-0120,2026-02-06,Online,"Studio, small group",Held,12,10,2
+WS-0556,2026-06-17,Online,"Studio, small group",Held,18,12,5
+WS-0449,2026-05-15,In person,Lecture,Held,108,78,33
+WS-0139,2026-02-11,In person,"Studio, small group",Held,14,13,6
+WS-0441,2026-05-13,In person,Lecture,Cancelled,100,,
+WS-0426,2026-05-08,Online,Lecture,Held,94,74,2
+WS-0377,2026-04-23,In-person,Lecture,Held,83,56,4
+WS-0288,2026-03-27,Online,"Studio, small group",Cancelled,14,,
+WS-0232,2026-03-10,Online,"Studio, small group",Held,14,10,5
+WS-0406,2026-05-02,Online,Lecture,Held,104,93,18
+WS-0098,2026-01-31,Online,Lecture,Held,101,77,17
+WS-0478,2026-05-24,Online,Lecture,Held,103,88,42
+WS-0417,2026-05-05,In person,Lecture,Held,96,65,23
+WS-0099,2026-01-31,IN PERSON,"Studio, small group",Held,13,11,5
+WS-0322,2026-04-07,Online,Lecture,Held,85,75,6
+WS-0005,2026-01-02,In person,Lecture,Held,119,79,23
+WS-0353,2026-04-16,In person,Lecture,Held,87,56,25
+WS-0242,2026-03-13,ONLINE,Lecture,Held,89,68,16
+WS-0392,2026-04-28,Online,"Studio, small group",Held,12,8,3
+WS-0351,2026-04-16,In-person,"Studio, small group",Held,11,9,0
+WS-0315,2026-04-05,In person,"Studio, small group",Cancelled,15,,
+WS-0106,2026-02-02,Online,Lecture,Held,86,70,33
+WS-0323,2026-04-07,In person,"Studio, small group",Held,16,15,
+WS-0193,2026-02-26,In person,Lecture,Held,97,69,28
+WS-0056,2026-01-18,Online,"Studio, small group",Held,19,15,5
+WS-0519,2026-06-06,In person,"Studio, small group",Held,20,19,0
+WS-0324,2026-04-07,Online,"Studio, small group",Held,13,7,0
+WS-0106,2026-02-02,Online,Lecture,Held,86,70,33
+WS-0290,2026-03-28,Online,Lecture,Held,91,64,10
+WS-0543,2026-06-13,In person,"Studio, small group",Held,13,13,0
+WS-0493,2026-05-29,In person,Lecture,Held,106,79,
+WS-0586,2026-06-26,Online,Lecture,Held,82,67,1
+WS-0360,2026-04-18,Online,"Studio, small group",Held,18,12,5
+WS-0507,2026-06-02,In-person,"Studio, small group",Held,16,13,1
+WS-0024,2026-01-08,Online,"Studio, small group",Held,10,5,2
+WS-0113,2026-02-04,In person,Lecture,Held,80,48,6
+WS-0479,2026-05-25,In person,"Studio, small group",Held,13,12,6
+WS-0017,2026-01-05,In person,Lecture,Held,101,71,
+WS-0047,2026-01-15,In person,"Studio, small group",Held,12,10,2
+WS-0029,2026-01-09,In person,Lecture,Cancelled,97,,
+WS-0423,2026-05-07,In person,"Studio, small group",Held,19,16,1
+WS-0149,2026-02-14,In person,Lecture,Held,86,65,17
+WS-0352,2026-04-16,ONLINE,"Studio, small group",Held,20,14,7
+WS-0338,2026-04-12,online ,Lecture,Held,99,76,27
+WS-0240,2026-03-13,Online,"Studio, small group",Held,20,13,0
+WS-0443,2026-05-14,In person,"Studio, small group",Cancelled,10,,
+WS-0194,2026-02-27,Online,Lecture,Held,101,68,8
+WS-0553,2026-06-16,In person,Lecture,Held,107,81,37
+WS-0227,2026-03-09,In person,"Studio, small group",Held,13,12,1
+WS-0158,2026-02-16,Online,Lecture,Cancelled,108,,
+WS-0498,2026-05-31,Online,Lecture,Held,100,82,41
+WS-0228,2026-03-09,Online,"Studio, small group",Held,11,9,2
+WS-0379,2026-04-24,In person,"Studio, small group",Held,18,18,1
+WS-0361,2026-04-19,In person,Lecture,Held,98,72,14
+WS-0299,2026-03-31,In-person,"Studio, small group",Held,11,9,0
+WS-0547,2026-06-14,In person,"Studio, small group",Held,13,13,2
+WS-0345,2026-04-14,In person,Lecture,Held,95,59,26
+WS-0372,2026-04-22,Online,"Studio, small group",Held,10,7,3
+WS-0419,2026-05-06,In person,"Studio, small group",Held,19,15,7
+WS-0564,2026-06-19,Online,"Studio, small group",Held,18,15,6
+WS-0312,2026-04-04,online ,"Studio, small group",Held,12,7,0
+WS-0480,2026-05-25,Online,"Studio, small group",Held,10,7,0
+WS-0271,2026-03-22,In person,"Studio, small group",Held,11,10,1
+WS-0325,2026-04-08,In-person,Lecture,Held,119,83,9
+WS-0526,2026-06-08,Online,Lecture,Held,101,83,40
+WS-0521,2026-06-07,In person,Lecture,Held,111,90,38
+WS-0092,2026-01-29,Online,"Studio, small group",Held,17,11,5
+WS-0162,2026-02-18,Online,Lecture,Held,108,87,24
+WS-0355,2026-04-17,In person,"Studio, small group",Held,15,15,0
+WS-0314,2026-04-04,Online,Lecture,Cancelled,83,,
+WS-0171,2026-02-20,In person,"Studio, small group",Held,14,14,4
+WS-0262,2026-03-19,Online,Lecture,Held,95,77,1
+WS-0410,2026-05-03,Online,Lecture,Held,120,92,26
+WS-0413,2026-05-04,In person,Lecture,Held,117,78,3
+WS-0110,2026-02-03,ONLINE,Lecture,Held,116,90,5
+WS-0496,2026-05-30,Online,"Studio, small group",Held,17,9,4
+WS-0590,2026-06-27,Online,Lecture,Held,111,92,24
+WS-0213,2026-03-04,In person,Lecture,Held,90,68,30
+WS-0144,2026-02-13,Online,"Studio, small group",Held,14,10,2
+WS-0249,2026-03-15,In person,Lecture,Held,96,73,14
+WS-0489,2026-05-28,In person,Lecture,Held,89,62,23
+WS-0245,2026-03-14,In person,Lecture,Held,82,56,4
+WS-0026,2026-01-08,online ,Lecture,Held,110,89,24
+WS-0300,2026-03-31,Online,"Studio, small group",Held,20,9,2
+WS-0594,2026-06-28,ONLINE,Lecture,Held,107,88,26
+WS-0559,2026-06-18,In-person,"Studio, small group",Held,10,8,3
+WS-0567,2026-06-20,In person,"Studio, small group",Held,20,19,5
+WS-0454,2026-05-17,Online,Lecture,Held,117,91,43
+WS-0459,2026-05-18,In person,"Studio, small group",Held,15,14,
+WS-0502,2026-06-01,Online,Lecture,Held,101,78,1
+WS-0571,2026-06-22,In person,"Studio, small group",Cancelled,16,,
+WS-0156,2026-02-16,online ,"Studio, small group",Held,17,9,3
+WS-0138,2026-02-11,Online,Lecture,Held,108,83,7
+WS-0036,2026-01-11,Online,"Studio, small group",Held,15,7,3
+WS-0112,2026-02-04,Online,"Studio, small group",Held,13,8,1
+WS-0532,2026-06-10,Online,"Studio, small group",Held,20,15,6
+WS-0414,2026-05-05,Online,Lecture,Held,82,68,23
+WS-0382,2026-04-25,Online,Lecture,Held,86,70,8
+WS-0219,2026-03-06,In person,"Studio, small group",Held,16,16,7
+WS-0108,2026-02-02,Online,"Studio, small group",Held,11,6,3
+WS-0161,2026-02-17,In person,Lecture,Held,95,60,27
+WS-0217,2026-03-05,In person,Lecture,Held,110,76,7
+WS-0359,2026-04-18,In person,"Studio, small group",Held,14,12,1
+WS-0070,2026-01-22,Online,Lecture,Held,99,76,31
+WS-0370,2026-04-21,Online,Lecture,Held,90,74,30
+WS-0540,2026-06-12,Online,"Studio, small group",Held,12,8,3
+WS-0305,2026-04-02,In person,Lecture,Held,105,69,33
+WS-0386,2026-04-26,Online,Lecture,Held,117,90,10
+WS-0215,2026-03-05,In person,"Studio, small group",Held,11,10,1
+WS-0276,2026-03-24,Online,"Studio, small group",Held,20,11,4
+WS-0148,2026-02-14,Online,"Studio, small group",Held,17,9,2
+WS-0369,2026-04-21,In person,Lecture,Held,106,72,3
+WS-0516,2026-06-05,Online,"Studio, small group",Held,13,9,4
+WS-0583,2026-06-25,IN PERSON,"Studio, small group",Held,10,9,2
+WS-0537,2026-06-11,In person,Lecture,Held,88,67,11
+WS-0599,2026-06-30,In person,"Studio, small group",Held,13,13,4
+WS-0331,2026-04-10,In person,"Studio, small group",Held,19,19,4
+WS-0518,2026-06-06,Online,Lecture,Held,99,83,5
+WS-0200,2026-02-28,Online,"Studio, small group",Held,17,12,0
+WS-0326,2026-04-08,Online,Lecture,Held,88,77,29
+WS-0152,2026-02-15,Online,"Studio, small group",Held,20,15,2
+WS-0058,2026-01-18,Online,Lecture,Held,103,74,3
+WS-0237,2026-03-12,In person,Lecture,Held,118,83,0
+WS-0289,2026-03-28,In person,Lecture,Held,95,59,
+WS-0562,2026-06-19,Online,Lecture,Held,82,72,6
+WS-0163,2026-02-18,In person,"Studio, small group",Held,10,10,1
+WS-0522,2026-06-07,Online,Lecture,Held,102,87,28
+WS-0050,2026-01-16,Online,Lecture,Held,92,72,19
+WS-0260,2026-03-19,online ,"Studio, small group",Held,18,12,1
+WS-0131,2026-02-09,In person,"Studio, small group",Held,16,16,1
+WS-0541,2026-06-13,In person,Lecture,Held,89,63,2
+WS-0170,2026-02-20,Online,Lecture,Held,110,92,
+WS-0523,2026-06-07,In person,"Studio, small group",Held,13,13,0
+WS-0285,2026-03-27,In person,Lecture,Cancelled,93,,
+WS-0027,2026-01-09,In person,"Studio, small group",Held,10,9,2
+WS-0429,2026-05-09,IN PERSON,Lecture,Held,109,78,10
+WS-0039,2026-01-12,In-person,"Studio, small group",Held,14,13,4
+WS-0383,2026-04-25,In person,"Studio, small group",Held,13,13,1
+WS-0568,2026-06-21,Online,"Studio, small group",Held,14,8,3
+WS-0159,2026-02-17,In person,"Studio, small group",Cancelled,18,,
+WS-0085,2026-01-27,In person,Lecture,Held,96,69,
+WS-0053,2026-01-17,In person,Lecture,Held,93,64,3
+WS-0019,2026-01-06,In person,"Studio, small group",Held,11,10,5
+WS-0127,2026-02-08,In person,"Studio, small group",Held,12,9,2
+WS-0178,2026-02-22,Online,Lecture,Held,82,64,25
+WS-0251,2026-03-16,In person,"Studio, small group",Held,14,14,1
+WS-0224,2026-03-08,Online,"Studio, small group",Held,20,17,2
+WS-0141,2026-02-12,In person,Lecture,Held,106,80,33
+WS-0446,2026-05-14,Online,Lecture,Held,98,76,22
+WS-0145,2026-02-13,In person,Lecture,Held,116,82,8
+WS-0580,2026-06-24,Online,"Studio, small group",Held,15,7,1
+WS-0190,2026-02-25,Online,Lecture,Held,120,97,34
+WS-0021,2026-01-07,In person,Lecture,Held,100,74,12
+WS-0433,2026-05-10,In person,Lecture,Held,103,73,30
+WS-0342,2026-04-13,Online,Lecture,Held,87,70,28
+WS-0570,2026-06-21,Online,Lecture,Cancelled,90,,
+WS-0080,2026-01-25,Online,"Studio, small group",Held,16,12,2
+WS-0038,2026-01-12,Online,Lecture,Held,100,79,7
+WS-0424,2026-05-08,Online,"Studio, small group",Held,16,11,0
+WS-0412,2026-05-04,Online,"Studio, small group",Held,20,8,3
+WS-0364,2026-04-19,online ,"Studio, small group",Held,16,12,3
+WS-0082,2026-01-26,Online,Lecture,Held,102,80,17
+WS-0320,2026-04-06,Online,"Studio, small group",Held,16,8,0
+WS-0266,2026-03-21,Online,Lecture,Held,97,79,37
+WS-0588,2026-06-27,Online,"Studio, small group",Held,17,12,2
+WS-0511,2026-06-04,In person,"Studio, small group",Held,11,10,4
+WS-0501,2026-06-01,In person,Lecture,Held,105,70,6
+WS-0373,2026-04-22,In person,Lecture,Held,99,77,0
+WS-0409,2026-05-03,In person,Lecture,Held,94,64,4
+WS-0509,2026-06-03,In person,Lecture,Held,116,81,18
+WS-0524,2026-06-07,Online,"Studio, small group",Held,10,7,2
+WS-0261,2026-03-19,In person,Lecture,Held,116,77,14
+WS-0380,2026-04-24,Online,"Studio, small group",Held,20,16,5
+WS-0223,2026-03-07,In person,"Studio, small group",Held,16,15,0
+WS-0089,2026-01-28,In person,Lecture,Held,87,61,3
+WS-0464,2026-05-20,Online,"Studio, small group",Held,10,8,3
+WS-0448,2026-05-15,Online,"Studio, small group",Held,20,13,4
+WS-0140,2026-02-11,Online,"Studio, small group",Held,16,6,0
+WS-0432,2026-05-10,Online,"Studio, small group",Held,17,7,0
+WS-0248,2026-03-15,Online,"Studio, small group",Held,15,10,0
+WS-0235,2026-03-11,In person,"Studio, small group",Held,11,10,2
+WS-0174,2026-02-21,Online,Lecture,Held,85,73,33
+WS-0413,2026-05-04,In person,Lecture,Held,117,78,3
+WS-0078,2026-01-24,online ,Lecture,Held,89,60,25
+WS-0515,2026-06-05,In person,"Studio, small group",Held,12,10,1
+WS-0579,2026-06-24,In person,"Studio, small group",Held,15,15,2
+WS-0187,2026-02-25,IN PERSON,"Studio, small group",Held,11,10,
+WS-0122,2026-02-06,Online,Lecture,Held,103,79,21
+WS-0208,2026-03-03,online ,"Studio, small group",Held,16,10,5
+WS-0356,2026-04-17,Online,"Studio, small group",Held,19,11,2
+WS-0491,2026-05-28,In person,"Studio, small group",Held,17,16,1
+WS-0015,2026-01-05,In person,"Studio, small group",Held,17,14,2
+WS-0384,2026-04-25,Online,"Studio, small group",Held,10,5,1
+WS-0252,2026-03-16,Online,"Studio, small group",Held,16,9,4
+WS-0475,2026-05-23,In person,"Studio, small group",Held,15,15,6
+WS-0593,2026-06-28,In person,Lecture,Held,83,58,0
+WS-0051,2026-01-16,In person,"Studio, small group",Held,13,11,
+WS-0534,2026-06-10,Online,Lecture,Held,118,93,30
+WS-0001,2026-01-01,In person,Lecture,Held,84,57,21
+WS-0600,2026-06-30,Online,"Studio, small group",Held,17,11,1
+WS-0073,2026-01-23,In person,Lecture,Held,98,71,11
+WS-0116,2026-02-05,Online,"Studio, small group",Held,19,13,5
+WS-0339,2026-04-12,In person,"Studio, small group",Held,10,9,0
+WS-0450,2026-05-16,Online,Lecture,Held,110,100,29
+WS-0333,2026-04-10,In person,Lecture,Held,108,82,22
+WS-0286,2026-03-27,ONLINE,Lecture,Cancelled,110,,
+WS-0034,2026-01-11,Online,Lecture,Held,120,92,
+WS-0267,2026-03-21,In person,"Studio, small group",Held,11,10,4
+WS-0506,2026-06-02,ONLINE,Lecture,Held,86,73,23
+WS-0554,2026-06-16,Online,Lecture,Held,109,98,21
+WS-0090,2026-01-28,Online,Lecture,Held,91,64,25
+WS-0048,2026-01-15,Online,"Studio, small group",Held,13,9,3
+WS-0344,2026-04-13,Online,"Studio, small group",Held,11,9,2
+WS-0476,2026-05-24,Online,"Studio, small group",Held,14,8,
+WS-0086,2026-01-27,Online,Lecture,Held,90,71,13
+WS-0239,2026-03-12,In person,"Studio, small group",Held,13,13,0
+WS-0257,2026-03-18,In person,Lecture,Held,110,66,3
+WS-0485,2026-05-27,In person,Lecture,Held,101,76,3
+WS-0552,2026-06-16,Online,"Studio, small group",Held,13,10,2
+WS-0346,2026-04-14,Online,Lecture,Held,88,72,19
+WS-0505,2026-06-02,In person,Lecture,Held,89,67,14
+WS-0401,2026-05-01,In person,Lecture,Held,86,61,17
+WS-0012,2026-01-04,Online,"Studio, small group",Held,12,6,1
+WS-0032,2026-01-10,Online,"Studio, small group",Cancelled,19,,
+WS-0566,2026-06-20,Online,Lecture,Held,106,93,32
+WS-0068,2026-01-21,Online,"Studio, small group",Held,20,14,
+WS-0311,2026-04-04,In person,"Studio, small group",Held,12,12,4
+WS-0009,2026-01-03,In person,Lecture,Held,83,61,10
+WS-0157,2026-02-16,In person,Lecture,Cancelled,107,,
+WS-0059,2026-01-18,In person,"Studio, small group",Held,12,12,0
+WS-0006,2026-01-02,Online,Lecture,Held,117,91,32
+WS-0077,2026-01-24,IN PERSON,Lecture,Held,87,49,9
+WS-0427,2026-05-09,In person,"Studio, small group",Held,15,15,5
+WS-0585,2026-06-26,In-person,Lecture,Held,103,72,7
+WS-0226,2026-03-08,Online,Lecture,Held,96,75,14
+WS-0118,2026-02-05,Online,Lecture,Held,120,88,28
+WS-0037,2026-01-12,In person,Lecture,Held,89,53,10
+WS-0512,2026-06-04,Online,"Studio, small group",Held,19,11,3
+WS-0035,2026-01-11,In person,"Studio, small group",Held,17,15,7
+WS-0462,2026-05-19,ONLINE,Lecture,Held,117,93,27
+WS-0542,2026-06-13,Online,Lecture,Held,99,69,31
+WS-0293,2026-03-29,In person,Lecture,Held,110,77,36
+WS-0206,2026-03-02,Online,Lecture,Held,120,101,39
+WS-0494,2026-05-29,online ,Lecture,Held,101,84,37
+WS-0402,2026-05-01,Online,Lecture,Held,82,71,24
+WS-0362,2026-04-19,Online,Lecture,Held,94,71,34
+WS-0095,2026-01-30,In person,"Studio, small group",Held,16,12,4
+WS-0008,2026-01-03,Online,"Studio, small group",Held,11,6,2
+WS-0337,2026-04-11,In person,Lecture,Held,115,81,18
+WS-0236,2026-03-11,Online,"Studio, small group",Held,10,6,3
+WS-0281,2026-03-25,In person,Lecture,Held,85,63,15
+WS-0011,2026-01-04,IN PERSON,"Studio, small group",Held,14,14,4
+WS-0530,2026-06-09,Online,Lecture,Held,117,97,43
+WS-0467,2026-05-21,In person,"Studio, small group",Held,16,15,3
+WS-0272,2026-03-23,Online,"Studio, small group",Held,13,10,
+WS-0222,2026-03-07,Online,Lecture,Held,109,90,12
+WS-0397,2026-04-29,In person,Lecture,Held,103,73,32
+WS-0587,2026-06-26,In person,"Studio, small group",Held,16,16,8
+WS-0265,2026-03-20,In person,Lecture,Held,101,74,15
+WS-0508,2026-06-03,Online,"Studio, small group",Held,18,11,2
+WS-0186,2026-02-24,Online,Lecture,Held,87,65,32
+WS-0294,2026-03-29,Online,Lecture,Held,93,75,13
+WS-0040,2026-01-13,Online,"Studio, small group",Held,19,12,2
+WS-0119,2026-02-06,In person,"Studio, small group",Held,18,16,
+WS-0214,2026-03-05,Online,Lecture,Held,105,82,31
+WS-0205,2026-03-02,In person,Lecture,Held,118,79,19
+WS-0160,2026-02-17,Online,"Studio, small group",Cancelled,13,,
+WS-0327,2026-04-08,In person,"Studio, small group",Held,15,15,7
+WS-0241,2026-03-13,In person,Lecture,Held,104,73,23
+WS-0228,2026-03-09,Online,"Studio, small group",Held,11,9,2
+WS-0470,2026-05-22,Online,Lecture,Held,119,103,12
+WS-0016,2026-01-05,Online,"Studio, small group",Held,15,9,0
+WS-0167,2026-02-19,In person,"Studio, small group",Held,16,16,5
+WS-0031,2026-01-10,In person,"Studio, small group",Cancelled,10,,
+WS-0592,2026-06-28,Online,"Studio, small group",Held,15,10,5
+WS-0471,2026-05-22,In person,"Studio, small group",Held,15,15,7
+WS-0146,2026-02-13,Online,Lecture,Held,104,83,9
+WS-0598,2026-06-30,online ,Lecture,Held,95,80,28
+WS-0478,2026-05-24,Online,Lecture,Held,103,88,42
+WS-0081,2026-01-25,In person,Lecture,Held,94,62,22
+WS-0211,2026-03-04,In person,"Studio, small group",Held,20,19,0
+WS-0411,2026-05-04,In person,"Studio, small group",Held,18,15,2
+WS-0183,2026-02-23,In person,"Studio, small group",Held,13,12,0
+WS-0504,2026-06-01,Online,"Studio, small group",Held,10,6,2
+WS-0084,2026-01-26,Online,"Studio, small group",Held,20,15,3
+WS-0094,2026-01-29,Online,Lecture,Held,86,69,8
+WS-0343,2026-04-13,In person,"Studio, small group",Held,17,13,2
+WS-0428,2026-05-09,Online,"Studio, small group",Held,13,10,5
+WS-0273,2026-03-23,In-person,Lecture,Held,119,85,28
+WS-0399,2026-04-30,In person,"Studio, small group",Held,18,18,8
+WS-0134,2026-02-10,Online,Lecture,Held,87,67,16
+WS-0150,2026-02-14,Online,Lecture,Held,120,92,17
+WS-0083,2026-01-26,In person,"Studio, small group",Held,11,11,0
+WS-0197,2026-02-27,In person,Lecture,Held,82,54,24
+WS-0306,2026-04-02,Online,Lecture,Held,80,64,
+WS-0560,2026-06-18,Online,"Studio, small group",Held,20,16,7
+WS-0350,2026-04-15,Online,Lecture,Held,97,79,30
+WS-0002,2026-01-01,Online,Lecture,Held,88,70,21
+WS-0055,2026-01-17,IN PERSON,"Studio, small group",Held,17,14,5
+WS-0550,2026-06-15,ONLINE,Lecture,Held,111,86,31
+WS-0444,2026-05-14,Online,"Studio, small group",Cancelled,20,,
+WS-0062,2026-01-19,Online,Lecture,Held,88,63,7
+WS-0006,2026-01-02,Online,Lecture,Held,117,91,32
+WS-0468,2026-05-21,online ,"Studio, small group",Held,17,15,0
+WS-0376,2026-04-23,Online,"Studio, small group",Held,11,4,2
+WS-0457,2026-05-18,In person,Lecture,Held,93,69,3
+WS-0067,2026-01-21,In person,"Studio, small group",Held,15,13,2
+WS-0341,2026-04-13,IN PERSON,Lecture,Held,115,82,3
+WS-0121,2026-02-06,IN PERSON,Lecture,Held,85,64,8
+WS-0447,2026-05-15,In person,"Studio, small group",Held,20,18,2
+WS-0317,2026-04-05,In person,Lecture,Held,108,76,0
+WS-0007,2026-01-02,In person,"Studio, small group",Held,15,13,1
+WS-0264,2026-03-20,ONLINE,"Studio, small group",Held,10,6,3
+WS-0400,2026-04-30,Online,"Studio, small group",Held,12,10,5
+WS-0028,2026-01-09,Online,"Studio, small group",Held,19,11,0
+WS-0192,2026-02-26,Online,"Studio, small group",Held,10,4,2
+WS-0330,2026-04-09,ONLINE,Lecture,Held,89,74,12
+WS-0574,2026-06-22,Online,Lecture,Held,97,80,11
+WS-0046,2026-01-14,Online,Lecture,Held,80,65,29
+WS-0003,2026-01-01,In person,"Studio, small group",Held,13,12,4
+WS-0013,2026-01-04,In-person,Lecture,Held,102,67,27
+WS-0202,2026-03-01,Online,Lecture,Held,101,71,13
+WS-0065,2026-01-20,In-person,Lecture,Held,89,57,6
+WS-0269,2026-03-22,In person,Lecture,Held,113,82,2
+WS-0275,2026-03-23,IN PERSON,"Studio, small group",Held,19,19,9
+WS-0164,2026-02-18,Online,"Studio, small group",Held,18,14,4
+WS-0105,2026-02-02,In person,Lecture,Held,89,61,10
+WS-0033,2026-01-10,IN PERSON,Lecture,Held,85,62,31
+WS-0438,2026-05-12,Online,Lecture,Held,87,70,1
+WS-0125,2026-02-07,In person,Lecture,Held,87,61,6
+WS-0482,2026-05-26,Online,Lecture,Held,93,73,30
+WS-0376,2026-04-23,Online,"Studio, small group",Held,11,4,2
+WS-0416,2026-05-05,online ,"Studio, small group",Held,16,8,1
+WS-0114,2026-02-04,Online,Lecture,Held,94,77,25
+WS-0394,2026-04-28,Online,Lecture,Held,87,69,31
+WS-0431,2026-05-10,In person,"Studio, small group",Held,18,17,8
+WS-0572,2026-06-22,ONLINE,"Studio, small group",Cancelled,16,,
+WS-0548,2026-06-15,Online,"Studio, small group",Held,10,8,1
+WS-0097,2026-01-30,In person,Lecture,Held,116,73,4
+WS-0420,2026-05-06,Online,"Studio, small group",Held,11,8,2
+WS-0104,2026-02-01,online ,"Studio, small group",Held,19,12,1
+WS-0307,2026-04-02,In person,"Studio, small group",Held,15,14,6
+WS-0253,2026-03-17,IN PERSON,Lecture,Held,100,70,31
+WS-0577,2026-06-23,In person,Lecture,Held,104,79,29
+WS-0071,2026-01-22,In person,"Studio, small group",Held,14,13,6
+WS-0321,2026-04-07,In person,Lecture,Held,114,80,3
+WS-0075,2026-01-23,In person,"Studio, small group",Held,11,11,2
+WS-0279,2026-03-25,In person,"Studio, small group",Held,13,11,4
+WS-0109,2026-02-03,In person,Lecture,Held,91,58,19
+WS-0180,2026-02-23,Online,"Studio, small group",Held,12,10,5
+WS-0334,2026-04-10,Online,Lecture,Held,109,87,2
+WS-0111,2026-02-03,In person,"Studio, small group",Held,19,16,6
+WS-0225,2026-03-08,In person,Lecture,Held,85,54,22
+WS-0061,2026-01-19,In person,Lecture,Held,94,62,16
+WS-0076,2026-01-24,Online,"Studio, small group",Held,15,9,0
+WS-0054,2026-01-17,Online,Lecture,Held,88,66,26
+WS-0581,2026-06-25,In person,Lecture,Held,120,83,22
+WS-0254,2026-03-17,Online,Lecture,Held,109,90,16
+WS-0505,2026-06-02,In person,Lecture,Held,89,67,14
+WS-0246,2026-03-14,Online,Lecture,Held,101,73,23
+WS-0030,2026-01-09,Online,Lecture,Cancelled,115,,
+WS-0415,2026-05-05,In person,"Studio, small group",Held,12,12,3
+WS-0403,2026-05-01,In-person,"Studio, small group",Held,12,10,2
+WS-0336,2026-04-11,Online,"Studio, small group",Held,12,8,4
