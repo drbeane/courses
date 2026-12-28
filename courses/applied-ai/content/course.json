@@ -35,12 +35,12 @@
       { "id": "large-language-models", "title": "Large Language Models", "was": "w01-t3" },
       { "id": "companies-models-and-products", "title": "Companies, Models, and Products", "was": "w01-t6" },
       { "id": "reasoning-and-choosing-a-model", "title": "Reasoning and Choosing a Model", "was": "w01-t7" },
+      { "id": "privacy-settings", "title": "Privacy Settings", "was": "w01-t8" },
       { "id": "three-vendor-comparison", "title": "Three-Vendor Comparison", "lab": true, "was": "w01-lab" }
     ] },
     { "key": "getting-started", "stage": 2, "title": "Getting Started With AI Tools", "focus": "Delegation", "lessons": [
       { "id": "ai-surfaces", "title": "AI Surfaces", "was": "w01-t4" },
-      { "id": "the-4d-framework", "title": "The 4D Framework", "was": "w01-t5" },
-      { "id": "privacy-settings", "title": "Privacy Settings", "was": "w01-t8" }
+      { "id": "the-4d-framework", "title": "The 4D Framework", "was": "w01-t5" }
     ] },
     { "key": "prompting", "stage": 2, "title": "Prompting", "focus": "Description", "lessons": [
       { "id": "writing-strong-prompts", "title": "Writing Strong Prompts", "was": "w02-t1" },

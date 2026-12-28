@@ -89,7 +89,7 @@ Either way, memory is just text added to the context. The model reads it like an
 1. Open memory settings
 2. Read what's been saved
 3. Edit or delete an item
-4. Start a temporary chat
+4. Start a temporary chat, and check whether it can use saved memories (in ChatGPT, choose **Unpersonalized** if you don't want that)
 5. Turn memory off
 
 **Responsible use:** know what's stored about you.

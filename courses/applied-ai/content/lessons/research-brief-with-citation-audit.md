@@ -21,20 +21,25 @@ Using the sources you brought:
 
 Classify every citation you check:
 
-| Citation | Claim it is attached to | Verdict |
-|---|---|---|
-| 1 | | Supports / Partly supports / Does not support / Fabricated or inaccessible |
-| 2 | | |
+| Citation | Claim it is attached to | Verdict | What you did with the claim |
+|---|---|---|---|
+| 1 | | Supports / Partly supports / Does not support / Fabricated or inaccessible | Kept / Reworded / Left out |
+| 2 | | | |
 
-Audit at least ten for the assignment.
+Audit at least ten for the assignment, starting with the claims your brief is likely to depend on. Finish the audit before you write the brief, and fill in the last column as you write.
 
 ## Assignment: Research Brief With Citation Audit
 
-Produce a 2-page research brief on your topic using your project and a research run. Then audit the research report.
+Work in this order:
+
+1. Run a research request on your topic and save the report.
+2. Audit at least ten of the report's citations.
+3. Write a 2-page research brief using your project and the claims that held up. Reword a claim that its source only partly supports, and leave out a claim you couldn't support.
+4. Check any important claim you added while writing, and cite the sources you read.
 
 **Submit:**
+- The audit table of at least 10 citations, each classified as above, with what you did with each claim.
 - The brief.
-- An audit table of at least 10 citations, each classified as above.
 - A short note comparing your project with Gemini Notebook on the same sources: what each did well and badly.
 
 **500 extension:** a 1-page discussion of citation reliability in AI research tools, drawing on at least two published studies of AI citation accuracy.

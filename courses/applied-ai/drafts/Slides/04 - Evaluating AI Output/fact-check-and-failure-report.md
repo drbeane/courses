@@ -11,12 +11,12 @@ COSC-300/500 Applied AI Essentials
 
 ## Practice: Find the Problems
 
-- Your handout has five AI answers. Some are subtly wrong; some may be fine.
+- The handout on the lab page has five draft answers and the records to check them against. Some are subtly wrong; some may be fine.
 - For each one, decide: right, wrong, or can't tell.
 - Write down **how you know**: the check you ran, the source you found, or what made you suspicious.
 - Work alone first, then compare with a neighbor.
 
-<!-- Prepare five answers: one fabricated citation, one arithmetic error, one outdated fact, one misread instruction, one correct. -->
+<!-- The handout is on the lab page. The answer key is kept outside this public repo. -->
 
 ---
 

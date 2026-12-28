@@ -19,9 +19,19 @@
 This lab is the start of your first assignment.
 
 1. Pick a realistic task from your own coursework or job. Good tasks have a clear purpose and something you can judge: summarize a reading for a specific audience, draft an email that has to strike a careful tone, explain a concept from your major, plan a week of study.
-2. Run it on **three chat tools**: Claude, Copilot Chat, and one free tool (ChatGPT Free, Gemini, or another).
-3. Run it on **two Claude models or effort levels** (for example, Sonnet and Opus, or the same model with and without extended thinking).
-4. Save every prompt and every output.
+2. Run the same prompt five times, starting a new chat each time:
+
+| Run | Where | What it shows |
+|---|---|---|
+| 1 | Claude, with the model and effort level you would normally use | Your starting point |
+| 2 | Copilot Chat | How a second product handles the task |
+| 3 | One free tool, such as ChatGPT Free or Gemini | How a third product handles it |
+| 4 | Claude, with **one** setting changed: either the model or the effort level | What that setting may have changed |
+| 5 | Claude again, set up exactly as in run 1 | How much the answer varies when you change nothing |
+
+3. Save every prompt and every output, and note the model and effort level for each run if the tool shows them.
+
+Run 5 helps you read run 4. If runs 1 and 5 differ about as much as runs 1 and 4, you can't tell whether the new setting made the difference.
 
 As you go, compare the outputs on:
 
@@ -35,14 +45,14 @@ Start your comparison table during the lab.
 
 ## Share-Out
 
-We'll close by comparing notes: Which output would you actually use? Where did the tools differ most? Did the bigger model or the higher effort setting help, or did it just take longer?
+We'll close by comparing notes: Which output would you actually use? Where did the tools differ most? Did the bigger model or the higher effort setting help, or did it just take longer? How different were your two identical Claude runs?
 
 ## Assignment: Three-Vendor Comparison
 
-Run one realistic task from your own coursework or job on three chat tools and on two Claude models or effort settings.
+Run one realistic task from your own coursework or job five times: on three chat tools, once more in Claude with one setting changed, and once more in Claude with nothing changed.
 
 **Submit:**
-- A one-page comparison table.
+- A one-page comparison table covering all five runs.
 - A 400-word evaluation: which output you would actually use, why, and what the differences suggest about the tools.
 - All the prompts you used.
 

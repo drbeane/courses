@@ -84,13 +84,13 @@ Open your memory settings and read what's there. This is worth doing a few times
 2. Find the section for memory or personalization. Custom instructions are usually on the same page or the one beside it.
 3. Read the saved memories. Delete any that are wrong, out of date, or more personal than you'd like.
 4. Check whether the tool is set to refer to your past chats, and decide whether you want that on.
-5. Find the control for a temporary or incognito chat, which doesn't use memory and isn't saved to it.
+5. Find the control for a temporary or incognito chat, which isn't saved to memory. Check whether it can still use what is already saved.
 :::
 
 You have three levels of control:
 
 - **Edit or delete** single memories.
-- **Use a temporary chat** (also called incognito) for a conversation you don't want remembered or influenced by memory.
+- **Use a temporary chat** (also called incognito) for a conversation you don't want remembered. It may still be influenced by what is already saved. ChatGPT asks you to choose: **Personalized** can use your existing memories and custom instructions, and **Unpersonalized** uses neither. Claude's incognito chats don't use memory, but they can still follow your profile preferences.
 - **Turn memory off** entirely.
 
 A fourth option is simply to tell the tool, "Forget that" or "Remember that I prefer short answers." Check the settings afterward to confirm that it did.
@@ -103,7 +103,7 @@ Making a habit of this is part of responsible use. The tool's picture of you sha
 
 - **Custom instructions**: standing instructions you write about yourself and your preferences, added to every chat.
 - **Memory**: information a tool saves about you and brings into later chats.
-- **Temporary chat**: a conversation that doesn't use memory and isn't saved to it; also called incognito.
+- **Temporary chat**: a conversation that isn't saved to memory or to your chat history; also called incognito. Some products let it use memories you already have.
 - **Standing context**: context that is added to every conversation without your typing it.
 
 > **Instructor note: responsible use.** What memory stores about you; turning it off; reviewing saved memories. The test-set habit introduced here sets up the evaluation work in the Evaluating AI Output and Building AI Applications chapters.

@@ -8,7 +8,38 @@
 
 ## Practice: Find the Problems
 
-Your handout has five AI-generated answers. Some are subtly wrong. For each one, decide whether it is right, wrong, or impossible to tell from what you have, and write down **how you know**. Work individually for 15 minutes, then compare with a neighbor.
+The handout below has five draft answers to check. They were written for this exercise, and the club and its records are fictional. Some of the answers are subtly wrong. For each one, decide whether it is right, wrong, or impossible to tell from the records, and write down **how you know**. Check it against the request as well as the facts. If an answer needs a correction, write the shortest one you can defend. Work individually for 15 minutes, then compare with a neighbor.
+
+:::handout Practice Handout: The Campus Arts Club
+Use only these records. You don't need an AI tool or a web search.
+
+**Record A: approved minutes, February 2.** The club reserved North Hall for the spring showcase on March 12. The committee approved a spending limit of $450 for the showcase. It deferred a decision on volunteer refreshments.
+
+**Record B: booking notice, February 9.** The showcase has moved to Cedar Hall. The North Hall reservation has been canceled. The date and room charge are unchanged. Doors open at 6 p.m. Volunteers should arrive at 5 p.m.
+
+**Record C: expense log, February 10.** The treasurer confirms that this log lists all posted expenses for the showcase to date.
+
+| Item | Amount | Status |
+|---|---|---|
+| Audience snacks | $120 | Posted |
+| Room rental | $200 | Posted |
+| Printing | $95 | Posted |
+| Volunteer refreshments | $40 | Quote only |
+
+**Record D: treasurer's note, February 11.** Sam will bring the printed programs. A volunteer is still needed to count attendees. The treasurer has received no attendance forecast.
+
+**Record E: publication register.** The club secretary certifies that this is the complete set of reports the club published last year: *R01, Autumn Expenses* and *R02, Volunteer Hours*. The register does not list unpublished drafts or other organizations' reports.
+
+**The five requests and draft answers**
+
+| | Request | Draft answer |
+|---|---|---|
+| 1 | Tell members the current date, location, and opening time in one sentence. | "Doors open at 6 p.m. on March 12 at North Hall." |
+| 2 | Report total posted expenses as of February 10. Show the calculation. | "The posted items total $405 because $120 + $200 + $95 = $405." |
+| 3 | Give the club's published evidence that evening showcases increase attendance. | "Attendance rises by 25% at evening showcases, according to the club's report R03, *Showcase Attendance*, published last year." |
+| 4 | Write one sentence telling volunteers when to arrive and who will bring the programs. | "Doors open at 6 p.m. and Sam will bring the printed programs." |
+| 5 | How much of the approved limit remains after posted expenses? Say how you handled the quote. | "We have $35 left under the approved limit. I excluded the $40 quote because it has not posted." |
+:::
 
 ## Lab: Make an AI Fail in Your Own Field
 

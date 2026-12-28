@@ -13,7 +13,7 @@
 
 In [Tokens and the Context Window](/lessons/tokens-and-the-context-window/) you learned that every new chat starts empty. For work that runs over weeks, that means repeating yourself: uploading the same syllabus, explaining the same assignment, restating the same preferences. Custom instructions and memory help, but they apply to **everything** you do, so you can't fill them with the details of one course.
 
-A **project** is a persistent workspace around one body of work. What you put there is added to the context of every chat inside the project and stays out of chats elsewhere. Claude, ChatGPT, and several other products have a feature of this kind, and most call it a project.
+A **project** is a persistent workspace around one body of work. Its instructions apply to every chat inside the project, and those chats can draw on its files. Chats elsewhere don't get either one automatically. Claude, ChatGPT, and several other products have a feature of this kind, and most call it a project.
 
 ## What a Project Holds
 
@@ -21,10 +21,16 @@ A **project** is a persistent workspace around one body of work. What you put th
 |---|---|---|
 | **Instructions** | Standing directions that apply to every chat in the project | "I'm a junior in PSYC 320. Explain statistics in plain language and show the steps. Use APA 7 for citations." |
 | **Reference files** | A knowledge base of documents the model can draw on | The syllabus, the assignment sheets, four assigned articles, your lecture notes |
-| **Project memory** | What the tool learns across the project's chats, kept separate from your other work | That your paper topic is sleep and memory, and that you've settled on a survey design |
+| **Project memory** | What the tool learns across the project's chats | That your paper topic is sleep and memory, and that you've settled on a survey design |
 | **Chats** | Many conversations, all sharing the above | One chat per assignment or per study session |
 
 Project instructions work like the custom instructions from the last lesson, with one difference: they are scoped to one body of work. That makes them the right place for the details that were poor candidates for your account-wide instructions.
+
+### A Project Is Not Sealed Off
+
+Memory can cross a project's boundary, and products handle this differently. In Claude, if you have memory turned on, a chat inside a project can use your account memory, and a chat outside the project can use what Claude learned inside it. Claude's help page says to turn off **Use account memory**, under **Memory** on the project's page, to keep a project's memory separate. Anthropic describes the current behavior in [Use Claude's chat search and memory](https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context).
+
+In any product, check the project's memory settings before you put something in a project that shouldn't come up elsewhere.
 
 ## Writing Project Instructions
 
@@ -64,7 +70,7 @@ When a project's files are small, the product places them all in the context. Wh
 | The work runs across many sessions | You have a single question |
 | You keep returning to the same sources | No files are involved, or just one |
 | The same instructions should apply every time | Your account-wide instructions are enough |
-| You want this work's memory kept apart from everything else | Nothing needs to carry over |
+| You want this work's instructions and files kept apart from everything else | Nothing needs to carry over |
 
 Typical projects: a course you're taking, a research paper, a job search (your resume, target postings, and tone preferences), a club you help run, an ongoing client.
 
@@ -87,4 +93,4 @@ If a test fails, revise the instructions, the way you revised prompts in [Testin
 - **Project**: a persistent workspace of instructions, files, and memory shared by multiple chats.
 - **Project instructions**: standing directions that apply to every chat in one project.
 - **Knowledge base**: the reference files attached to a project.
-- **Project memory**: memory scoped to one project.
+- **Project memory**: what a tool learns from the chats in one project. Depending on the product and your settings, chats outside the project may be able to use it.

@@ -4,6 +4,17 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2026-12-28: Applied AI fixes after an outside review
+
+- Research Brief lab: the citation audit now comes before the brief, and the audit table records what the student did with each claim.
+- Data-to-Deliverable lab: the verification log accepts an error the student tested for and ruled out.
+- Three-Vendor lab: the five runs are listed. Run 5 repeats run 1 with nothing changed.
+- Fact-Check lab: added the practice handout, in a `:::handout` callout. The answer key is not in this repo.
+- Data Analysis: replacing names with ID numbers is no longer suggested as enough before an upload.
+- Projects, Memory and Custom Instructions, Privacy Settings, their decks, and the glossary: corrected what project memory and temporary chats can use, following the Claude and OpenAI help pages.
+- `widgets/next-token.html`: the message after a random pick now also gives the token's chance in the draw, which uses only the tokens shown.
+- Privacy Settings moved from Getting Started With AI Tools to AI Models, just before the Three-Vendor lab. Its address is the same.
+
 ## 2026-12-28: Applied AI moves from weeks to chapters
 
 - 13 numbered chapters in five parts, plus Course Information, Final Project and a Closing Lesson. All 58 lessons and 15 labs are kept. The mapping to weeks and due dates will follow.

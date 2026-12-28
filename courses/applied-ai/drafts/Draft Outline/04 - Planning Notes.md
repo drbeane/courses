@@ -5,6 +5,10 @@ entry when a decision is made, and mark each item's status.
 
 ## Log
 
+- **2026-12-28: Fixes after an outside review.** The research brief is now written after the citation
+  audit, the data lab accepts an error that was tested for and ruled out, the Three-Vendor lab spells out
+  five runs, and the fact-check lab has a practice handout. Privacy Settings moved into AI Models, ahead of
+  the first lab. The wording on project memory, temporary chats, and ID numbers was corrected. **Done.**
 - **2026-12-28: Weeks become chapters.** The course is organized in 13 chapters in five parts, so that
   content is not tied to the calendar. Chapters, due dates, and milestones will be mapped to weeks later.
   All 58 lessons and 15 labs are kept. Always-on agents moved ahead of coding, into Unattended Agents and

@@ -66,7 +66,7 @@ Opting out limits later use. It does not make the text private.
 ## Chats That Leave No History
 
 - **Claude: Incognito chat**. Not saved to your history and not used for training.
-- **ChatGPT: Temporary chat**. Not in your history, doesn't use or create memories, not used for training, and kept up to 30 days for safety review.
+- **ChatGPT: Temporary chat**. Not in your history, doesn't create memories, not used for training, and kept up to 30 days for safety review. Choose **Unpersonalized** to keep it from using memories you already have.
 
 Good for a one-off question you don't want saved. Not for work you need to return to, because the chat is gone when you close it.
 

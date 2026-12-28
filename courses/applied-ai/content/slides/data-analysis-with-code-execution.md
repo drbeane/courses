@@ -100,4 +100,4 @@ What may you upload?
 
 If you wouldn't email it to a stranger, don't upload it.
 
-Remove columns the analysis doesn't need.
+Remove columns the analysis doesn't need. Swapping names for ID numbers is **not** enough, because an ID can still be traced to a person.

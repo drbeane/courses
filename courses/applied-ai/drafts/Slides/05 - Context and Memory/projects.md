@@ -27,7 +27,7 @@ A **project** is a persistent workspace:
 - **Project memory**: what it learns across chats
 - Many chats about one body of work
 
-What's in the project stays out of your other chats.
+Instructions and files stay with the project. **Memory may not**: in Claude, chats outside a project can use its memory. Check the project's memory settings.
 
 ---
 

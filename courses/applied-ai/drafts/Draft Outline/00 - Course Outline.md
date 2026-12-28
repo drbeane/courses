@@ -36,8 +36,8 @@ Two ideas give the course its shape.
 
 | Chapter | Topic | Part | Surfaces | Capabilities | 4D emphasis | Labs and assignments |
 |---|---|---|---|---|---|---|
-| 1 | AI Models | 1. Chat With an AI | Chat assistant | Model selection and effort levels | Delegation | Three-Vendor Comparison |
-| 2 | Getting Started With AI Tools | 1. Chat With an AI | Map of all eight surfaces | Privacy settings | Delegation | None |
+| 1 | AI Models | 1. Chat With an AI | Chat assistant | Model selection and effort levels, Privacy settings | Delegation | Three-Vendor Comparison |
+| 2 | Getting Started With AI Tools | 1. Chat With an AI | Map of all eight surfaces | Choosing a surface, Deciding what to delegate | Delegation | None |
 | 3 | Prompting | 1. Chat With an AI | Chat assistant | Voice and dictation | Description | Prompt Revision Log |
 | 4 | Evaluating AI Output | 1. Chat With an AI | Chat assistant | Model selection and effort levels | Discernment | Fact-Check and Failure Report |
 | 5 | Context and Memory | 1. Chat With an AI | Chat assistant | Markdown and handoffs, Usage limits, Memory and custom instructions, Projects and project memory | Description | None |
@@ -57,8 +57,8 @@ The order here matches `content/course.json`, which is what the site uses. Withi
 | Chapter | Lessons | Labs and assignments |
 |---|---|---|
 | Course Information | About This Course | None |
-| 1 AI Models | Introduction to AI; Large Language Models; Companies, Models, and Products; Reasoning and Choosing a Model | Three-Vendor Comparison |
-| 2 Getting Started With AI Tools | AI Surfaces; The 4D Framework; Privacy Settings | None |
+| 1 AI Models | Introduction to AI; Large Language Models; Companies, Models, and Products; Reasoning and Choosing a Model; Privacy Settings | Three-Vendor Comparison |
+| 2 Getting Started With AI Tools | AI Surfaces; The 4D Framework | None |
 | 3 Prompting | Writing Strong Prompts; Testing and Revising Prompts; Voice Mode and Dictation | Prompt Revision Log |
 | 4 Evaluating AI Output | Why AI Output Is Wrong; Verification Habits; Effort, Models, and the Description–Discernment Loop | Fact-Check and Failure Report |
 | 5 Context and Memory | Tokens and the Context Window; Markdown and Handoffs; Managing Usage Limits; Memory and Custom Instructions; Projects | None |

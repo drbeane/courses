@@ -26,20 +26,20 @@ Build a project for **your research topic**:
 
 ## Classify Every Citation
 
-| Citation | Claim it supports | Verdict |
-|---|---|---|
-| 1 | | Supports / Partly / Does not / Fabricated or inaccessible |
-| 2 | | |
-| … | | |
+| Citation | Claim it is attached to | Verdict | What you did with it |
+|---|---|---|---|
+| 1 | | Supports / Partly / Does not / Fabricated or inaccessible | Kept / Reworded / Left out |
+| 2 | | | |
+| … | | | |
 
-Audit at least **10**. Start with the claims your brief depends on most.
+Audit at least **10**. Start with the claims your brief is likely to depend on, and finish **before you write**.
 
 ---
 
 ## Assignment: Research Brief With Citation Audit
 
-- 2-page brief using your project and a research run
-- Audit table: 10+ citations, classified
+- **First**, an audit table: 10+ citations, classified, with what you did with each claim
+- **Then**, a 2-page brief built on the claims that held up
 - Short note: project vs Gemini Notebook on the same sources
 - **500 extension:** 1 page on citation reliability, drawing on 2+ published studies
 - About 4 hours

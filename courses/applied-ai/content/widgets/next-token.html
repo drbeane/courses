@@ -62,7 +62,7 @@
       <p class="wx-label">Your finished sentences</p>
       <ol class="wx-runs"></ol>
     </div>
-    <p class="wx-fine">"Pick next token" draws one of the listed tokens at random, weighted by its probability, so a 97% token wins almost every time and a 9% token wins now and then. You can also click a token to choose it yourself. The numbers are made up, each token here is a whole word, and the draw only uses the tokens shown. A real model scores about 100,000 tokens at every step. The <a href="/demos/next-token-sampler/">Next-Token Sampler</a> demo adds temperature and other settings.</p>
+    <p class="wx-fine">"Pick next token" draws one of the listed tokens at random, weighted by its probability, so a 97% token wins almost every time and a 9% token wins now and then. You can also click a token to choose it yourself. The numbers are made up, each token here is a whole word, and the draw only uses the tokens shown. When the listed tokens don't add up to 100%, each one's chance in the draw is higher than its bar shows, and the message after a random pick gives both numbers. A real model scores about 100,000 tokens at every step. The <a href="/demos/next-token-sampler/">Next-Token Sampler</a> demo adds temperature and other settings.</p>
   </div>
 </div>
 <script>
@@ -197,7 +197,7 @@
       $('.wx-bars').innerHTML = c.map((x, i) =>
         `<button type="button" class="wx-bar" data-i="${i}" title="Choose this token"><span class="wx-name">${esc(x[0].trim())}</span><span class="wx-track"><span class="wx-fill" style="width:${x[1]}%"></span></span><span class="wx-pct">${x[1]}%</span></button>`).join('') +
         (other > 0 ? `<div class="wx-bar"><span class="wx-name">every other token</span><span class="wx-track"><span class="wx-fill" style="width:${other}%"></span></span><span class="wx-pct">${other}%</span></div>` : '');
-      root.querySelectorAll('button.wx-bar').forEach((b) => { b.onclick = () => { stop(); pick(cands()[+b.dataset.i], 'You chose'); }; });
+      root.querySelectorAll('button.wx-bar').forEach((b) => { b.onclick = () => { stop(); pick(cands()[+b.dataset.i], 'You chose', true); }; });
     }
     $('.wx-step').disabled = done || timer !== null;
     $('.wx-finish').disabled = done || timer !== null;
@@ -207,10 +207,15 @@
     $('.wx-runs').innerHTML = h.map((s) => `<li><span>${esc(MODELS[at].prompt)}</span>${esc(s)}</li>`).join('');
   }
 
-  function pick(x, how) {
+  function pick(x, how, byHand) {
+    // The draw leaves out "every other token", so a listed token's chance in it is its share of the listed total.
+    const listed = cands().reduce((a, c) => a + c[1], 0);
+    const drawn = Math.round(100 * x[1] / listed);
+    let status = byHand || drawn === x[1]
+      ? `${how} "${x[0].trim()}", which the model gave a ${x[1]}% chance.`
+      : `${how} "${x[0].trim()}". The model gave it a ${x[1]}% chance. Among only the tokens shown, that is a ${drawn}% chance in this draw.`;
     toks.push(x);
     node = x[2];
-    let status = `${how} "${x[0].trim()}", which had a ${x[1]}% chance.`;
     if (node === END) {
       const h = history[at];
       h.unshift(toks.map((t) => t[0]).join(''));

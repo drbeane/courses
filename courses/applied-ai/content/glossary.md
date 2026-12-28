@@ -310,9 +310,9 @@ For AI tools, it usually means turning off training on your conversations. Optin
 
 ## Incognito chat / temporary chat
 
-A conversation that isn't saved to your chat history, isn't used for training, and doesn't draw on or add to memory.
+A conversation that isn't saved to your chat history, isn't used for training, and doesn't add to memory.
 
-It is useful for one-off questions you don't want remembered or influenced by earlier chats. Products differ in how long they still keep a temporary chat for safety review, so a temporary chat is more private, not completely private.
+It is useful for one-off questions you don't want remembered. It may still draw on what a tool already knows about you: ChatGPT lets you choose whether a temporary chat uses your saved memories, and Claude's incognito chats can follow your profile preferences. Products also differ in how long they still keep a temporary chat for safety review, so a temporary chat is more private, not completely private.
 
 ## Prompt
 
@@ -446,9 +446,9 @@ It takes two main forms: a list of saved facts you can read and edit, and search
 
 ## Temporary chat
 
-A conversation that doesn't use memory, isn't saved to it, and isn't kept in your history; also called incognito.
+A conversation that isn't saved to memory or kept in your history; also called incognito.
 
-Use one when you don't want a conversation to influence later ones or to be remembered, or when you want an answer free of what the tool already knows about you.
+Use one when you don't want a conversation to be remembered or to influence later ones. If you also want an answer free of what the tool already knows about you, check its settings first. In ChatGPT, for example, choose Unpersonalized when you start the chat.
 
 ## Standing context
 
@@ -663,9 +663,9 @@ The model can draw on them in any chat in the project, and answers based on them
 
 ## Project memory
 
-Memory scoped to one project, so that what the tool learns in that project stays there.
+What a tool learns from the chats in one project and brings into that project's later chats.
 
-It keeps unrelated work from leaking into the project, and the project's details from turning up elsewhere. As with all memory, review what's stored now and then.
+It is organized by project, but it isn't always sealed off. In Claude, for example, chats outside a project can use its memory when memory is turned on. Check the project's memory settings if its details shouldn't turn up elsewhere. As with all memory, review what's stored now and then.
 
 ## Research agent
 

@@ -83,8 +83,8 @@ Check your understanding below.
 
 Both tools offer a mode for a single conversation you don't want kept:
 
-- **Claude: Incognito chat.** It is not saved to your history and is not used for training, whatever your training setting is.
-- **ChatGPT: Temporary chat.** It does not appear in your history, does not create memories, and is not used for training. OpenAI may keep it for up to 30 days for safety purposes. If you save a temporary chat, it becomes a regular chat and follows your account settings.
+- **Claude: Incognito chat.** It is not saved to your history and is not used for training, whatever your training setting is. It doesn't use Claude's memory, but it can still follow your profile preferences.
+- **ChatGPT: Temporary chat.** It does not appear in your history, does not create memories, and is not used for training. It can still use memories you already have if you choose **Personalized** when you start it. Choose **Unpersonalized** if you don't want that. OpenAI may keep it for up to 30 days for safety purposes. If you save a temporary chat, it becomes a regular chat and follows your account settings.
 
 > **Instructor note: screenshots pending.** Add a screenshot of starting an incognito chat in Claude and one of starting a temporary chat in ChatGPT here, saved in `content/images/`.
 

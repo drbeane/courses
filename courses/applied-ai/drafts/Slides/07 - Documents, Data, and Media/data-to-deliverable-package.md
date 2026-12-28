@@ -23,7 +23,7 @@ COSC-300/500 Applied AI Essentials
 1. **Report**: 2 pages with charts
 2. **Deck**: 5 slides
 3. **One generated image or diagram**, labeled as AI-generated
-4. **Verification log**: 3 numbers recomputed, 1 error caught
+4. **Verification log**: 3 numbers recomputed, and 1 error you caught **or** tested for and ruled out
 
 Open every file in its real application before you call it done.
 

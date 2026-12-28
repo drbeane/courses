@@ -21,9 +21,9 @@ Complete the deliverable from the analysis you did in the guided practice:
 1. A **2-page report** with charts.
 2. A **5-slide** summary deck.
 3. **One generated image or diagram**, labeled as AI-generated.
-4. A **verification log**: three numbers you recomputed independently and one error you caught.
+4. A **verification log**: three numbers you recomputed independently, and one error you caught and fixed. If you found no errors, describe one likely error you tested for and how you ruled it out. That earns the same credit.
 
-> **Instructor note.** The most common shortfall is a thin verification log. Ask to see it before students leave. If someone genuinely found no error, ask them what they checked and how; "no errors" is acceptable only with evidence.
+> **Instructor note.** The most common shortfall is a thin verification log. Ask to see it before students leave. If someone genuinely found no error, ask which likely error they tested for and how they ruled it out; "no errors" is acceptable only with that evidence.
 
 ## Assignment: Data-to-Deliverable Package
 
