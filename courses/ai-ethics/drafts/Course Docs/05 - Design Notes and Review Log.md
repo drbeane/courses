@@ -16,7 +16,7 @@
 - [ ] Does the undergraduate COSC-443 get a parallel rebuild from these lessons?
 - [ ] Textbook: no single required text yet. Candidates: Narayanan & Kapoor, *AI Snake Oil*; Barocas, Hardt & Narayanan, *Fairness and ML* (free); Crawford, *Atlas of AI*. Keep Todd May, *A Decent Life*, for Module 1.
 - [ ] Coordinate with Applied LLM Systems and Applied Agentic AI so that Module 7 doesn't duplicate their technical content.
-- [ ] Integrate George Chandy's tutorials (Muse, document summarization) as optional AI-literacy resources? (Meeting note, Oct 14, 2026.)
+- [ ] Integrate the apprentice's tutorials (Muse, document summarization) as optional AI-literacy resources? (Meeting note, Oct 14, 2026.)
 
 ## Maintenance plan
 
