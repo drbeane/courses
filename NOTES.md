@@ -4,6 +4,12 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Applied AI services appendix and new outside resources
+
+- New appendix page, Services That Support AI Work (`/appendix/ai-services/`): 22 services in seven groups, with student steps for GitHub Copilot and for Claude Code through Amazon Bedrock. Prices and limits were checked on 2027-01-02 and will need rechecking.
+- Resources: added WWT labs, DataCamp, The AI Daily Brief, Nate B. Jones, Ben AI, and an IBM Technology video.
+- No `engine/` changes.
+
 ## 2027-01-02: Applied AI model map
 
 - Reasoning and Choosing a Model: new section "A Map of Current Models" and a matching slide, with a new widget, `widgets/model-map.html`. It places 23 models by capability score, price, and open or closed weights.

@@ -16,6 +16,12 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | ◦ [OpenAI Academy](https://academy.openai.com/) | Videos and courses | O2, O3, O5 | ChatGPT-focused; good for the vendor-plural comparisons |
 | ✓ [Explore Microsoft 365 Copilot Chat](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat) (Microsoft Learn) | Learning path | O2, O3 | Matches what students have through Maryville |
 | ✓ [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google) (Coursera) | Short course (free to audit; certificate paid) | O3, O4 | Google's equivalent of a prompting course |
+| [Services That Support AI Work](/appendix/ai-services/) | Appendix page on this site | all | Tools to use alongside an AI assistant, with what each one offers for free |
+| ✓ [Claude Fundamentals](https://www.datacamp.com/tracks/claude-fundamentals) (DataCamp) | Courses (free to start; full access may need a subscription) | O2, O3, O6 | Short beginner courses on Claude, skills, plugins, and artifacts |
+| ✓ [WWT Labs & Learning](https://www.wwt.com/atc/labs-and-learning/overview) (World Wide Technology) | Hands-on labs and learning paths (free account) | O2, O3, O8 | Labs that run in the company's Advanced Technology Center; many are about networking and security, so search for the AI ones |
+| ✓ [The AI Daily Brief](https://pod.link/1680633614) (Nathaniel Whittemore) | Podcast | O2, O9 | Daily news and analysis, for keeping up with changes between lessons |
+| ✓ [AI News & Strategy Daily](https://www.youtube.com/@NateBJones) and ✓ [Nate's Newsletter](https://natesnewsletter.substack.com/) (Nate B. Jones) | Videos and newsletter (some posts paid) | O2, O9 | Frequent commentary on how organizations and professionals use AI |
+| ✓ [Ben AI](https://www.youtube.com/@BenAI92) (Ben van Sprundel) | Videos | O5, O6 | Follow-along tutorials on building automations and agents without code; some videos promote a paid program |
 
 ## AI Models
 | Resource | Type | Length | Outcomes | Why |
@@ -25,6 +31,8 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | ◦ [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) (Karpathy) | Video | 3.5 hr | O1 | Optional depth for 500 students: pretraining, tuning, hallucination |
 | ◦ [Neural networks series](https://www.3blue1brown.com/topics/neural-networks) (3Blue1Brown) | Video series | 2–3 hr | O1 | Transformers and attention, for curious students; beyond what the course requires |
 | ◦ [Elements of AI](https://www.elementsofai.com/) (University of Helsinki) | MOOC | ~30 hr | O1, O9 | Non-technical background for students from other majors |
+| ✓ [How Large Language Models Work](https://www.youtube.com/watch?v=5sLYAQS9sWQ) (IBM Technology) | Video | short | O1 | A quick second explanation of what an LLM is and how businesses use one |
+| ✓ [Generative AI](https://www.wwt.com/learning-path/generative-ai) (WWT) | Learning path (free account) | 1 hr 40 min | O1, O3 | Short videos, a hands-on lab, and a quiz, with a badge at the end |
 
 ## Getting Started With AI Tools
 | Resource | Type | Length | Outcomes | Why |
@@ -37,6 +45,7 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | ◦ [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) (Anthropic docs) | Text | 1 hr | O3 | Authoritative techniques: clarity, examples, XML structure |
 | ✓ [Prompt engineering interactive tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (Anthropic, GitHub) | Notebook tutorial | 3–4 hr | O3 | Exercises with answer keys; the spreadsheet version needs no coding |
 | ✓ [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google) | Short course | ~6 hr | O3 | Second vendor's take, for comparison |
+| ✓ [Prompt Engineering Lab](https://www.wwt.com/lab/prompt-engineering-lab) (WWT) | Hands-on lab (free account) | not listed | O3 | Build a prompt piece by piece: task, context, constraints, persona, format, and tone |
 
 ## Evaluating AI Output
 | Resource | Type | Length | Outcomes | Why |
@@ -101,6 +110,7 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | ◦ [GitHub Skills](https://skills.github.com/) | Interactive exercises | 30–60 min each | O7 | Free hands-on Git, GitHub, and Copilot exercises |
 | ✓ [Claude Code best practices](https://www.anthropic.com/engineering/claude-code-best-practices) (Anthropic Engineering) | Article | 30 min | O7 | Explore, plan, code, commit; test-first workflows |
 | ◦ [Claude Code documentation](https://docs.claude.com/en/docs/claude-code/overview) | Vendor docs | reference | O6, O7 | Plan mode, permissions, CLAUDE.md, subagents |
+| ✓ [Set up Your Vibe Coding Design System](https://www.datacamp.com/code-along/set-up-your-vibe-coding-design-system-with-cursor-impeccable-and-cloudflare-pages) (DataCamp) | Recorded code-along | not listed | O7 | Building and deploying a consistent set of page designs with AI; recorded in June 2026, so product names may have changed |
 
 ## Building AI Applications
 | Resource | Type | Length | Outcomes | Why |
@@ -124,6 +134,7 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | ◦ *AI Snake Oil* (Narayanan and Kapoor, 2024) | Book (paid) | selected chapters | O9 | Critical view of AI claims; balances vendor sources |
 | ✓ [Ethics of AI](https://ethics-of-ai.mooc.fi/) (University of Helsinki) | MOOC | ~10 hr | O9 | Free, self-paced ethics course; optional depth |
 | ◦ [Anthropic Economic Index](https://www.anthropic.com/economic-index) | Reports | 30 min | O9 | How people actually use AI at work |
+| ✓ [Why Local AI Matters and How to Use It](https://app.podcastguru.io/podcast/1680633614/episode/why-local-ai-matters-and-how-to-use-it-56ad271a847ef991a047fae760d6d720) (The AI Daily Brief, June 2026) | Podcast episode | 45 min | O8, O9 | Why organizations run models on their own machines, and the tools for doing it; pairs with Data Governance and Local Models |
 
 ## Notes
 - Prefer free resources; the two paid books are optional.

@@ -138,7 +138,8 @@
   ],
   "appendix": [
     { "slug": "tokenization", "name": "How Tokenization Works", "about": "How text is split into tokens, how a tokenizer is built, and why different models count the same text differently." },
-    { "slug": "history-of-ai", "name": "The History of AI", "about": "From the first ideas about thinking machines to today's large language models: the main approaches, the booms and winters, and the breakthroughs behind modern AI." }
+    { "slug": "history-of-ai", "name": "The History of AI", "about": "From the first ideas about thinking machines to today's large language models: the main approaches, the booms and winters, and the breakthroughs behind modern AI." },
+    { "slug": "ai-services", "name": "Services That Support AI Work", "about": "Notes, graphics, coding, model access, hosting, and automation tools to use alongside an AI assistant, with what each one offers for free." }
   ],
   "demos": [
     { "slug": "tokenizer", "name": "Tokenizer Explorer", "chapters": ["ai-models"], "lessons": ["large-language-models"], "about": "Split any text with the real tokenizers from OpenAI, Meta, and Google, and compare how many tokens each one uses." },
