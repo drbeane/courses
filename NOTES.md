@@ -4,6 +4,13 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Intro Python adds decomposition and refactoring
+
+- Lesson 04-03: new section "Planning a program before you write it" and an exercise (a pizza order) to plan and then write. "Decomposition" added to the key terms.
+- Lesson 06-03: new exercise, "Split a long function", on a tested `order_summary` function.
+- Lab 7: students now choose their own functions, and the design is assessed against five listed standards. New `PLAN.md` step, and the peer review includes a comment on the design. The program's output, file names and error messages are unchanged. Point values are not set.
+- The course outline is updated. No `engine/` changes.
+
 ## 2027-01-02: Machine Learning Weeks 2 and 3 revised, new Lab 1
 
 - New lesson and deck 03-02, Validation sets, with a new figure `ml-train-val-test.png`. K-fold cross-validation moves to 03-03 (`w03-t3`) and the code lesson to 03-04 (`w03-t4`), now titled "In code: validation sets and cross-validation". No redirects were added for the two moved addresses.

@@ -184,6 +184,154 @@ def shipping_cost(weight):
 Writing the expected value as `7.50 + 1.25 * 15` shows where the number comes from. Either decision about exactly 20 pounds is fine, as long as the test and the docstring agree.
 :::
 
+## Exercise: split a long function
+
+Refactoring is also how you fix a function that has grown too long. The function below works, and its tests pass, but it does several jobs at once: it reads the lines, adds up the order, finds the most-ordered item, works out a discount, and builds the message. Save it as `orders.py`.
+
+```python
+# orders.py: summarize an online order
+
+
+def order_summary(text):
+    """Return a one-line summary of an order.
+
+    text: one line per item, such as "mug,2,8.50", giving the item,
+    the quantity, and the price of each.
+    """
+    units = 0
+    subtotal = 0
+    top_item = ""
+    top_quantity = 0
+    for line in text.splitlines():
+        fields = line.split(",")
+        quantity = int(fields[1])
+        price = float(fields[2])
+        units += quantity
+        subtotal += quantity * price
+        if quantity > top_quantity:
+            top_item = fields[0]
+            top_quantity = quantity
+    if subtotal >= 100:
+        discount = subtotal * 0.10
+    else:
+        discount = 0
+    total = subtotal - discount
+    return f"{units} items, mostly {top_item}: ${total:.2f}"
+```
+
+Save its tests as `test_orders.py`, and run `pytest` to check that all four pass.
+
+```python
+from orders import order_summary
+
+
+def test_small_order():
+    assert order_summary("mug,2,8.50\npen,6,1.50") == "8 items, mostly pen: $26.00"
+
+
+def test_large_order_gets_discount():
+    assert order_summary("lamp,3,40.00") == "3 items, mostly lamp: $108.00"
+
+
+def test_exactly_100_gets_discount():
+    assert order_summary("lamp,2,50.00") == "2 items, mostly lamp: $90.00"
+
+
+def test_tie_goes_to_first_item():
+    assert order_summary("mug,2,8.50\npen,2,1.50") == "4 items, mostly mug: $20.00"
+```
+
+Split `order_summary` into smaller functions that each do one job, without changing what it returns. Decide for yourself what the pieces are. Work in this order.
+
+1. List the jobs the function does, and choose a name, parameters, and a return value for each, as you did when planning a program in Week 4.
+2. Move **one** job into its own function, and call it from `order_summary`. Run `pytest`. If a test fails, the mistake is in the change you just made, so fix it before you go on.
+3. Commit, then repeat step 2 with the next job.
+4. When you have finished, write at least one test for each new function.
+
+Do not edit the four original tests. They are your evidence that `order_summary` still does what it did before.
+
+:::solution Show a sample solution
+This is one way to divide the work. Other divisions are fine, as long as each function does one job and the original tests still pass.
+
+```python
+# orders.py: summarize an online order
+
+DISCOUNT_RATE = 0.10
+DISCOUNT_AT = 100
+
+
+def parse_order(text):
+    """Return a list of [item, quantity, price] lists, one per line of text."""
+    order = []
+    for line in text.splitlines():
+        fields = line.split(",")
+        order.append([fields[0], int(fields[1]), float(fields[2])])
+    return order
+
+
+def count_units(order):
+    """Return the total quantity of all the items in an order."""
+    units = 0
+    for item, quantity, price in order:
+        units += quantity
+    return units
+
+
+def order_subtotal(order):
+    """Return the cost of an order in dollars, before any discount."""
+    subtotal = 0
+    for item, quantity, price in order:
+        subtotal += quantity * price
+    return subtotal
+
+
+def most_ordered(order):
+    """Return the item with the largest quantity, or the first if there is a tie."""
+    top_item = ""
+    top_quantity = 0
+    for item, quantity, price in order:
+        if quantity > top_quantity:
+            top_item = item
+            top_quantity = quantity
+    return top_item
+
+
+def discount(subtotal):
+    """Return the discount in dollars on an order that costs subtotal."""
+    if subtotal >= DISCOUNT_AT:
+        return subtotal * DISCOUNT_RATE
+    return 0
+
+
+def order_summary(text):
+    """Return a one-line summary of an order.
+
+    text: one line per item, such as "mug,2,8.50", giving the item,
+    the quantity, and the price of each.
+    """
+    order = parse_order(text)
+    subtotal = order_subtotal(order)
+    total = subtotal - discount(subtotal)
+    return f"{count_units(order)} items, mostly {most_ordered(order)}: ${total:.2f}"
+```
+
+These are some of the new tests, with the new functions added to the import line:
+
+```python
+def test_parse_order():
+    assert parse_order("mug,2,8.50") == [["mug", 2, 8.50]]
+
+
+def test_no_discount_just_below_100():
+    assert discount(99.99) == 0
+
+
+def test_discount_at_100():
+    assert round(discount(100), 2) == 10.00
+```
+The new version has more lines, and it loops over the order several times instead of once. In return, `order_summary` now reads like a list of steps, and the discount rule can be tested with a single number instead of a made-up order.
+:::
+
 ## Key terms
 
 - **Test-driven development (TDD)**: Writing a test before the code that makes it pass.
