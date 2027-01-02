@@ -49,6 +49,6 @@ Several rows sit right on a boundary: an age of exactly 12 or 65, a show at exac
 
 ## Submission
 
-1. Run `git status` and check that there is nothing left to commit, then run `git log --oneline` and check that your repository has at least three commits of your own, each with a clear message.
+1. In the terminal, run `git status` and check that there is nothing left to commit, then run `git log --oneline` and check that your repository has at least three commits of your own, each with a clear message.
 2. Open your repository on GitHub and check that `ticket.py` is there with your latest changes.
 3. Submit the link to your repository on Canvas.

@@ -18,9 +18,9 @@ A real bank enforces some rules, and your class should too. A deposit or withdra
 
 ## Instructions
 
-Work in your `cosc-python-week8` repository. Put the class in `account.py`, the tests in `test_account.py`, and the program in `goal.py`. Use the exact names given below, give the class and every method a docstring, and add the GitHub Actions workflow from Week 7 at the start, so that every push is tested.
+Work in your `cosc-python-week8` repository. Put the class in `account.py`, the tests in `test_account.py`, and the program in `goal.py`. Use the exact names given below, and give the class and every method a docstring.
 
-1. **Header and workflow.** Start `account.py` with a header comment. Add `.github/workflows/tests.yml`. Commit and push.
+1. **Header.** Start `account.py` with a header comment. Commit and push.
 2. **The class.** Write a class `SavingsAccount` whose `__init__` takes `owner`, `annual_rate`, and an optional `balance` that defaults to 0, and stores all three as attributes with those names. It should raise a `ValueError` if `annual_rate` or `balance` is negative.
 3. **Deposit and withdraw.** Write `deposit(amount)`, which adds `amount` to the balance, and `withdraw(amount)`, which subtracts it. Both raise a `ValueError` if `amount` is 0 or less. `withdraw` also raises a `ValueError` with the message `insufficient funds` if `amount` is more than the balance. Withdrawing exactly the whole balance is allowed.
 4. **Interest.** Write `add_monthly_interest()`, which updates the balance using the formula above.
@@ -34,10 +34,10 @@ Work in your `cosc-python-week8` repository. Put the class in `account.py`, the 
     - `__str__`,
     - two accounts being independent.
 
-    Commit and push, and check on the Actions tab that the run is green.
+    When `pytest` passes, commit and push.
 7. **The program.** In `goal.py`, import `SavingsAccount` and write a `main()` that asks for an owner, a savings goal, a monthly deposit, and a yearly rate, then creates an account with a balance of 0 and simulates the months as in Lab 3: each month, add the interest, then make the deposit. Each time a year ends, print the account, and when the goal is reached, print the number of months and the account, in the format below.
 8. **Compare.** Open your `savings.py` from Lab 3. At the bottom of `goal.py`, add a comment of two or three sentences comparing the two programs: what moved into the class, and what is easier to test now.
-9. **Commit.** Run the examples below. When they match, `pytest` passes, and the Actions run is green, commit and push.
+9. **Commit.** Run the examples below. When they match and `pytest` passes, commit and push.
 
 ## Test your work
 
@@ -74,7 +74,7 @@ Some values your tests can use:
 
 ## Submission
 
-1. Run `pytest` and check that every test passes, and that the latest run on the Actions tab has a green tick.
+1. Run `pytest` and check that every test passes.
 2. Run `git status` and check that there is nothing left to commit, then check with `git log --oneline` that you have at least three commits of your own for this lab.
-3. Open your repository on GitHub and check that `account.py`, `test_account.py`, `goal.py`, and the workflow file are there with your latest changes.
+3. Open your repository on GitHub and check that `account.py`, `test_account.py`, and `goal.py` are there with your latest changes.
 4. Submit the link to your repository on Canvas.

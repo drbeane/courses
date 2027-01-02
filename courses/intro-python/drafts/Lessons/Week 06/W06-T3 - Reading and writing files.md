@@ -120,7 +120,7 @@ Data files your program **reads**, like `menu.txt`, are part of your project, so
 
 ## Exercise: high scores
 
-Create a file `scores.txt` with one name and score per line, separated by a comma, such as `Ada,88`. Write a function `load_scores(filename)` that returns a dictionary of names and scores as ints. Then write a `main()` that loads the file and prints the name with the highest score. (You can reuse `most_common` from the last lesson: it finds the key with the largest value.)
+Create a file `scores.txt` with one name and score per line, separated by a comma, such as `Ada,88`. Write a function `load_scores(filename)` that returns a dictionary of names and scores as ints. Then write a `main()` that loads the file and prints the name with the highest score. (You can reuse `most_common` from the lesson on dictionaries: it finds the key with the largest value.)
 
 :::solution Show a sample solution
 ```python

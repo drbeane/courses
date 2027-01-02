@@ -2,7 +2,7 @@
 
 **Introduction to Programming in Python** · Building larger programs
 
-In this lab, you will write a program that summarizes a month of rainfall readings from a data file, as a weather station or a farm might. Real data files are messy, so your program must skip bad lines and explain why, instead of crashing. You will decide for yourself which functions the program needs, split them into two modules, set up GitHub Actions to run your tests, and get the work reviewed by a classmate through a pull request before it reaches your `main` branch.
+In this lab, you will write a program that summarizes a month of rainfall readings from a data file, as a weather station or a farm might. Real data files are messy, so your program must skip bad lines and explain why, instead of crashing. You will decide for yourself which functions the program needs and split them into two modules. Then you will trade programs with a classmate, and each of you will write a short review of the other's code.
 
 ## Problem background
 
@@ -28,7 +28,7 @@ In earlier labs, the instructions named each function for you. In this lab you c
 
 ## Instructions
 
-Work in your `cosc-python-week7` repository. Use the exact file names given below, choose your own function and parameter names, and give every function a docstring. You will be assigned a review partner on Canvas.
+Work in your `cosc-python-week7` repository. Use the exact file names given below, choose your own function and parameter names, and give every function a docstring. You will be assigned a review partner on Canvas, which also explains how to see your partner's code and where to write your review.
 
 1. **Data file.** Create `june.txt` containing exactly these lines, and commit it:
 
@@ -45,15 +45,13 @@ Work in your `cosc-python-week7` repository. Use the exact file names given belo
     2026-06-10,0.40
     ```
 
-2. **Continuous integration.** Add the workflow from the lesson as `.github/workflows/tests.yml`. Commit and push it to `main`. It will fail at first, because there are no tests yet; that is expected.
-3. **Branch.** Create a branch named `rainfall-report` and do all the remaining work on it.
-4. **Plan.** Before you write any code, plan your functions as you did in Week 4. In a file named `PLAN.md`, write one line for each function you intend to write, giving its name, its parameters, what it returns, and which of the two modules below it belongs in. Check the plan against the five standards above, then commit it. Your plan can change as you work.
-5. **Calculations.** In a module named `rainfall.py`, write the functions that read one line of data and work out the figures in the summary. None of them should use `input()` or `print()`. Whichever function reads a line must raise a `ValueError` if the line does not have exactly two fields separated by a comma, if the amount is not a number, or if the amount is negative. For the negative case, use the message `rainfall cannot be negative`, and for the wrong number of fields, `expected a date and an amount`. (For an amount that is not a number, `float()` raises its own `ValueError`, so you do not need to raise one yourself.)
-6. **Tests.** In `test_rainfall.py`, write tests for every function in `rainfall.py`. Include a good line and each of the three kinds of bad line, using `pytest.raises`. For each function that works on a whole set of readings, decide what it should do when there are no readings, say so in its docstring, and test it. Commit and push the branch, and check on the Actions tab that the tests pass.
-7. **Report.** In a second module named `report.py`, import `rainfall` and write the part of the program that deals with the user, ending with a `main()`. It should ask for a file name until the user enters one that exists, using `try` and `except FileNotFoundError`. It should then print a message for each bad line, followed by the summary, in the format below. If no line is good, print `No valid readings.` in place of the summary.
-8. **Pull request.** Update `PLAN.md` so that it matches the functions you ended up with, then commit and push. Open a pull request from `rainfall-report` into `main`. In the description, say what it adds, and explain in two or three sentences how you divided the program into functions and anything you changed from your first plan. Request a review from your partner.
-9. **Review.** Review your partner's pull request, using the checklist from the lesson. Your partner's functions will probably be different from yours, and that is expected. Leave at least two specific comments on lines of their code, including at least one about how the program is divided into functions, then submit your review.
-10. **Respond and merge.** Reply to each comment on your own pull request, and push any changes it leads to. Once your partner has approved and the tests pass, merge the pull request and delete the branch.
+2. **Plan.** Before you write any code, plan your functions as you did in Week 4. In a file named `PLAN.md`, write one line for each function you intend to write, giving its name, its parameters, what it returns, and which of the two modules below it belongs in. Check the plan against the five standards above, then commit it. Your plan can change as you work.
+3. **Calculations.** In a module named `rainfall.py`, write the functions that read one line of data and work out the figures in the summary. None of them should use `input()` or `print()`. Whichever function reads a line must raise a `ValueError` if the line does not have exactly two fields separated by a comma, if the amount is not a number, or if the amount is negative. For the negative case, use the message `rainfall cannot be negative`, and for the wrong number of fields, `expected a date and an amount`. (For an amount that is not a number, `float()` raises its own `ValueError`, so you do not need to raise one yourself.)
+4. **Tests.** In `test_rainfall.py`, write tests for every function in `rainfall.py`. Include a good line and each of the three kinds of bad line, using `pytest.raises`. For each function that works on a whole set of readings, decide what it should do when there are no readings, say so in its docstring, and test it. When `pytest` passes, commit and push.
+5. **Report.** In a second module named `report.py`, import `rainfall` and write the part of the program that deals with the user, ending with a `main()`. It should ask for a file name until the user enters one that exists, using `try` and `except FileNotFoundError`. It should then print a message for each bad line, followed by the summary, in the format below. If no line is good, print `No valid readings.` in place of the summary.
+6. **Finish your plan.** Update `PLAN.md` so that it matches the functions you ended up with. Below the list, explain in two or three sentences how you divided the program into functions, and anything you changed from your first plan. Run `pytest` and the program once more, then commit and push.
+7. **Review.** Read your partner's `rainfall.py`, `report.py`, `test_rainfall.py`, and `PLAN.md`, using the checklist from the lesson on peer code review. Your partner's functions will probably be different from yours, and that is expected. Write a short review with at least three specific comments, each naming the file and line it is about. At least one comment must be about how the program is divided into functions, and at least one must say what the code does well.
+8. **Respond.** Read the review of your own program. At the bottom of `PLAN.md`, under a heading `Review`, list each comment you received in a few words and say what you changed, or why you left the code as it was. Make the changes, run `pytest`, then commit and push.
 
 ## Test your work
 
@@ -74,11 +72,11 @@ Dry days: 2
 
 Make a file of only bad lines, and check that the program prints `No valid readings.` rather than crashing.
 
-> **Instructor note**: New lab. Students choose their own functions here, for the first time in a lab, so function names will differ and an autograder can only run the whole program or the student's own tests. The five standards under "Designing your functions" are meant to be graded, using the code, `PLAN.md`, and the pull request description; no point values are set. Steps 8 to 10 need each student to be able to see and comment on their partner's repository. With GitHub Classroom's private repositories, that means either adding the partner as a collaborator (step 8, under Settings > Collaborators) or using a group assignment with one shared repository and one PR each; decide before the week starts and adjust the steps. Workflow runs in private repositories use the organization's Actions minutes, so check the allowance for the class size.
+> **Instructor note**: New lab. Students choose their own functions here, for the first time in a lab, so function names will differ and an autograder can only run the whole program or the student's own tests. The five standards under "Designing your functions" are meant to be graded, using the code and `PLAN.md`; no point values are set. Branches, pull requests and the GitHub Actions setup were removed on 2027-01-02 to lighten the week. Steps 7 and 8 still need a way for partners to see each other's code and exchange reviews, and the page leaves that to Canvas. A Canvas peer review assignment is the simplest route: students submit their files or repository link, Canvas assigns reviewers, and comments are written there. With private repositories, reviewers need either collaborator access or the files themselves.
 
 ## Submission
 
-1. Run `pytest` and check that every test passes, and that the latest run on the Actions tab has a green tick.
-2. Check that `PLAN.md` matches your final code.
-3. Check that your pull request is merged, and that it shows your partner's review and your replies.
-4. Submit on Canvas the link to your merged pull request, and the link to the pull request you reviewed.
+1. Run `pytest` and check that every test passes.
+2. Check that `PLAN.md` matches your final code and ends with your `Review` section.
+3. Run `git status` and check that there is nothing left to commit, and open your repository on GitHub to check that your latest changes are there.
+4. Submit the link to your repository on Canvas, and submit your review of your partner's program where Canvas asks for it.

@@ -4,6 +4,16 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Intro Python workload lightened, practice problems added
+
+- Git: Lesson 01-04 now teaches only the Source Control buttons (stage, commit, sync). The typed commands moved to a new short lesson, 02-05 "Habit: git in the terminal". Lab 1 is submitted with the buttons.
+- GitHub Actions: Lesson 07-03 is marked optional, drops "Habit" from its title, and explains a workflow that the Week 7 and 8 starter repositories are assumed to include. Labs 7 and 8 no longer ask students to add it.
+- Code review: Lesson 07-04 no longer teaches branches or pull requests. Lab 7 keeps the student-designed functions and `PLAN.md`, and ends with a written peer review and a response to it.
+- Testing: Lesson 06-03 "Habit: writing the test first" is now 06-04 "Habit: refactoring with tests", with test-first development as one brief section. Lab 6 no longer requires tests first and adds a small refactoring step.
+- New Lesson 06-02 "Tuples and sets", so "Reading and writing files" moved from 06-02 to 06-03. Week 6 is renamed "Dictionaries, tuples, sets, and files". Lesson 05-02 has a new section on list comprehensions.
+- Practice problems: a new last lesson in every week, with four short problems and sample solutions. Each has a check script in `content/files/` (`check_week1.py` to `check_week8.py`) that students run themselves. All eight were run against the sample solutions.
+- `course.json`, the resources page and the course outline match. No `engine/` changes.
+
 ## 2027-01-02: Intro Python adds decomposition and refactoring
 
 - Lesson 04-03: new section "Planning a program before you write it" and an exercise (a pizza order) to plan and then write. "Decomposition" added to the key terms.

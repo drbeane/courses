@@ -2,7 +2,7 @@
 
 **Introduction to Programming in Python** · Getting started
 
-In this lab, you will write a complete program that asks for input, does a calculation, and reports the results neatly. You will also save your work with git as you go, with at least three commits, and push it to GitHub.
+In this lab, you will write a complete program that asks for input, does a calculation, and reports the results neatly. You will also save your work with git as you go, with at least three commits, and sync it to GitHub.
 
 ## Problem background
 
@@ -26,15 +26,15 @@ Work in your `cosc-python-week1` repository, in a new file named `trip.py`. Use 
    - `mpg`: the car's miles per gallon, as a float.
    - `gas_price`: the price of one gallon in dollars, as a float.
    - `riders`: the number of people splitting the cost, as an integer.
-3. **Commit.** Run the program to check that it asks all four questions without errors. Then commit `trip.py` with a clear message and push.
+3. **Commit.** Run the program to check that it asks all four questions without errors. Then commit `trip.py` with a clear message and sync, using the Source Control panel.
 4. **Calculation.** Compute three new variables.
    - `gallons`: the gallons of gas used, as described above.
    - `total_cost`: the cost of that gas.
    - `cost_per_rider`: each rider's share of the total cost.
 5. **Output.** Print a short report in exactly the format shown in the next section. Show gallons with one decimal place and dollar amounts with two.
 6. **Round trip.** Add one more line to the report giving the cost per rider if the group drives home the same way. Store it in a variable named `round_trip_per_rider` before printing it.
-7. **Commit.** Run the program with the test values below. When the output matches, commit and push again.
-8. **Your own trip.** Run the program for a trip you might actually take, and add a comment at the bottom of `trip.py` recording the inputs you used and the cost per rider it reported. Commit and push a final time.
+7. **Commit.** Run the program with the test values below. When the output matches, commit and sync again.
+8. **Your own trip.** Run the program for a trip you might actually take, and add a comment at the bottom of `trip.py` recording the inputs you used and the cost per rider it reported. Commit and sync a final time.
 
 ## Test your work
 
@@ -56,6 +56,6 @@ Then try a second set of inputs whose answer you work out by hand first, such as
 
 ## Submission
 
-1. Run `git status` and check that there is nothing left to commit, then run `git log --oneline` and check that your repository has at least three commits of your own, each with a clear message.
-2. Open your repository on GitHub and check that `trip.py` is there with your latest changes.
+1. Open the Source Control panel and check that it lists no changes and shows no **Sync Changes** button.
+2. Open your repository on GitHub and check that `trip.py` is there with your latest changes. Then open the commit history and check that it has at least three commits of your own, each with a clear message.
 3. Submit the link to your repository on Canvas.

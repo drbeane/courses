@@ -2,7 +2,7 @@
 
 **Introduction to Programming in Python** · Functions and data
 
-A list is only useful if you can do something with every item in it, and that is what `for` loops were made for. In Week 3 you looped over the characters of a string and the numbers from `range()`. Looping over a list works the same way, and every loop pattern you learned then, counting, totals, largest and smallest, searching, works on lists too. This lesson also shows how to build a new list from an old one, and how to pass lists to functions.
+A list is only useful if you can do something with every item in it, and that is what `for` loops were made for. In Week 3 you looped over the characters of a string and the numbers from `range()`. Looping over a list works the same way, and every loop pattern you learned then, counting, totals, largest and smallest, searching, works on lists too. This lesson also shows how to build a new list from an old one, and how to pass lists to functions. It ends the first of these with a brief look at list comprehensions, a shortcut you will meet in other people's code.
 
 ## for and lists
 
@@ -84,6 +84,22 @@ print(with_tax)
 ```
 
 Both follow the same before, inside, after shape as the other patterns. Before: an empty list. Inside: `append` when appropriate. After: the new list holds the result.
+
+## A shortcut: list comprehensions
+
+Filtering and transforming are so common that Python has a shorter way to write them, called a **list comprehension**. A comprehension builds a new list in a single line, by putting the loop inside the square brackets. The transform loop above becomes the line below.
+
+```python
+with_tax = [round(price * 1.08, 2) for price in prices]
+```
+
+Read it from the middle: "for each `price` in `prices`, put `round(price * 1.08, 2)` in the new list". Adding an `if` at the end filters, so this line builds the same `passing` list as the filter loop.
+
+```python
+passing = [score for score in scores if score >= 70]
+```
+
+A comprehension does nothing that the loop does not do. You will see comprehensions often in other people's Python, so it is worth being able to read one. In this course, you may write either form, and nothing is graded on whether you use comprehensions. When a comprehension gets hard to read, the loop is the better choice.
 
 ## Positions as well as items
 
@@ -179,4 +195,5 @@ Working out the average once, before the loop, is faster than calling `average(n
 
 - **Filter**: A loop pattern that builds a new list from the items of another list that pass a test.
 - **Transform**: A loop pattern that builds a new list by changing each item of another list.
+- **List comprehension**: A one-line way to build a new list from another, such as `[n * 2 for n in nums]`.
 - **enumerate()**: A function used in a `for` loop that gives each item's position as well as the item.
