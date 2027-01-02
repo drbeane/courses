@@ -53,8 +53,8 @@ Same model. The app is a product built on the API.
   "messages": [
     {"role": "user", "content": "Explain recursion."}
   ],
-  "max_tokens": 500,
-  "temperature": 0.7
+  "max_tokens": 2000,
+  "output_config": {"effort": "low"}
 }
 ```
 
@@ -69,8 +69,8 @@ Same model. The app is a product built on the API.
 | **model** | Which model answers |
 | **system** | Standing instructions |
 | **messages** | The conversation so far |
-| **max_tokens** | Cap on response length |
-| **temperature** | How much randomness (sampling) |
+| **max_tokens** | Cap on response length, thinking included |
+| **output_config** | Settings such as the effort level |
 
 ---
 
@@ -84,7 +84,7 @@ Same model. The app is a product built on the API.
 }
 ```
 
-- **content**: the reply
+- **content**: the reply, as a list that may begin with thinking
 - **stop_reason**: finished, hit the limit, or wants a tool
 - **usage**: what you're billed for
 

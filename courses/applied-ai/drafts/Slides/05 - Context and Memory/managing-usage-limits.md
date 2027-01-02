@@ -25,7 +25,7 @@ COSC-300/500 Applied AI Essentials
 | **Session** | About five hours from your first message |
 | **Weekly** | A total for the week, across all models |
 
-Chat, the desktop app, your phone, and agent tools share one allowance. Heavy agent work on Monday leaves less for chat on Thursday.
+Chat, the desktop app, your phone, and agent tools, including Duet, share one allowance. Heavy agent work on Monday leaves less for chat on Thursday.
 
 <!-- Recheck against the Help Center the week you teach. -->
 

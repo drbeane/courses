@@ -17,7 +17,7 @@ Projects, research agents, and grounded notebooks are all forms of grounding. A 
 
 ## Grounded Notebooks
 
-A **grounded notebook** answers only from the sources you add to it. It doesn't search the open web, and it's designed to stay faithful to your documents. Examples are **Gemini Notebook** (formerly NotebookLM), which is free, and **Copilot Notebooks**, which on Maryville accounts allow up to 50 sources.
+A **grounded notebook** answers only from the sources you add to it. It's designed to stay faithful to those documents and not to fill gaps from the web or from training. Some notebooks can search the web for sources to suggest, as Gemini Notebook does, but its answers still come only from the sources you accept into the notebook. Examples are **Gemini Notebook** (formerly NotebookLM), which is free, and **Copilot Notebooks**, which on Maryville accounts allow up to 50 sources.
 
 What a notebook typically gives you:
 

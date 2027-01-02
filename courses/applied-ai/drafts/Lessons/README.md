@@ -39,4 +39,4 @@ Preparation notes (materials, demos to set up, timing) sit at the top of the fir
 To make a student version, delete every blockquote that starts with `> **Instructor note`. The other blockquotes are example prompts that belong in the student text.
 
 ## Before each class
-Notes flag claims about products, plans, prices, and eligibility that change quickly. Recheck them the week you teach. The always-on lessons (Muse) rely on third-party reports that still need checking on Meta's own pages. The Building AI Applications chapter depends on the API access decision, which is still open.
+Notes flag claims about products, plans, prices, and eligibility that change quickly. Recheck them the week you teach. The always-on lessons (Claude Duet, with Muse for comparison) should be checked against Anthropic's Duet help pages. The Building AI Applications chapter depends on the API access decision, which is still open.

@@ -50,8 +50,8 @@ Here is the shape of a simple request:
   "messages": [
     {"role": "user", "content": "Explain recursion in three sentences."}
   ],
-  "max_tokens": 500,
-  "temperature": 0.7
+  "max_tokens": 2000,
+  "output_config": {"effort": "low"}
 }
 ```
 
@@ -60,8 +60,8 @@ Here is the shape of a simple request:
 | **model** | Which model answers |
 | **system** | The system prompt: standing instructions for this program |
 | **messages** | The conversation so far, as alternating user and assistant turns |
-| **max_tokens** | The maximum length of the response |
-| **temperature** | How much randomness in sampling (see [Large Language Models](/lessons/large-language-models/)); lower is more predictable |
+| **max_tokens** | The maximum length of the response, including any thinking the model does first |
+| **output_config** | Settings for the response. Here it sets the effort level, as in [Reasoning and Choosing a Model](/lessons/reasoning-and-choosing-a-model/) |
 
 ### What Comes Back
 
@@ -79,11 +79,11 @@ The response is structured data too:
 
 | Part | What it tells you |
 |---|---|
-| **content** | The model's reply. It is a list, because a reply can hold more than text, as the tool-use topic shows. |
+| **content** | The model's reply. It is a list, because a reply can hold more than text. It might begin with the model's thinking, or contain a request to use a tool, as [Tool Use](/lessons/tool-use/) shows. |
 | **stop_reason** | Why the model stopped: it finished, it reached `max_tokens`, or it is asking for a tool |
 | **usage** | How many tokens went in and came out, which is what you're billed for |
 
-If a reply is cut off in the middle of a sentence, look at the stop reason. Reaching `max_tokens` means the limit was too low for the answer.
+If a reply is cut off in the middle of a sentence, look at the stop reason. Reaching `max_tokens` means the limit was too low. Since thinking counts toward the limit, a low limit can even stop a reply before any text appears.
 
 ### The Model Remembers Nothing
 
@@ -93,6 +93,6 @@ Each API call is **independent**. The model has no memory of earlier calls. A "c
 
 - **API**: an interface that lets programs talk to a service.
 - **System prompt**: standing instructions for a program's model calls.
-- **Temperature**: a setting controlling randomness in sampling.
+- **Stop reason**: the part of a response that says why the model stopped.
 
 > **Instructor note: book links.** From Chat to API; selected AI Engineering lessons on structured output and tool use. Academy's **Claude with Amazon Bedrock** matches the likely access route; consider assigning its first section in place of the direct-API sections.

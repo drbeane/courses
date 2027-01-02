@@ -12,11 +12,11 @@
 
 ### Prompt Injection, Everywhere
 
-An always-on agent reads your email, browses the web, and receives messages from other people. Every one of those is **untrusted input**, and any of them could contain instructions (see [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/)). Meta itself acknowledges that prompt injection is unresolved for Muse. The agent is exposed to untrusted content continuously, not just when you ask it to do something.
+An always-on agent reads your email, browses the web, and receives messages from other people. Every one of those is **untrusted input**, and any of them could contain instructions (see [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/)). The vendors say so themselves. Anthropic wrote during Duet's preview that its safeguards "will occasionally miss something," and Meta acknowledges that prompt injection is unresolved for Muse. The agent is exposed to untrusted content continuously, not just when you ask it to do something.
 
 ### Vendor Access to Your Data
 
-The agent holds credentials to your accounts. The vendor may access data to operate and secure the service, and may train on your interactions unless you opt out. When you connect an account, you're extending your trust to the vendor as well as to the agent.
+The agent holds credentials to your accounts. The vendor may access data to operate and secure the service, and, depending on the product and your settings, may train on your interactions. When you connect an account, you're extending your trust to the vendor as well as to the agent.
 
 ### Mistakes While You're Not Watching
 

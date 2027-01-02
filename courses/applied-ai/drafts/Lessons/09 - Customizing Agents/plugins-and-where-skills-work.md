@@ -46,7 +46,7 @@ The same care applies in the other direction. Before you share a skill, check th
 
 ## Skills in Chat vs Skills in an Agent
 
-Skills also work in a regular Claude chat. But they're more limited there, because a chat has no working folder.
+Skills also work in a regular Claude chat. But they're more limited there, because a chat has no working folder. Claude is combining chat and its agent, Cowork, into one message box, so the difference is no longer which mode you opened. It is whether you have given Claude a folder. In the table below, "in chat" means a conversation without one.
 
 | In chat | In an agent working in a folder |
 |---|---|
@@ -67,7 +67,7 @@ Take the weekly-status skill from the last lesson. In an agent pointed at your n
 | Reads or writes many files | An agent with the folder |
 | Needs to follow the folder's conventions | An agent, where the instruction file is read |
 | Runs a script or a test | An agent |
-| You're on your phone, away from your computer | Chat |
+| You're on your phone, and your computer is off | Chat, because the agent can't reach the folder |
 
 When you write a skill, decide where it will run and write for that place. A skill that says "read every file in `notes/`" has nothing to read in a chat.
 

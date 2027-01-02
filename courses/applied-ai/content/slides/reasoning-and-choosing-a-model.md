@@ -102,7 +102,7 @@ Free and institutional tools often make the choice for you. When results disappo
 ## Price and Benchmarks
 
 - **Price**: per million tokens; output (including thinking) costs more than input
-- Higher tiers cost more, which is why they use your allowance faster
+- Higher tiers cost more (Claude Fable 5.2 is 80 times Haiku 5.5), which is why they use your allowance faster
 - **Benchmarks**: fixed test sets used to score models
   - Each measures one kind of task
   - Vendors choose what to report

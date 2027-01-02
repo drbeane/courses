@@ -2,7 +2,7 @@
 
 **COSC-300/500 Applied AI Essentials** · 4D focus: Diligence
 
-> **Instructor note: preparation.** Set up a scheduled Cowork task that does the same job as your Muse demo task, so you can compare them live. Timing: 20 min risks, 10 min when it's worth it, 35 min lab, 10 min monitoring plan.
+> **Instructor note: preparation.** Set up a scheduled Cowork task that does the same job as your Duet demo task, so you can compare them live. Timing: 20 min risks, 10 min when it's worth it, 35 min lab, 10 min monitoring plan.
 
 ## What You Will Be Able to Do
 
@@ -14,11 +14,11 @@
 
 ### Prompt Injection, Everywhere
 
-An always-on agent reads your email, browses the web, and receives messages from other people. Every one of those is **untrusted input**, and any of them could contain instructions (see [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/)). Meta itself acknowledges that prompt injection is unresolved for Muse. The agent is exposed to untrusted content continuously, not just when you ask it to do something.
+An always-on agent reads your email, browses the web, and receives messages from other people. Every one of those is **untrusted input**, and any of them could contain instructions (see [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/)). The vendors say so themselves. Anthropic wrote during Duet's preview that its safeguards "will occasionally miss something," and Meta acknowledges that prompt injection is unresolved for Muse. The agent is exposed to untrusted content continuously, not just when you ask it to do something.
 
 ### Vendor Access to Your Data
 
-The agent holds credentials to your accounts. The vendor may access data to operate and secure the service, and may train on your interactions unless you opt out. When you connect an account, you're extending your trust to the vendor as well as to the agent.
+The agent holds credentials to your accounts. The vendor may access data to operate and secure the service, and, depending on the product and your settings, may train on your interactions. When you connect an account, you're extending your trust to the vendor as well as to the agent.
 
 ### Mistakes While You're Not Watching
 
@@ -78,7 +78,7 @@ The second and fourth rows are the same job with one change, and that change is 
 
 These judgments will shift. Defenses against prompt injection are improving, and what is unwise this year may be routine in a few years. The five questions will still be the right ones to ask.
 
-> **Instructor note: demo.** Show the scheduled Cowork task alongside the Muse task. Compare the results, how easy each is to audit, and what access each needed.
+> **Instructor note: demo.** Show the scheduled Cowork task alongside the Duet task. Compare the results, how easy each is to audit, and what access each needed.
 
 ## Key Terms
 

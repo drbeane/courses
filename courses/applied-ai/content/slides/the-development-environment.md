@@ -69,7 +69,7 @@ Broken, and the fix isn't obvious? **Go back** and try again.
 ## Claude Code in VS Code
 
 - Plan mode: `Shift+Tab` or `/plan`
-- Permission modes: ask, accept edits, auto
+- Permission modes: new sessions start in **auto**; switch to **Manual** to approve each action
 - Instruction file: `CLAUDE.md` (or `AGENTS.md`)
 - `/context`: what's filling the context window
 - `/usage`: what you've used against your plan

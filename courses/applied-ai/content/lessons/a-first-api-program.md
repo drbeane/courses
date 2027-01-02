@@ -21,18 +21,20 @@ client = Anthropic()   # reads your API key from the environment
 
 response = client.messages.create(
     model="MODEL-ID",
-    max_tokens=500,
+    max_tokens=2000,
     system="You are a concise tutor for first-year students.",
     messages=[
         {"role": "user", "content": "Explain recursion in three sentences."}
     ],
 )
 
-print(response.content[0].text)
+for block in response.content:
+    if block.type == "text":
+        print(block.text)
 print(response.usage)
 ```
 
-Read it against the request from the last lesson. The parts are the same: a model, a length limit, a system prompt, and a list of messages. The program builds the request, sends it, and receives a response that holds the model's text and a count of the tokens used. The exact code depends on the access route used in the course, and Claude Code will write it. Your job is to recognize the parts.
+Read it against the request from the last lesson. The parts are the same: a model, a length limit, a system prompt, and a list of messages. The program builds the request, sends it, and receives a response that holds the model's text and a count of the tokens used. The loop near the end prints only the text. A reply can begin with a block that holds the model's thinking, so a program shouldn't assume that the first block is the answer. The exact code depends on the access route used in the course, and Claude Code will write it. Your job is to recognize the parts.
 
 ### The System Prompt Does the Specializing
 
@@ -46,9 +48,11 @@ Change one line, the system prompt, and the same program becomes a different pro
 
 This is the vendor-written system prompt from [Tokens and the Context Window](/lessons/tokens-and-the-context-window/), and now you're the one writing it. Many AI products are, at their core, a carefully written system prompt, some tools, and an interface.
 
-### Temperature
+### Temperature and Effort
 
-Run the same request several times at a low temperature and the answers are nearly identical. Raise it and they vary more. Low settings suit tasks with one right answer, such as pulling fields out of a document. Higher settings suit brainstorming. This is the sampling from [Large Language Models](/lessons/large-language-models/), with the control in your hands. Some models and routes restrict or fix this setting, so check what yours allows.
+Some APIs let you set the **temperature**, the control over sampling from [Large Language Models](/lessons/large-language-models/). At a low temperature, repeated runs of the same request are nearly identical, which suits tasks with one right answer, such as pulling fields out of a document. At a higher temperature they vary more, which suits brainstorming.
+
+Not every model accepts this setting. Claude Sonnet 5.6, for example, returns an error if a request includes a temperature. For a model like that, you steer the output through the prompt, and you adjust the **effort** setting to control how much the model thinks. Check the documentation for the model you use.
 
 ### Keeping a Conversation
 
@@ -95,19 +99,19 @@ The price is tokens multiplied by the model's rate. Rates are quoted per million
 
 ### A Worked Example
 
-Suppose a model's rates are $3 per million input tokens and $15 per million output tokens. These are example figures. Look up the current price list for the model you use.
+Suppose a model's rates are $2 per million input tokens and $10 per million output tokens. These were the listed rates for Claude Sonnet 5.6 in January 2027. Look up the [current price list](https://platform.claude.com/docs/en/about-claude/models/overview) for the model you use.
 
 One call with 1,200 input tokens and 300 output tokens:
 
 | | Tokens | Rate per million | Cost |
 |---|---|---|---|
-| Input | 1,200 | $3 | $0.0036 |
-| Output | 300 | $15 | $0.0045 |
-| **Total** | | | **$0.0081** |
+| Input | 1,200 | $2 | $0.0024 |
+| Output | 300 | $10 | $0.0030 |
+| **Total** | | | **$0.0054** |
 
-Under a cent. Now suppose that call is one step in an application: a tutoring assistant used by 200 students, 10 questions each per day.
+The call costs about half a cent. Now suppose that call is one step in an application: a tutoring assistant used by 200 students, 10 questions each per day.
 
-> 200 students × 10 calls × $0.0081 × 30 days ≈ $486 per month
+> 200 students × 10 calls × $0.0054 × 30 days = $324 per month
 
 Small numbers add up when they are multiplied by users and days. The general estimate is:
 
@@ -120,7 +124,7 @@ Small numbers add up when they are multiplied by users and days. The general est
 | **Long conversations** | The whole history is sent as input on every turn | Trim or summarize old turns. Start new conversations. |
 | **A large system prompt or many tools** | They're sent with every call | Keep them to what the task needs |
 | **Long outputs** | Output is the expensive side | Ask for concise replies. Set a sensible `max_tokens`. |
-| **A bigger model than the task needs** | Rates differ several times over between tiers | Use a small model for simple, high-volume steps |
+| **A bigger model than the task needs** | The top tier can cost many times as much as the smallest | Use a small model for simple, high-volume steps |
 | **Extended thinking** | Thinking is billed as output | Reserve it for hard problems |
 | **Agent loops** | Each tool round trip is another call, with a growing context | Limit the number of steps |
 

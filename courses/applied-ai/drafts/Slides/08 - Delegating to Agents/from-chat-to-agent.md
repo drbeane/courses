@@ -81,10 +81,10 @@ That's why the next two topics cover briefs, plans, approvals, and review.
 
 ## Local Agent: Claude Cowork
 
-- It runs from the **Claude desktop app** on your computer.
-- It works on a **folder you choose**, and only that folder.
-- It can read, write, and organize files, and produce finished deliverables like reports and spreadsheets.
-- It asks before risky actions, such as deleting files.
+- Chat and Cowork are merging into one message box. Give Claude a **folder**, and it can work there.
+- New sessions run in the cloud and reach your folder while the **desktop app** is open.
+- It can read, write, and organize files there, and produce finished deliverables like reports and spreadsheets.
+- **Manual** asks before each action. **Auto** doesn't, and it's becoming the default, so check the setting.
 
 ---
 

@@ -10,12 +10,14 @@ client = Anthropic()   # key comes from the environment
 
 response = client.messages.create(
     model="MODEL-ID",
-    max_tokens=500,
+    max_tokens=2000,
     system="You are a concise tutor.",
     messages=[{"role": "user", "content": "Explain recursion."}],
 )
 
-print(response.content[0].text)
+for block in response.content:
+    if block.type == "text":
+        print(block.text)
 print(response.usage)
 ```
 
@@ -28,7 +30,7 @@ Same parts as the request: model, limit, system prompt, messages.
 
 1. Make a first call and print the reply.
 2. Add a system prompt, and watch the same question get a different answer.
-3. Change the temperature: same prompt, several runs, more or less variety.
+3. Run the same prompt several times and compare. Then change the **effort** level.
 4. Turn it into a multi-turn loop that keeps the conversation.
 5. Ask for **structured JSON** output that another program could use.
 
@@ -85,15 +87,15 @@ Your program, not the model, decides what a conversation remembers. That's how c
 
 ## A Worked Example
 
-Example rates: $3 per million in, $15 per million out.
+Claude Sonnet 5.6 rates, January 2027: $2 per million in, $10 per million out.
 
 | | Tokens | Cost |
 |---|---|---|
-| Input | 1,200 | $0.0036 |
-| Output | 300 | $0.0045 |
-| **Total** | | **$0.0081** |
+| Input | 1,200 | $0.0024 |
+| Output | 300 | $0.0030 |
+| **Total** | | **$0.0054** |
 
-200 students × 10 calls × 30 days ≈ **$486 a month**
+200 students × 10 calls × 30 days = **$324 a month**
 
 
 ---

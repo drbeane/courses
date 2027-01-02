@@ -8,8 +8,10 @@
 
 ## Guided Setup
 
-1. Create a throwaway account (or pair with the demo account).
-2. Add one low-risk connection, read-only if possible.
+Use **Claude Duet** if you have a Claude Pro plan. On a free Claude account, use Meta Muse or observe the demo account. [Setting Up an Always-On Agent Safely](/lessons/setting-up-an-always-on-agent/) explains each step.
+
+1. Create a throwaway email account (or pair with the demo account).
+2. Disconnect any real accounts you connected to Claude earlier. Then add the throwaway account as the one connection, read-only if possible.
 3. Turn on approvals for anything that sends or buys.
 4. Write down every permission you grant, every one you refuse, and why.
 
@@ -40,7 +42,7 @@ Before you leave, write down:
 
 ## Responsible Use
 
-- **Throwaway accounts only.**
+- **Connect throwaway accounts only.**
 - No school, work, or financial accounts connected.
 - Nothing that sends or buys without your approval.
 

@@ -4,6 +4,15 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Applied AI, outdated content corrected
+
+- The hands-on always-on agent is now Claude Duet instead of Meta Muse (Robbie's decision). Muse stays as the comparison and as the option for people on a free Claude account. Changed in the three always-on lessons, the field test, the midterm project, their decks, the glossary, resources, and the draft outline.
+- Cowork: chat and Cowork are merging, new sessions run in the cloud, and Auto is becoming the default permission setting. Changed in From Chat to Agent, AI Surfaces, Autonomy Controls and Usage, Plugins and Where Skills Work, and two labs. The Development Environment now says that Claude Code starts in auto mode.
+- API sample code no longer sends a temperature, prints text blocks by type, and allows 2,000 tokens. The cost example uses Claude Sonnet 5.6 rates ($2 and $10). The code has not been run.
+- Companies, Models, and Products: Gemini 4 and Muse model names, Cursor renamed Grok Build, version examples. ChatGPT Atlas removed from AI Surfaces.
+- Also updated: tier cost gap (lesson, deck, model picker widget), token estimates, Gemini Notebook web sources, usage limits, copyright cases, and two entries on the Resources page.
+- Facts were checked on 2027-01-02. Nothing was tried in a live account.
+
 ## 2027-01-02: Applied AI, open-weight column in the companies table
 
 - Companies, Models, and Products (lesson and deck): the table now lists closed-weight and open-weight models in separate columns. This answers the open request in Course Edits for a way to mark open-weight models.

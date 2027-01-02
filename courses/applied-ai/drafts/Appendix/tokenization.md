@@ -8,7 +8,7 @@ A **token** is a small piece of text that the model treats as one unit. It is of
 
 For the purposes of this course, it is fine to think of tokens as words and pieces of punctuation. That picture is close enough to estimate length and to follow how a model works. The difference matters mainly when you count tokens, or when a model does something odd with spelling or arithmetic.
 
-As a rule of thumb, one token in English is about three-quarters of a word, so 1,000 words is roughly 1,300 tokens. Code, tables, and languages other than English usually take more tokens per word.
+As a rule of thumb, one token in English is about three-quarters of a word, so 1,000 words is roughly 1,300 tokens. Some newer models split text into smaller pieces and use more. Anthropic reports that Claude Haiku 5.5 counts about 30% more tokens than Claude Haiku 4.5 for the same text. Code, tables, and languages other than English usually take more tokens per word.
 
 ## How Text Is Split
 

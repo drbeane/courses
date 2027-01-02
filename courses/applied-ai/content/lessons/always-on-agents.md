@@ -27,7 +27,7 @@ An **always-on agent** has a few defining features:
 | | Local agent | Scheduled task | Always-on agent |
 |---|---|---|---|
 | When it runs | When you start it | On a timetable | Continuously |
-| Where it runs | Your computer | The vendor's cloud | The vendor's cloud |
+| Where it runs | Your computer, or the cloud with access to your folder | The vendor's cloud | The vendor's cloud |
 | Decides for itself when to act | No | No | **Yes** |
 
 That last row is the important one. An always-on agent watches for things and decides when to act, which is what makes it useful and what makes it risky.
@@ -71,12 +71,14 @@ With an always-on agent there is no natural moment at which the work is put in f
 
 ## The Landscape
 
-- **Meta Muse**: Meta's personal agent, launched in September 2026. Reached through the Muse app, WhatsApp, and the web. Has a free tier.
-- **OpenAI dots**: an always-on agent available on OpenAI's ChatGPT Pro plans ($100 a month and up).
-- **OpenClaw**: open-source software you run yourself, on a machine that stays on, with your own model access. Powerful and demanding; it carries real security risk if misconfigured.
-- **Claude**: Claude doesn't currently offer an always-on agent. Its scheduled and handed-off tasks, which you used in [Browser Agents and Scheduled Tasks](/lessons/browser-agents-and-scheduled-tasks/), are the comparison point.
+The products below were current in January 2027. They are listed with the one we use first.
 
-In this chapter we use **Muse**, because its free tier makes hands-on use possible without another subscription. That's also a good example of the course's approach: the right tool for each job, not one vendor for everything.
+- **Claude Duet**: Anthropic's always-on agent. It is included in the Claude Pro, Max, Ultra, and Team plans, and it is not available on the free plan. You reach it through the Duet app or at [claude.ai/duet](https://claude.ai/duet).
+- **Meta Muse**: Meta's personal agent, launched in September 2026. You reach it through the Muse app, WhatsApp, or the web. It has a free tier.
+- **OpenAI dots**: an always-on agent included in several paid ChatGPT plans, including Plus.
+- **OpenClaw**: open-source software you run yourself, on a machine that stays on, with your own model access. Powerful and demanding; it carries real security risk if misconfigured.
+
+In this chapter we use **Claude Duet**, because it comes with the Claude Pro plan used in the rest of the course and needs no separate signup. Muse is our comparison, and it is also the option for anyone on a free Claude account. The scheduled tasks from [Browser Agents and Scheduled Tasks](/lessons/browser-agents-and-scheduled-tasks/) are a second comparison point, since a schedule is often all that a job needs.
 
 ## Key Terms
 

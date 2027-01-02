@@ -47,7 +47,7 @@ Before you share one: no personal details, no passwords.
 | Can't run your tests or tools | Can run scripts, tests, local tools |
 | Results downloaded | Results saved in place |
 
-Skills run in chat, but they're **limited** there.
+Skills run in chat, but they're **limited** there. In Claude, what matters is whether you've given it a folder.
 
 ---
 

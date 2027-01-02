@@ -34,10 +34,10 @@ Other surfaces come up along the way, such as AI built into apps you already use
 | Chat assistant | A conversation in a browser or app | Claude, ChatGPT, Gemini, Copilot Chat | [Writing Strong Prompts](/lessons/writing-strong-prompts/) |
 | Embedded copilot | AI inside an application you already use | Copilot in Outlook, Gemini in Gmail and Docs | [AI Inside an Application](/lessons/ai-inside-an-application/) |
 | Local agent | AI that works directly on the files and folders on your computer | Claude Cowork, ChatGPT Work | [From Chat to Agent](/lessons/from-chat-to-agent/) |
-| Browser or computer-use agent | AI that operates a browser: clicks, types, reads pages | Claude in Chrome, ChatGPT Atlas, Perplexity Comet | [Browser Agents and Scheduled Tasks](/lessons/browser-agents-and-scheduled-tasks/) |
+| Browser or computer-use agent | AI that operates a browser: clicks, types, reads pages | Claude in Chrome, Perplexity Comet | [Browser Agents and Scheduled Tasks](/lessons/browser-agents-and-scheduled-tasks/) |
 | Cloud or background agent | Work you hand off or schedule; it runs while you're away | Scheduled tasks, Codex cloud tasks, Claude Code on the web | [Browser Agents and Scheduled Tasks](/lessons/browser-agents-and-scheduled-tasks/) |
-| Always-on agent | An agent with its own cloud computer that keeps working and checks in | Meta Muse, OpenAI dots, Claude Duet | [Always-On Agents](/lessons/always-on-agents/) |
-| Coding assistant | AI inside a development environment, with access to code, terminal, and tests | Claude Code, Codex, Cursor, Google Antigravity | [From Chat Window to Coding Assistant](/lessons/from-chat-window-to-coding-assistant/) |
+| Always-on agent | An agent with its own cloud computer that keeps working and checks in | Claude Duet, Meta Muse, OpenAI dots | [Always-On Agents](/lessons/always-on-agents/) |
+| Coding assistant | AI inside a development environment, with access to code, terminal, and tests | Claude Code, Codex, Grok Build (formerly Cursor), Google Antigravity | [From Chat Window to Coding Assistant](/lessons/from-chat-window-to-coding-assistant/) |
 | API and agent platforms | Building your own programs on top of a model | The Claude, OpenAI, and Gemini APIs | [From Chat to API](/lessons/from-chat-to-api/) |
 
 To get a sense of how these surfaces differ in practice, you can use the widget below to look at a simplified screen for each one in the table.
@@ -58,7 +58,7 @@ An **interface** is the part you look at and operate: the message box, the butto
 
 Two cases show the difference:
 
-- **Similar interface, different surfaces.** In the Claude desktop app, a chat and a task in Cowork, its local agent, both begin with a box you type into. In the chat, the model sees only what you paste or attach. In Cowork, it can read and write the files in a folder you chose. The screens look alike. What the AI can reach is very different.
+- **Similar interface, different surfaces.** In the Claude desktop app, a quick question and a task on a folder of files both begin with a box you type into. If you haven't given Claude a folder, the model sees only what you paste or attach. Once you give it one, its local agent, Cowork, can read and write the files there. The screens look alike. What the AI can reach is very different.
 - **Different interfaces, same surface.** You can use a chat app by typing to it or by talking to it. The interface changes. What the model can see and change stays about the same.
 
 The interface tells you how to talk to the AI. The surface tells you what it can do once you have. That second question is the one that decides how much you can delegate and how closely you need to supervise.

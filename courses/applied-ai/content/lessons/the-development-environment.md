@@ -95,7 +95,7 @@ Commands that begin with a slash are typed into Claude Code's message box. They 
 
 Use plan mode for anything larger than a one-line change. The plan tells you which files the assistant intends to touch and in what order, and you can edit it before any code is written. Reading a plan is easier than reading code, which makes it the best checkpoint for someone who isn't a programmer.
 
-For permissions, start with the setting that asks before each action. Running a command in the terminal deserves the same thought as an agent action in Cowork: a command can install software or delete files. As you gain trust in a project, letting edits through automatically is reasonable, because Git lets you undo them. Commands that reach outside the project folder are a different matter.
+New Claude Code sessions start in **auto mode**, which doesn't ask before each action. Until you know the tool, switch to **Manual**, which does. Press `Shift+Tab` to move through the modes, and check which one is showing before you send a request. Running a command in the terminal deserves the same thought as an agent action in Cowork: a command can install software or delete files. As you gain trust in a project, letting edits through automatically is reasonable, because Git lets you undo them. Commands that reach outside the project folder are a different matter.
 
 ### The Instruction File for a Project
 

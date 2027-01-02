@@ -15,7 +15,7 @@ Write standing instructions for the folder you used in the Folder-Scale Delegati
 - naming conventions and formats;
 - what the agent must never do.
 
-Add them as project instructions in Cowork (or as an instruction file, if your setup reads one). Then run a small task in the folder and watch whether the agent follows them.
+Add them as project instructions in Claude (or as an instruction file, if your setup reads one). Then run a small task in the folder and watch whether the agent follows them.
 
 ## Lab: Write and Test a Skill
 

@@ -9,7 +9,7 @@
 | [Simon Willison's Weblog](https://simonwillison.net/) | Blog | Hands-on notes on new tools, prompt injection, and building with LLMs |
 | [OpenAI Academy](https://academy.openai.com/) | Videos and courses | ChatGPT-focused; good for the vendor-plural comparisons |
 | [Explore Microsoft 365 Copilot Chat](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat) (Microsoft Learn) | Learning path | Matches what students have through Maryville |
-| [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google) (Coursera) | Short course (free to audit; certificate paid) | Google's equivalent of a prompting course |
+| [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google) (Coursera) | Short course (paid, with a 7-day free trial) | Google's equivalent of a prompting course |
 | [Services That Support AI Work](/appendix/ai-services/) | Appendix page on this site | Tools to use alongside an AI assistant, with what each one offers for free |
 | [Claude Fundamentals](https://www.datacamp.com/tracks/claude-fundamentals) (DataCamp) | Courses (free to start; full access may need a subscription) | Short beginner courses on Claude, skills, plugins, and artifacts |
 | [WWT Labs & Learning](https://www.wwt.com/atc/labs-and-learning/overview) (World Wide Technology) | Hands-on labs and learning paths (free account) | Labs that run in the company's Advanced Technology Center; many are about networking and security, so search for the AI ones |
@@ -37,7 +37,7 @@
 | Resource | Type | Length | Why |
 |---|---|---|---|
 | [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) (Anthropic docs) | Text | 1 hr | Authoritative techniques: clarity, examples, XML structure |
-| [Prompt engineering interactive tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (Anthropic, GitHub) | Notebook tutorial | 3–4 hr | Exercises with answer keys; the spreadsheet version needs no coding |
+| [Prompt engineering interactive tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) (Anthropic, GitHub) | Notebook tutorial | 3–4 hr | Exercises with answer keys; the spreadsheet version needs no coding. Written for an older model, Claude 3 Haiku |
 | [Google Prompting Essentials](https://www.coursera.org/specializations/prompting-essentials-google) | Short course | ~6 hr | Second vendor's take, for comparison |
 | [Prompt Engineering Lab](https://www.wwt.com/lab/prompt-engineering-lab) (WWT) | Hands-on lab (free account) | not listed | Build a prompt piece by piece: task, context, constraints, persona, format, and tone |
 
@@ -88,11 +88,13 @@
 | [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (Simon Willison) | Article | 15 min | Private data plus untrusted content plus a way to send data out: the one-paragraph rule for agent risk |
 | [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026) | Standard | 1 hr | Industry checklist for the Midterm Project's risk report |
 | [OWASP 2026 Top 10 for LLM Applications announcement](https://genai.owasp.org/2026/09/01/owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members/) | Article | 10 min | Context for the 2026 list |
+| [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (Anthropic) | Vendor docs | 10 min | Plans, connections, approvals, and how to pause or delete it |
+| [Claude Duet safety, privacy, and security](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security) (Anthropic) | Article | 10 min | What the safeguards cover, and what they can miss |
 | [How to get started with Meta Muse](https://theneuron.ai/explainer-articles/how-to-get-started-with-meta-muse/) (The Neuron) | Article | 15 min | Setup, pricing, permission model |
 | [Meta debuts Muse](https://axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent) (Axios) | News | 5 min | Launch context |
 | [Meta's new Muse AI agent raises privacy concerns](https://www.atlantanewsfirst.com/2026/10/09/metas-new-muse-ai-agent-raises-privacy-concerns/) | News | 5 min | Discussion starter for the risk session |
 | [Muse image AI pulls from public Instagram photos by default](https://www.audacy.com/wxrt/news/local/metas-new-muse-image-ai-pulls-from-public-instagram-photos-by-default-users-can-opt-out-in-settings) | News | 5 min | A concrete default-on data use to check in settings |
-| [The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (re-read) | Article | 15 min | Muse with email access meets all three conditions |
+| [The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (re-read) | Article | 15 min | An always-on agent with email access meets all three conditions |
 
 ## Coding With AI
 | Resource | Type | Length | Why |

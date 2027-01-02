@@ -15,7 +15,7 @@ COSC-300/500 Applied AI Essentials
 |---|---|---|
 | **Company** | Builds and sells the technology | Anthropic, OpenAI, Google, xAI |
 | **Model** | A large language model (LLM): reads your request, writes the reply | Claude Sonnet, GPT Sol, Gemini, Grok |
-| **Product** | The software you open | Claude app, ChatGPT, Copilot, Cursor |
+| **Product** | The software you open | Claude app, ChatGPT, Copilot, Grok Build |
 
 Some companies build models, some build products, and many build both.
 
@@ -40,7 +40,7 @@ Some companies build models, some build products, and many build both.
 
 - **One product, several models**: Claude app (Haiku to Fable), ChatGPT (depends on plan)
 - **One model, several products**: Claude in the Claude app, Claude Code, Copilot
-- **A product, other companies' models**: Copilot (OpenAI, Anthropic); Cursor (Anthropic, Google, SpaceX, its own Composer)
+- **A product, other companies' models**: Copilot (OpenAI, Anthropic); Grok Build, formerly Cursor (SpaceX, Anthropic, Google)
 
 Poor answer? Ask about the **model**. Missing feature? That's the **product**.
 
@@ -66,10 +66,10 @@ Poor answer? Ask about the **model**. Missing feature? That's the **product**.
 |---|---|---|---|
 | Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | — | Claude app (including Cowork), Claude Code |
 | OpenAI | GPT (Luna, Terra, Sol, Astra) | gpt-oss | ChatGPT, Codex |
-| Google | Gemini (Flash, Pro) | Gemma | Gemini app, Gemini Notebook, Antigravity |
+| Google | Gemini (Neon, Helium) | Gemma | Gemini app, Gemini Notebook, Antigravity |
 | Microsoft | MAI (MAI Code, MAI Image) | Phi | Copilot |
-| Meta | Muse (Muse Spark) | Muse Spark Open, Muse Glimmer, Llama | Muse personal agent |
-| SpaceX | Grok, Composer | Grok 2.5 | Grok app, Cursor |
+| Meta | Muse (Wonder, Ember) | Muse Spark Open, Muse Glimmer, Llama (no longer developed) | Muse personal agent |
+| SpaceX | Grok, Composer | Grok 2.5 | Grok app, Grok Build |
 
 As of January 2027. Copilot also runs on OpenAI and Anthropic models.
 

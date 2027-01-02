@@ -16,7 +16,7 @@ There are other kinds of models, such as ones that generate images or turn speec
 
 ## A Next-Token Predictor
 
-An LLM reads and writes text as **tokens**, which are small pieces of text. Long or unusual words are split into several tokens, and in English a token averages about three-quarters of a word. Although a token is not typically a single word, for our purposes it is fine to think of tokens as words and pieces of punctuation. Different models split text into tokens in different ways. The [Tokenization](/appendix/tokenization/) page in the Appendix provides more information about tokenization, and includes a [Tokenizer Explorer](/demos/tokenizer/) demo.
+An LLM reads and writes text as **tokens**, which are small pieces of text. Long or unusual words are split into several tokens, and in English a token averages about three-quarters of a word, or somewhat less with some newer models. Although a token is not typically a single word, for our purposes it is fine to think of tokens as words and pieces of punctuation. Different models split text into tokens in different ways. The [Tokenization](/appendix/tokenization/) page in the Appendix provides more information about tokenization, and includes a [Tokenizer Explorer](/demos/tokenizer/) demo.
 
 When an LLM processes text, it works one token at a time. Given the text so far, the model calculates a probability for every possible next token, picks one, adds it to the text, and repeats. A full answer is thousands of these predictions in a row.
 
@@ -60,7 +60,7 @@ Pretraining is not a continual process. It has to end at some point, and the tex
 
 Models don't always choose the single most likely token. They **sample** from the probabilities, which makes their writing more natural and varied. The consequence is that the same prompt can produce different answers on different runs: different wording, different structure, and sometimes different facts. You saw this in the widget above: the autumn sentence came out differently on nearly every run. The [Next-Token Sampler](/demos/next-token-sampler/) demo shows the same effect on a factual question.
 
-Many tools control how adventurous this sampling is with a setting called **temperature**. At a low temperature, the model strongly favors the most likely tokens, so its answers are more consistent. At a high temperature, less likely tokens get a better chance, so answers are more varied and more likely to go wrong. Chat apps usually set the temperature for you, but you can choose it when you use a model through an API (see [A First API Program and What It Costs](/lessons/a-first-api-program/)). The Next-Token Sampler demo lets you change it and see the effect.
+Many tools control how adventurous this sampling is with a setting called **temperature**. At a low temperature, the model strongly favors the most likely tokens, so its answers are more consistent. At a high temperature, less likely tokens get a better chance, so answers are more varied and more likely to go wrong. Chat apps usually set the temperature for you, and some APIs let you choose it, although some newer models don't accept the setting (see [A First API Program and What It Costs](/lessons/a-first-api-program/)). The Next-Token Sampler demo lets you change it and see the effect.
 
 ## What an LLM Is Not
 

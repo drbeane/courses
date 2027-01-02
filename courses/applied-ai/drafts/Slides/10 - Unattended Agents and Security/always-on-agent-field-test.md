@@ -11,8 +11,8 @@ COSC-300/500 Applied AI Essentials
 
 ## Guided Setup
 
-1. Use a throwaway account only, with nothing in it you'd miss.
-2. Add one low-risk connection, read-only if possible.
+1. Use **Claude Duet** (on a free account, use Muse or the demo account).
+2. Disconnect real accounts. Connect one throwaway account, read-only if possible.
 3. Turn approvals on for anything that sends or buys.
 4. Write down every permission you grant **and why**, and every one you refuse.
 
@@ -51,7 +51,7 @@ Fill it in every day, even when nothing happened. "No check-in today" is a resul
 
 ## Responsible Use
 
-- **Throwaway accounts only.** Never your real email, social, or messaging accounts.
+- **Connect throwaway accounts only.** Never your real email, social, or messaging accounts.
 - No school, work, or financial accounts connected, even read-only.
 - Nothing that sends or buys without your approval.
 - When the test ends, shut it down completely: stop, disconnect, revoke, delete.

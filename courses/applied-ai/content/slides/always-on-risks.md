@@ -11,7 +11,7 @@ An always-on agent reads:
 - the web
 - messages from other people
 
-Every one is untrusted input. Meta itself says prompt injection is **unresolved**.
+Every one is untrusted input. Anthropic says Duet's safeguards "will occasionally miss something." Meta says the problem is **unresolved** for Muse.
 
 And unlike a chat, nobody is watching when the injected instruction arrives.
 
@@ -21,7 +21,7 @@ And unlike a chat, nobody is watching when the injected instruction arrives.
 
 - The agent holds credentials to your accounts, so it can sign in as you.
 - The vendor may access your data to run and secure the service.
-- Your interactions are used for training unless you opt out.
+- Your interactions may be used for training, depending on the product and your settings.
 
 Read the vendor's terms the way you'd read a permission screen: what can they see, and for how long?
 

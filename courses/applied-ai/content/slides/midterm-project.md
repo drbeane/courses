@@ -63,7 +63,7 @@ Produce: skills and instructions, evidence of two runs, 2-page report (task, des
 
 ## Suggested Next Steps
 
-- Read: **Always-On Agents** and Meta's Muse help pages
+- Read: **Always-On Agents** and Anthropic's Claude Duet help page
 - Claude Academy: **Building effective human-agent teams** (beta)
 - **Introduction to Claude Tag**
 - **AI Fluency**, lesson 12

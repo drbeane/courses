@@ -24,7 +24,7 @@ With the source in context, the model reads the figure off the page instead of r
 ## Grounded Notebooks
 
 - A notebook answers **only** from the sources you add to it.
-- It works closed-book: it doesn't search the web or fill gaps from what the model learned in training.
+- It answers only from those sources. Some notebooks can search the web for sources to add, but you decide what goes in.
 - Examples: **Gemini Notebook** (formerly NotebookLM, free), **Copilot Notebooks** (up to 50 sources on Maryville accounts)
 
 Useful when the sources are the authority: a textbook, a policy, a set of readings.

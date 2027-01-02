@@ -28,6 +28,8 @@ Supervising an agent comes down to one question: **how much may it do without as
 
 There's no single right setting. A new kind of task on important files deserves a plan and frequent approvals. A routine task on a scratch folder can run with more autonomy. As your trust in a particular task grows, you can loosen the controls.
 
+In Claude, the permission setting is in the message box. **Manual** asks before each action, and **Auto** keeps working without asking about each step. Auto is becoming the default on individual plans, so don't assume that Claude will stop and ask. Choose Manual for your first tasks on a folder, and ask for a plan in your brief.
+
 ### Plan Before Acting
 
 Read an agent's plan the way a manager reads a proposal. Is the goal right? Are the inputs right? Is the order sensible? Is anything missing, or anything included that shouldn't be? **Edit the plan** before approving. This is the cheapest moment to catch a mistake: before anything has changed.

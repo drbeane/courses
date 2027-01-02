@@ -60,7 +60,7 @@ Build a working agent workflow for a real recurring task that uses (1) at least 
 
 ## Suggested Next Steps
 
-- Read [Always-On Agents](/lessons/always-on-agents/) and Meta's own Muse help pages.
+- Read [Always-On Agents](/lessons/always-on-agents/) and Anthropic's [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet).
 - Claude Academy: **Building effective human-agent teams** (beta).
 - **Introduction to Claude Tag**.
 - **AI Fluency: Framework and foundations**, lesson 12.

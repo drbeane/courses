@@ -29,7 +29,7 @@ Each step gave the AI more room to act without you. This one gives it the most: 
 | | Local agent | Scheduled task | Always-on agent |
 |---|---|---|---|
 | Runs | When you start it | On a timetable | Continuously |
-| Where | Your computer | Vendor's cloud | Vendor's cloud |
+| Where | Your computer, or the cloud with your folder | Vendor's cloud | Vendor's cloud |
 | Decides when to act | No | No | **Yes** |
 
 The last row is the new part. Everything before this acted only when you or a clock told it to.
@@ -74,9 +74,9 @@ You have to create the moments.
 
 ## The Landscape
 
+- **Claude Duet**: included in Claude Pro and higher plans; not on the free plan
 - **Meta Muse**: free tier; Muse app, WhatsApp, web
-- **OpenAI dots**: on ChatGPT Pro ($100+) plans
+- **OpenAI dots**: in several paid ChatGPT plans, including Plus
 - **OpenClaw**: open source, self-hosted
-- **Claude**: scheduled and handed-off tasks, for comparison
 
-The demo and lab use Muse. The supervision questions are the same for all of them.
+The demo and lab use Claude Duet, with Muse for comparison. The supervision questions are the same for all of them.

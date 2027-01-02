@@ -67,7 +67,13 @@ Everything from [Why AI Output Is Wrong](/lessons/why-ai-output-is-wrong/) still
 
 ## The Local Agent: Claude Cowork
 
-A **local agent** works directly on the files and folders on your computer. In this course it's **Claude Cowork**, which runs from the Claude desktop app. You choose a folder; Cowork can read, write, and organize files there and produce finished deliverables. It asks before taking actions that need your approval.
+A **local agent** works directly on the files and folders on your computer. In this course it's **Claude Cowork**. You choose a folder in the Claude desktop app, and Cowork can read, write, and organize files there and produce finished deliverables.
+
+Three details about Cowork are worth knowing, as of January 2027:
+
+- **Chat and Cowork are merging.** Anthropic is combining them into a single message box, in stages. If your app still shows separate **Chat** and **Cowork** options, choose Cowork for work on a folder. If it shows one box, give Claude access to the folder and describe the task.
+- **The work runs in the cloud.** On a Pro plan, a new session runs on Anthropic's computers and fetches copies of the files it needs. It reaches your folder through the desktop app, so the app has to stay open while it works on your files.
+- **You choose how often it asks.** The permission setting in the message box is either **Manual**, which asks before each action, or **Auto**, which keeps working without asking about each step. Auto is becoming the default, so check the setting before you start. [Autonomy Controls and Usage](/lessons/autonomy-controls-and-usage/) explains how to choose.
 
 > **Instructor note: demo.** Point Cowork at the demo folder with this brief: "Reconcile these documents. Produce a report listing every conflict you find, which documents disagree, and which version seems correct and why. Save it as conflicts.md." Ask for a plan first and read it aloud. Edit one step of the plan, then approve. While it runs, narrate the tool calls. Afterward, check two of its reported conflicts against the documents. If it missed one you planted, even better: that's the review lesson.
 

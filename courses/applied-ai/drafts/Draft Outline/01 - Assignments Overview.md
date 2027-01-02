@@ -40,4 +40,4 @@ Due dates and milestone dates will be set when chapters are mapped to weeks.
 - Every assignment requires evidence of review (logs, audits, test results), not just output. This makes AI-written work assessable and teaches the course's central skill.
 - Assignments use the student's own coursework, job, or interests wherever possible, so the work is relevant across majors.
 - The second assignment in Building AI Applications has a non-building track so that chapter stays open to students from every major.
-- 🔴 The field test depends on Muse access (US adults 18+, card at signup). Fallback: students work with an instructor demo account and submit an observation log.
+- 🔴 The field test uses Claude Duet, which needs a paid Claude plan. Fallback: students on free accounts use Muse, or work with an instructor demo account and submit an observation log.

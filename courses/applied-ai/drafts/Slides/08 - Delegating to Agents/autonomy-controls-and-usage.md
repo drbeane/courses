@@ -20,6 +20,8 @@ How much the agent may do **without asking**:
 
 Choose the setting by what a mistake would cost, not by how much you trust the tool.
 
+In Claude: **Manual** asks before each action, and **Auto** doesn't. Auto is becoming the default, so check.
+
 ---
 
 ## Plan Before Acting

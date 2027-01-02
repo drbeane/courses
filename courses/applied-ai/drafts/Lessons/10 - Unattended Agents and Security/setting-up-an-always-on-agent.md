@@ -10,13 +10,13 @@
 - Keep a record of the permissions you grant and refuse.
 - Shut an agent down and remove its access.
 
-## Demo: Muse, Set Up Safely
+## Demo: Claude Duet, Set Up Safely
 
 > **Instructor note: demo.** Show the demo account: the single connection, the permission screen, approvals turned on, and the history of the multi-day task you started earlier. Show one check-in where it asked for approval.
 
 The setup follows four rules:
 
-1. A **throwaway account**, not your real one.
+1. A **throwaway email account** connected to the agent, not your real one.
 2. **One** connection, the minimum the task needs.
 3. **Approvals on** for anything that sends a message or spends money.
 4. A **low-stakes task** that runs over several days.
@@ -33,6 +33,16 @@ The setup follows four rules:
 These are the defenses from [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/), least privilege and breaking the dangerous combination, applied before the agent starts instead of after a problem.
 
 A **throwaway account** is a new account created only for this exercise: a fresh email address with nothing in it, used for nothing else, and deleted afterward. Don't forward your real mail to it, and don't sign in to real services with it.
+
+### Before You Turn It On
+
+Duet runs under your own Claude account, so the account itself isn't a throwaway. Your memory, your skills, and any connectors you have already added to Claude carry over to it. If you connected your real email or calendar in an earlier chapter, Duet can use that connection too. Do these three things first:
+
+1. **Look at your connectors** in Claude's settings, and disconnect any that the field test doesn't need.
+2. **Connect the throwaway account** as the one connection for the test.
+3. **Turn off what you won't use**, such as the morning brief and the regular check-ins, unless they are part of your task.
+
+Also read the rules in Duet's settings. Duet asks before important actions, such as sending an email or making a payment, and offers a choice between allowing the action once and setting a standing rule. During the test, allow actions once. A standing rule removes the approval that protects you.
 
 ### Keep a Permission Record
 
@@ -65,10 +75,11 @@ Note the last line. Give the task an end date. An agent with no end date keeps r
 
 ## Settings to Check
 
-- **Training.** Meta uses interaction data for training by default; there's an opt-out in settings. Decide deliberately.
+- **Training.** Look at the model-improvement setting from [Privacy Settings](/lessons/privacy-settings/), and decide deliberately. If you use Muse, know that Meta uses interaction data for training by default, and that there is an opt-out in its settings.
 - **Permissions.** For each connection, read access and send access are separate. Grant read where you can.
 - **Purchase approvals.** Purchases require approval; keep it that way.
-- **Vendor access.** At launch Meta said it can access data needed to operate, support, and secure the service. Factor that into what you connect.
+- **Vendor access.** Find out what the vendor can see. At launch, for example, Meta said it can access data needed to operate, support, and secure Muse. Factor that into what you connect.
+- **Usage.** Duet draws on the same limits as the rest of Claude. Its background work counts toward your weekly limit, so a busy agent leaves less for your other work.
 
 ### Read the Terms as a User
 
@@ -85,17 +96,22 @@ These are the privacy questions from [Privacy Settings](/lessons/privacy-setting
 
 Know how to stop the agent before you start it. When the field test ends, or sooner if something looks wrong:
 
-1. **Stop the task** in the agent's app.
-2. **Disconnect each connection** in the agent's settings.
+1. **Stop the task** in the agent's app. In Duet, **Pause all scheduled tasks** in its settings also stops the check-ins and the morning brief.
+2. **Disconnect each connection** in the agent's settings. What the agent has already read may remain in its chats, tasks, and memory.
 3. **Revoke access from the other side.** In the connected service's own security settings, remove the agent from the list of apps with access. This is the step people skip, and it's the one that takes the key away.
-4. **Delete the agent's stored data**, if the service lets you.
+4. **Delete the agent's stored data**, if the service lets you. Duet has a **Delete data** option in its settings. It doesn't delete your other connectors or your Claude memory, so check those separately.
 5. **Close the throwaway account** once you've saved what you need for the assignment.
 
 Stop at once if the agent takes an action you didn't expect, asks for a permission the task doesn't need, or produces output containing instructions or links you can't account for. Those are the warning signs from [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/).
 
 ### Who Can Use It
 
-Muse is open to US adults 18 and older, and requires a payment card at signup, even for the free tier. If you can't or would prefer not to sign up, you can watch a demo account run a task and keep an observation log instead.
+Claude Duet is included in the Pro, Max, Ultra, and Team plans at no extra cost. It isn't available on the free plan. At the time of writing, it also isn't available to accounts billed in the United Kingdom, Switzerland, or the European Economic Area. Anthropic's page [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) has the current details.
+
+If you have a free Claude account, you have two other options:
+
+- **Use Meta Muse.** It has a free tier, is limited to adults 18 and older, and is available in the United States and a growing list of other countries. News reports say that it asks for a payment card at signup, even for the free tier.
+- **Watch a demo account** run a task, and keep an observation log instead.
 
 ## Key Terms
 

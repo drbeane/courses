@@ -16,7 +16,7 @@ Names like ChatGPT and Claude can mean a company, a model, or an app, depending 
 |---|---|---|
 | **Company** | The business that builds and sells the technology | Anthropic, OpenAI, Google, Microsoft, Meta, xAI (now part of SpaceX) |
 | **Model** | A large language model (LLM), the trained system that reads your request and writes the reply | Claude Opus, Claude Sonnet, GPT Sol, GPT Terra, Gemini, Grok |
-| **Product** | The software you open, which you use to send prompts to a model | The Claude app, Claude Code, ChatGPT, Codex, Gemini, Gemini Notebook, Copilot, Cursor, Grok |
+| **Product** | The software you open, which you use to send prompts to a model | The Claude app, Claude Code, ChatGPT, Codex, Gemini, Gemini Notebook, Copilot, Grok, Grok Build |
 
 You will also see these companies called vendors, and the ones that train leading models are often called frontier labs.
 
@@ -30,7 +30,7 @@ A surface is a kind of environment, such as a chat assistant, while a product is
 
 Some companies, such as Anthropic, OpenAI, and Google, build both. Even so, models and products don't line up one to one, in the following two ways:
 
-- One product can offer several models, sometimes from other companies. Cursor, a coding assistant, offers its own Composer model along with models from other companies.
+- One product can offer several models, sometimes from other companies. Grok Build, a coding assistant that was called Cursor until November 2026, offers SpaceX's own Grok and Composer models along with models from other companies.
 - One model can appear in several products. Claude models answer you in the Claude app and in Claude Code, and also in some configurations of Microsoft's Copilot.
 
 When an answer is poor, ask which **model** produced it. When a feature such as file upload is missing, the cause is usually the **product**.
@@ -54,10 +54,10 @@ A handful of companies build most of the AI models and products you will meet. T
 |---|---|---|---|
 | Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | — | Claude app (including Cowork), Claude Code |
 | OpenAI | GPT (Luna, Terra, Sol, Astra) | gpt-oss | ChatGPT, Codex |
-| Google | Gemini (Flash, Pro) | Gemma | Gemini app, Gemini Notebook, Antigravity |
+| Google | Gemini (Neon, Helium) | Gemma | Gemini app, Gemini Notebook, Antigravity |
 | Microsoft | MAI (MAI Code, MAI Image) | Phi | Copilot |
-| Meta | Muse (Muse Spark) | Muse Spark Open, Muse Glimmer, Llama | Muse personal agent |
-| SpaceX | Grok, Composer | Grok 2.5, an older version | Grok app, Cursor |
+| Meta | Muse (Wonder, Ember) | Muse Spark Open, Muse Glimmer, Llama (no longer developed) | Muse personal agent |
+| SpaceX | Grok, Composer | Grok 2.5, an older version | Grok app, Grok Build (formerly Cursor) |
 | DeepSeek | — | DeepSeek | DeepSeek app |
 | Alibaba | Qwen (Max, Plus) | Qwen (most other sizes) | Qwen app |
 | Moonshot AI | — | Kimi | Kimi app |
@@ -77,9 +77,9 @@ Most vendors offer a family of models at different sizes. Anthropic's and OpenAI
 | Middle | A balance of capability, speed, and cost | Sonnet | Terra |
 | Small | Fast and cheap | Haiku | Luna |
 
-The two columns are matched by where each model sits in its own family. A model is not equal to the one beside it, and on a given task either vendor's model may do better. Each name also carries a version number, such as Sonnet 5.5 or GPT-6.1 Sol, which rises with each release. Google and SpaceX also sell their models at more than one size.
+The two columns are matched by where each model sits in its own family. A model is not equal to the one beside it, and on a given task either vendor's model may do better. Each name also carries a version number, such as Sonnet 5.6 or GPT-6.2 Sol, which rises with each release. Google and SpaceX also sell their models at more than one size.
 
-Families change. Vendors release new versions several times a year, and they add and rename tiers. These names were current in November 2026 and will be different by the time you graduate. The pattern of a few sizes, from most capable to fastest, has held for years.
+Families change. Vendors release new versions several times a year, and they add and rename tiers. These names were current in January 2027 and will be different by the time you graduate. The pattern of a few sizes, from most capable to fastest, has held for years.
 
 Bigger is not always better. For a quick rewrite or a simple classification, a small model is faster and uses less of your allowance. For a hard analytical problem or a long chain of reasoning, the larger model may get it right where the small one doesn't. Choosing a model is a judgment about the task.
 

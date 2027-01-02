@@ -108,7 +108,7 @@ Two more numbers come up whenever people compare models: what a model costs and 
 
 Companies and developers who build on a model pay for each **token** it reads and writes. Prices are quoted per million tokens, with one price for **input**, what you send, and a higher one for **output**, what the model writes. A model's thinking counts as output. Each vendor lists its prices on its website.
 
-Within one family, the top tier can cost several times as much as the small tier. You don't see these prices on a subscription, but they explain your usage limits: a model that costs the vendor more per token uses up your allowance faster.
+Within one family, the top tier can cost many times as much as the small tier. In January 2027, for example, Claude Fable 5.2 cost 80 times as much per token as Claude Haiku 5.5. You don't see these prices on a subscription, but they explain your usage limits: a model that costs the vendor more per token uses up your allowance faster.
 
 ### Benchmarks
 

@@ -32,7 +32,7 @@ Two ideas give the course its shape.
 - Two 75-minute sessions a week (TTh 8:00–9:15), 2.5 contact hours a week.
 - Content is organized in chapters, which are not tied to weeks or class meetings. A chapter has three to seven lessons, and most have at least one lab and assignment page. 🔴 The schedule that maps chapters, due dates, and project milestones to weeks is still to be written.
 - Typical pattern: concepts and demonstrations with guided practice first, then a lab on the assignment, a share-out, and discussion.
-- Every student has the required premium subscription (Claude Pro preferred). Other tools are used where they are the right fit (Copilot Chat, Gemini Notebook, GitHub Copilot Student, an image generator, Meta Muse).
+- Every student has the required premium subscription (Claude Pro preferred). Other tools are used where they are the right fit (Copilot Chat, Gemini Notebook, GitHub Copilot Student, an image generator; Meta Muse only as a comparison).
 
 ## Chapters at a glance
 
@@ -47,7 +47,7 @@ Two ideas give the course its shape.
 | 7 | Documents, Data, and Media | 2. Work With Sources and Files | Chat assistant, Embedded copilot | Generative media, Data analysis with code execution, File and document creation, Multimodal input | Description | Data-to-Deliverable Package |
 | 8 | Delegating to Agents | 3. Work With Agents | Local agent | Plan mode and autonomy controls, Usage and context commands | Delegation | Folder-Scale Delegation Task |
 | 9 | Customizing Agents | 3. Work With Agents | Local agent | Instruction files and skills, MCP connectors | Description and Diligence | Write and Test a Skill |
-| 10 | Unattended Agents and Security | 3. Work With Agents | Cloud and background agents, Browser and computer-use agents, Always-on agent (Meta Muse) | Plan mode and autonomy controls, MCP connectors | Diligence | Midterm Project: Agent Workflow; Always-On Agent Field Test |
+| 10 | Unattended Agents and Security | 3. Work With Agents | Cloud and background agents, Browser and computer-use agents, Always-on agent (Claude Duet) | Plan mode and autonomy controls, MCP connectors | Diligence | Midterm Project: Agent Workflow; Always-On Agent Field Test |
 | 11 | Coding With AI | 4. Build Software | Coding assistant, Local agent | Plan mode and autonomy controls, Instruction files and skills, Usage and context commands | Delegation and Discernment | First App From a Spec; Spec-Driven Build With Tests |
 | 12 | Building AI Applications | 4. Build Software | API and agent platforms | Model selection and effort levels, MCP connectors | Description and Discernment | First API Program With Tool Use; Mini RAG App or MCP Server With an Eval |
 | 13 | AI in Organizations | 5. AI in the Workplace | Embedded copilot, all | review | Diligence | None |
@@ -101,12 +101,12 @@ This list describes the 15-week plan of October 2026, so its numbers are weeks.
 - Spread over 15 weeks: agent work now gets three weeks (6–8), coding gets two (9–10).
 - Output evaluation gets its own week (3) in addition to the thread.
 - **AI engineering added as two hands-on weeks (11–12).** These replace the single API demo in the old Module 8. Students build with AI assistance, so no prior coding is required, but the focus is understanding how AI products are put together.
-- **Always-on assistants moved near the end (13), using Meta Muse**, after agent security and connectors are understood.
+- **Always-on assistants moved near the end (13), using Claude Duet** (changed from Meta Muse 2027-01-02), after agent security and connectors are understood.
 - AI in organizations (old Module 8) is week 14; the final project takes week 15.
 
 ## Open decisions 🔴
 1. **API access for Building AI Applications (on hold).** Claude Pro does not include API usage. Likely approach: a combination of the department's Bedrock account and local open models. Details to be settled later.
-2. **Muse access.** US adults 18+, payment card at signup (third-party reports, Evidence 19). Plan an instructor demo for students who cannot or will not sign up, and require a throwaway setup with no sensitive accounts connected.
+2. **Duet access.** Included in Claude Pro, but not in the free plan. Plan an instructor demo for students on free accounts who cannot or will not use Muse, and require a throwaway setup with no sensitive accounts connected.
 3. **Building AI Applications for non-programmers.** Students can complete the chapter by directing Claude Code, but it may feel steep for some majors. The second assignment already offers an analysis track for students who prefer not to build.
 4. **Claude Academy as graded work.** Confirm students can earn completion badges on free Academy accounts and how they submit them.
 5. **Spring calendar.** Chapters, due dates, and milestones still need to be mapped to weeks, allowing for spring break and the final exam slot; final project presentations could move to the exam period.

@@ -9,9 +9,10 @@ COSC-300/500 Applied AI Essentials
 
 ---
 
-## Demo: Muse, Set Up Safely
+## Demo: Claude Duet, Set Up Safely
 
-- A **throwaway account**, created just for this, with nothing in it you'd miss
+- Any **real accounts** you connected to Claude earlier, disconnected first
+- A **throwaway email account**, created just for this, with nothing in it you'd miss
 - **One** connection, the one the task needs
 - **Approvals on** for anything that sends, posts, or buys
 - A task that runs over several days, so you see how it behaves unwatched
@@ -60,10 +61,11 @@ Give it an end date. A task with no end keeps its access until you remember to t
 
 ## Settings Walk-Through
 
-- **Training opt-out**: training on your interactions is on by default, so turn it off first.
+- **Training**: check the model-improvement setting, and decide before you start.
 - **Permissions**: check which connections can only read and which can send.
 - **Purchase approvals**: make sure nothing can be bought without your yes.
-- **Vendor access**: read what Meta can access to operate the service.
+- **Vendor access**: read what the vendor can access to operate the service.
+- **Usage**: Duet's background work counts toward your weekly limit.
 
 ---
 
@@ -81,7 +83,7 @@ Know how to stop it before you start it. Disconnecting in the agent's app doesn'
 
 ## Who Can Use It
 
-- US adults **18+**
-- Payment card required at signup, even for the free tier
+- **Claude Duet**: Claude Pro, Max, Ultra, and Team plans, at no extra cost
+- It isn't on the free plan, or available to accounts billed in the UK, Switzerland, or the EEA
 
-Can't or won't sign up? Watch a **demo account** run a task, and do the same planning, logging, and assessment.
+On a free account? Use **Meta Muse**, or watch a **demo account** run a task, and do the same planning, logging, and assessment.

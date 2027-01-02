@@ -28,10 +28,10 @@ The surface often matters more than the model, because it decides what can go wr
 | Chat assistant | Claude, ChatGPT, Gemini, Copilot Chat | The early chapters |
 | Embedded copilot | Copilot in Outlook, Gemini in Gmail | Documents, Data, and Media |
 | Local agent | Claude Cowork, ChatGPT Work | Delegating to Agents |
-| Browser agent | Claude in Chrome, ChatGPT Atlas, Comet | Unattended Agents and Security |
+| Browser agent | Claude in Chrome, Comet | Unattended Agents and Security |
 | Cloud / background agent | Scheduled tasks, Codex cloud tasks | Unattended Agents and Security |
-| Always-on agent | Meta Muse, OpenAI dots, Claude Duet | Unattended Agents and Security |
-| Coding assistant | Claude Code, Codex, Cursor, Antigravity | Coding With AI |
+| Always-on agent | Claude Duet, Meta Muse, OpenAI dots | Unattended Agents and Security |
+| Coding assistant | Claude Code, Codex, Grok Build, Antigravity | Coding With AI |
 | API and agent platforms | The Claude, OpenAI, and Gemini APIs | Building AI Applications |
 
 This course focuses primarily on chat assistants, local agents, always-on agents, coding assistants, and the API.
@@ -53,7 +53,7 @@ This course focuses primarily on chat assistants, local agents, always-on agents
 - **Interface**: what you look at and operate, such as a message box, buttons, or a microphone
 - **Surface**: the interface *plus* what the AI can see and change behind it
 
-Similar interface, different surfaces: a chat and a Cowork task both start with a box you type into, but only one can change your files.
+Similar interface, different surfaces: a quick question and a task on a folder both start with a box you type into, but only one can change your files.
 
 Different interfaces, same surface: typing and talking in the same chat app reach the same assistant with the same access.
 

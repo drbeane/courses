@@ -11,7 +11,7 @@
 
 ## Tokens
 
-In [Large Language Models](/lessons/large-language-models/) you saw that models read and write **tokens**, which are pieces of words. In English a token averages about three-quarters of a word. Short common words are usually one token each. Longer or rarer words are split into several: "unbelievably" might become "un", "believ", and "ably". Punctuation, spaces, and line breaks use tokens too.
+In [Large Language Models](/lessons/large-language-models/) you saw that models read and write **tokens**, which are pieces of words. In English a token averages about three-quarters of a word. Some newer models split text into smaller pieces, so the same text can take more tokens than this rule predicts. Short common words are usually one token each. Longer or rarer words are split into several: "unbelievably" might become "un", "believ", and "ably". Punctuation, spaces, and line breaks use tokens too.
 
 Some rough conversions for English text:
 

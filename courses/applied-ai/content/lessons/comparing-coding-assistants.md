@@ -17,7 +17,7 @@ Coding assistants come in a few forms, and one product often offers more than on
 |---|---|---|
 | **Autocomplete** | Suggests the next few lines as you type. You stay in control of every line. | The original GitHub Copilot |
 | **Chat in the editor** | A side panel that can see your open files and answer questions or propose edits | Copilot Chat, most editors |
-| **Agent in the editor or terminal** | Takes a task, plans, edits many files, runs commands and tests | Claude Code, Copilot's agent mode, OpenAI's Codex, Cursor |
+| **Agent in the editor or terminal** | Takes a task, plans, edits many files, runs commands and tests | Claude Code, Copilot's agent mode, OpenAI's Codex, Grok Build (formerly Cursor) |
 | **Cloud agent** | Works on a copy of the repository on the vendor's servers and returns a finished change for review | Offered by several vendors |
 
 This course uses the agent form, because it matches the delegation skills you've built by working with agents. Much of the market for these tools is the same few models inside different products, which is the company, model, and product distinction from [the AI Models chapter](/lessons/companies-models-and-products/). Two assistants can differ because of the model, or because of the harness around it: how it searches the project, what it puts in the context, and how it checks its work.

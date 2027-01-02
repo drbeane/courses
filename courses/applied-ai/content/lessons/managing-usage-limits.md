@@ -27,7 +27,7 @@ At the time of writing, Claude's paid plans have two limits that run at the same
 A few other things are worth knowing:
 
 - **Plans differ.** The free plan's limits are much lower. Higher-priced plans raise both limits.
-- **Products share one allowance.** Chatting on the website, in the desktop app, and on your phone all draw from the same limits. So do Claude's agent tools, such as Claude Code and Cowork, which you will use once you start working with agents. An afternoon of agent work can use a large share of the week.
+- **Products share one allowance.** Chatting on the website, in the desktop app, and on your phone all draw from the same limits. So do Claude's agent tools, such as Claude Code and Cowork, which you will use once you start working with agents. An afternoon of agent work can use a large share of the week. Claude Duet, the always-on agent, also draws on these limits, and the work it does in the background counts toward the weekly one.
 - **You get warnings.** The product tells you when you're getting close to a limit and when it resets.
 
 Other vendors work in similar ways, with their own names for the limits. ChatGPT, Gemini, and Copilot all cap use on their paid plans and give free users less.

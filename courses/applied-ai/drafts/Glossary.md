@@ -74,7 +74,7 @@ A spam filter decides whether a message is spam. A chat assistant writes a reply
 
 The unit a language model reads and writes: a whole short word, a piece of a longer word, a punctuation mark, or a space.
 
-In English a token averages about three-quarters of a word, so 1,000 words is roughly 1,300 tokens. Code, tables, and other languages often use more tokens per word. Context windows, usage limits, and API prices are all counted in tokens, which is why the length of what you send and receive matters.
+In English a token averages about three-quarters of a word, so 1,000 words is roughly 1,300 tokens. Some newer models use more tokens for the same text. Code, tables, and other languages often use more tokens per word. Context windows, usage limits, and API prices are all counted in tokens, which is why the length of what you send and receive matters.
 
 ### Resources
 
@@ -1222,7 +1222,7 @@ Dependencies save writing everything from scratch and bring risk: they can have 
 
 An agent that works in a software project, with access to its files, the terminal, and the tests.
 
-Examples include Claude Code, GitHub Copilot's agent mode, and Cursor. It can read the whole project, make changes across many files, run the program, and fix what fails. Version control and tests are what make that safe.
+Examples include Claude Code, GitHub Copilot's agent mode, and Grok Build (formerly Cursor). It can read the whole project, make changes across many files, run the program, and fix what fails. Version control and tests are what make that safe.
 
 ### Resources
 
@@ -1481,7 +1481,7 @@ An AI vendor's API lets your own program send a prompt to a model and get the re
 
 A setting that controls how much randomness goes into sampling.
 
-Low temperature makes the model pick the most likely tokens, giving more consistent answers; high temperature spreads its choices, giving more varied ones. Use a low setting for extraction and classification, and a higher one for brainstorming. It doesn't make a model more or less accurate.
+Low temperature makes the model pick the most likely tokens, giving more consistent answers; high temperature spreads its choices, giving more varied ones. Use a low setting for extraction and classification, and a higher one for brainstorming. It doesn't make a model more or less accurate. Some newer models, including Claude Sonnet 5.6, don't accept this setting through the API.
 
 ### Resources
 
@@ -1735,6 +1735,7 @@ It can handle ongoing work, such as watching your email and scheduling, without 
 ### Resources
 
 - [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (Simon Willison)
+- [Get started with Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (Anthropic)
 - [Meta debuts Muse](https://axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent) (Axios)
 
 ## Check-in

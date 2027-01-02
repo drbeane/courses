@@ -2,7 +2,7 @@
 
 **COSC-300/500 Applied AI Essentials** · 4D focus: Delegation
 
-> **Instructor note: preparation.** Recheck the model pickers in Claude, Copilot Chat, and one free tool this week; they change often. The Claude menu steps and model names below were checked against Anthropic's help center on 2026-11-13, and the OpenAI model names against OpenAI's developer models page the same day. Recheck the tiers table before class. On 2026-10-03 the Maryville Copilot account showed only GPT 5.6 Sol with Quick response, Think deeper, and Auto; a student account may differ. The vendor, Cursor, and open-weight details were checked on 2026-11-16: xAI is part of SpaceX (its AI division has been called SpaceXAI and now SpaceXSI), SpaceX bought Cursor in August 2026, OpenAI announced the same month that it would stop supplying its models to Cursor, and Meta's Muse models are closed-weight. Have the privacy settings pages for Claude and Copilot ready to show. Timing: 15 min vendors and models, 40 min lab, 10 min privacy, 10 min share-out.
+> **Instructor note: preparation.** Recheck the model pickers in Claude, Copilot Chat, and one free tool this week; they change often. The Claude menu steps and model names below were checked against Anthropic's help center on 2026-11-13, and the OpenAI model names against OpenAI's developer models page the same day. Recheck the tiers table before class. On 2026-10-03 the Maryville Copilot account showed only GPT 5.6 Sol with Quick response, Think deeper, and Auto; a student account may differ. The vendor, Cursor, and open-weight details were checked on 2026-11-16: xAI is part of SpaceX (its AI division has been called SpaceXAI and now SpaceXSI), SpaceX bought Cursor in August 2026, OpenAI announced the same month that it would stop supplying its models to Cursor, and Meta's main Muse models are closed-weight, while Muse Glimmer and Muse Spark Open are open-weight. SpaceX renamed Cursor to Grok Build in November 2026. Have the privacy settings pages for Claude and Copilot ready to show. Timing: 15 min vendors and models, 40 min lab, 10 min privacy, 10 min share-out.
 
 ## What You Will Be Able to Do
 
@@ -112,7 +112,7 @@ Two more numbers come up whenever people compare models: what a model costs and 
 
 Companies and developers who build on a model pay for each **token** it reads and writes. Prices are quoted per million tokens, with one price for **input**, what you send, and a higher one for **output**, what the model writes. A model's thinking counts as output. Each vendor lists its prices on its website.
 
-Within one family, the top tier can cost several times as much as the small tier. You don't see these prices on a subscription, but they explain your usage limits: a model that costs the vendor more per token uses up your allowance faster.
+Within one family, the top tier can cost many times as much as the small tier. In January 2027, for example, Claude Fable 5.2 cost 80 times as much per token as Claude Haiku 5.5. You don't see these prices on a subscription, but they explain your usage limits: a model that costs the vendor more per token uses up your allowance faster.
 
 ### Benchmarks
 
