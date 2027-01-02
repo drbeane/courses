@@ -4,11 +4,11 @@
 
 ## What You Will Be Able to Do
 
-- Describe what the final project asks for and when each part is due.
+- Describe what the final project asks for and what its milestones are.
 - Choose a final project task of the right size.
 - Write a final project proposal with a measurable definition of success.
 
-Your final project runs from now until the end of the term. You'll **design, prototype, and evaluate an AI-supported workflow** for a real or realistic task in your own field. It includes:
+In the final project you'll **design, prototype, and evaluate an AI-supported workflow** for a real or realistic task in your own field. It includes:
 
 - your choice of tools and surfaces, with a justification;
 - a working prototype: an agent workflow, a skill set, an app, or an always-on setup;
@@ -18,11 +18,9 @@ Your final project runs from now until the end of the term. You'll **design, pro
 | Milestone | What it involves |
 |---|---|
 | Proposal | One page |
-| Checkpoint | A short status update in class |
+| Checkpoint | A short status update |
 | Draft | A complete draft, peer review, and a draft AI-use policy |
 | Final | Presentation and final report |
-
-Due dates are on the course schedule.
 
 ## Choosing a Task
 
@@ -64,7 +62,7 @@ This is the part of a proposal that most often falls short, and it is the founda
 | "It will save time." | "Preparing the weekly report takes under 15 minutes, down from about an hour." |
 | "The questions will be accurate." | "On 30 generated questions, a classmate who has taken the course finds no more than 2 with a wrong answer key." |
 
-Each measurable version names what is counted, the target, and who judges. You don't have to hit the target for a good grade. You have to measure against it and report what you found.
+Each measurable version names what is counted, the target, and who judges. You don't have to hit the target. You have to measure against it and report what you found.
 
 ### A Short Example
 

@@ -48,9 +48,9 @@ Run a task and see whether it follows them. Then change one rule and run it agai
 
 ## Share-Out
 
-- Put your skill in the **class skill library**
+- Working with a class? Put your skill in a **shared library**
 - Share one thing that surprised you while testing
-- The class library feeds the **midterm project**, so write it for others to use
+- The library feeds the **midterm project**, so write it for others to use
 
 Before you post it, read your description as a stranger would. Would they know what the skill does and when to use it?
 
@@ -67,15 +67,15 @@ Before you post it, read your description as a stranger would. Would they know w
 
 ## Assignment: Write and Test a Skill
 
-Submit: skill files, 3 test inputs and outputs, change log
+Produce: skill files, 3 test inputs and outputs, change log
 
 - **500 extension:** a classmate uses your skill without help; report what broke and revise
 - About 3–4 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Introduction to Model Context Protocol** (concept lessons)
 - **Introduction to Claude Cowork**, lessons 9–11
-- Start thinking about your **midterm project**: a recurring task worth automating
+- Doing the **midterm project**? Think about a recurring task worth automating

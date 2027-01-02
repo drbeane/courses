@@ -42,7 +42,7 @@ Writing the test set first keeps you honest: it describes the task, not what you
 
 ## Final Project Checkpoint
 
-**3 minutes each:**
+If you're doing the final project, give a **3-minute** update:
 
 - What you're building
 - What works so far
@@ -57,12 +57,11 @@ All tracks: test set (15+ cases), results, 400-word discussion of failures
 
 - **500 extension:** both code-based and model-based grading, with a check of the model grader against your own judgment on a sample
 - About 4–5 hours
-- **Also due: final project checkpoint**
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Deploying Claude Enterprise with confidence** (selected lessons)
 - One field course: **AI Fluency for** small businesses, nonprofits, educators, or creative work
-- Work on your **final project draft**
+- Doing the **final project**? Work on your draft

@@ -8,10 +8,10 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | Resource | Type | Outcomes | Notes |
 |---|---|---|---|
 | ◦ [Claude documentation](https://docs.claude.com/) and ◦ [Claude support center](https://support.claude.com/) | Vendor docs | all | Reference for Cowork, Claude Code, skills, and connectors |
-| ◦ [Claude Academy](https://academy.claude.com/courses) | Courses | all | Anthropic's free courses, including the AI Fluency lessons assigned in this course |
+| ◦ [Claude Academy](https://academy.claude.com/courses) | Courses | all | Anthropic's free courses, including the AI Fluency lessons that many of the labs suggest |
 | ✓ [The AI Fluency Framework](https://aifluencyframework.org/) (Rick Dakan and Joseph Feller) and ✓ [AI Fluency: Framework & Foundations](https://academy.claude.com/courses/ai-fluency-framework-foundations) (Claude Academy) | Framework and course | all | The source of the 4D framework used throughout the course: the authors' site with the framework documents, and the free course that teaches it |
 | ◦ [One Useful Thing](https://www.oneusefulthing.org/) (Ethan Mollick) | Newsletter | O2, O5, O9 | The most readable running commentary on practical AI use; periodic "which AI to use" guides help with tool choice |
-| ◦ *Co-Intelligence* (Mollick, 2024) and ✓ [*Co-Existence*](https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/) (Mollick, 2026) | Books (paid) | O1, O5, O9 | Candidate optional text; *Co-Existence* is the newer follow-up |
+| ◦ *Co-Intelligence* (Mollick, 2024) and ✓ [*Co-Existence*](https://www.penguinrandomhouse.com/books/813026/co-existence-by-ethan-mollick/) (Mollick, 2026) | Books (paid) | O1, O5, O9 | Optional background reading; *Co-Existence* is the newer follow-up |
 | ◦ [Simon Willison's Weblog](https://simonwillison.net/) | Blog | O3–O8 | Hands-on notes on new tools, prompt injection, and building with LLMs |
 | ◦ [OpenAI Academy](https://academy.openai.com/) | Videos and courses | O2, O3, O5 | ChatGPT-focused; good for the vendor-plural comparisons |
 | ✓ [Explore Microsoft 365 Copilot Chat](https://learn.microsoft.com/en-us/training/paths/explore-microsoft-365-copilot-business-chat) (Microsoft Learn) | Learning path | O2, O3 | Matches what students have through Maryville |
@@ -26,10 +26,10 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 ## AI Models
 | Resource | Type | Length | Outcomes | Why |
 |---|---|---|---|---|
-| ✓ [Large Language Models explained briefly](https://3blue1brown.substack.com/p/large-language-models-explained-briefly) (3Blue1Brown) | Video | 8 min | O1 | Best short visual introduction; assign before the first class on this chapter |
+| ✓ [Large Language Models explained briefly](https://3blue1brown.substack.com/p/large-language-models-explained-briefly) (3Blue1Brown) | Video | 8 min | O1 | Best short visual introduction, and a good place to start |
 | ◦ [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) (Andrej Karpathy) | Video | 1 hr | O1 | Clear general-audience talk; the "LLM OS" framing previews agents |
 | ◦ [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) (Karpathy) | Video | 3.5 hr | O1 | Optional depth for 500 students: pretraining, tuning, hallucination |
-| ◦ [Neural networks series](https://www.3blue1brown.com/topics/neural-networks) (3Blue1Brown) | Video series | 2–3 hr | O1 | Transformers and attention, for curious students; beyond what the course requires |
+| ◦ [Neural networks series](https://www.3blue1brown.com/topics/neural-networks) (3Blue1Brown) | Video series | 2–3 hr | O1 | Transformers and attention, for curious readers; beyond what the lessons cover |
 | ◦ [Elements of AI](https://www.elementsofai.com/) (University of Helsinki) | MOOC | ~30 hr | O1, O9 | Non-technical background for students from other majors |
 | ✓ [How Large Language Models Work](https://www.youtube.com/watch?v=5sLYAQS9sWQ) (IBM Technology) | Video | short | O1 | A quick second explanation of what an LLM is and how businesses use one |
 | ✓ [Generative AI](https://www.wwt.com/learning-path/generative-ai) (WWT) | Learning path (free account) | 1 hr 40 min | O1, O3 | Short videos, a hands-on lab, and a quiz, with a badge at the end |
@@ -92,7 +92,7 @@ _Compiled 2026-10-21. These are resources outside Claude Academy (see 02 for Aca
 | Resource | Type | Length | Outcomes | Why |
 |---|---|---|---|---|
 | ✓ [The lethal trifecta for AI agents](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) (Simon Willison) | Article | 15 min | O9 | Private data plus untrusted content plus a way to send data out: the one-paragraph rule for agent risk |
-| ✓ [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026) | Standard | 1 hr | O9 | Industry checklist for the midterm risk report |
+| ✓ [OWASP Top 10 for Agentic Applications (2026)](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026) | Standard | 1 hr | O9 | Industry checklist for the Midterm Project's risk report |
 | ✓ [OWASP 2026 Top 10 for LLM Applications announcement](https://genai.owasp.org/2026/09/01/owasp-genai-security-project-unveils-2026-top-10-for-llm-applications-new-agent-control-standard-and-sponsors-as-community-tops-30000-members/) | Article | 10 min | O9 | Context for the 2026 list |
 | ✓ [How to get started with Meta Muse](https://theneuron.ai/explainer-articles/how-to-get-started-with-meta-muse/) (The Neuron) | Article | 15 min | O5 | Setup, pricing, permission model |
 | ✓ [Meta debuts Muse](https://axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent) (Axios) | News | 5 min | O2 | Launch context |

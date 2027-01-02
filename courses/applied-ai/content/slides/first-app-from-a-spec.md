@@ -63,16 +63,16 @@ One-page spec provided for each. Read it before you open Claude Code, and mark a
 
 ## Assignment: First App From a Spec
 
-Submit: repository link (instruction file, 5+ commits, README), a link to the deployed app, and 300-word reflection on what you reviewed and what you accepted without understanding
+Produce: repository link (instruction file, 5+ commits, README), a link to the deployed app, and 300-word reflection on what you reviewed and what you accepted without understanding
 
 - **500 extension:** build the same feature with GitHub Copilot Student; compare process, quality, usage
 - About 3–4 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Code in action**
 - **The AI-native SDLC playbook**
-- Optional: **Introduction to subagents**
-- Start thinking about your **final project** and its proposal
+- **Introduction to subagents**
+- Doing the **final project**? Start thinking about a task for it

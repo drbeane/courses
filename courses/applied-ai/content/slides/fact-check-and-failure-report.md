@@ -46,7 +46,7 @@ COSC-300/500 Applied AI Essentials
 
 ## Failure Gallery
 
-- Post your best failure to the class board, with the prompt and the output.
+- Share your best failure with your class or group, with the prompt and the output.
 - Label the error type, using the list of six from this chapter.
 - Say in one line how you caught it.
 - We'll reuse the gallery in the **AI in Organizations** chapter.
@@ -56,7 +56,7 @@ COSC-300/500 Applied AI Essentials
 ## Responsible Use
 
 - You're responsible for what you submit or send, **whoever drafted it**.
-- Disclose AI assistance, as the course policy requires.
+- Disclose AI assistance.
 - "The AI said so" is not a source. Cite the source you checked, not the chat.
 - When you can't verify a claim, leave it out or label it as unverified.
 
@@ -75,8 +75,7 @@ These apply to every assignment from here on, not just this one.
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
-- Claude Academy: **Claude 101**, lessons on projects and research
-- Bring **5–10 sources** on a topic for your research brief
-- Journal entry: what you delegated, what you checked, and how it went
+- Claude Academy: **Claude 101**
+- Gather **5–10 sources** on a topic for your research brief

@@ -84,14 +84,14 @@ Read it as:
 - someone **in a hurry** with a client file open, who will skim it
 - someone **looking for a loophole**, who will read it literally
 
-Then try it on two real cases from your final project organization. Does it give a clear answer for each?
+Then try it on two real cases from the organization. Does it give a clear answer for each?
 
 ---
 
-## Your Final Project Includes a Policy
+## The Final Project Includes a Policy
 
 Write a 1-page **draft AI-use policy** for the organization in your final project.
 
 - Cover the six parts: scope, approved tools, data rules, disclosure, accountability, and review.
 - Write for the people who'll follow it, in plain language they can act on.
-- Test it against the three readers and two real cases before you submit it.
+- Test it against the three readers and two real cases before you call it done.

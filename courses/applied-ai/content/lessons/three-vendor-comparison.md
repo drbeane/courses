@@ -8,15 +8,13 @@
 
 ## Before the Lab
 
-- Claude Academy: **AI Fluency: Framework and foundations**, lessons 1–5.
+- For background, try Claude Academy: **AI Fluency: Framework and foundations**, lessons 1–5.
 - Set up your accounts: **Claude Pro**, your Maryville **Copilot Chat**, and a free **Gemini Notebook** account.
 - Install the **Claude desktop app**.
 - Go through [Privacy Settings](/lessons/privacy-settings/) before you put your own work into a tool.
 - Choose a realistic task from your own coursework or job to use in the lab.
 
 ## Lab: One Task, Five Runs
-
-This lab is the start of your first assignment.
 
 1. Pick a realistic task from your own coursework or job. Good tasks have a clear purpose and something you can judge: summarize a reading for a specific audience, draft an email that has to strike a careful tone, explain a concept from your major, plan a week of study.
 2. Run the same prompt five times, starting a new chat each time:
@@ -51,7 +49,7 @@ We'll close by comparing notes: Which output would you actually use? Where did t
 
 Run one realistic task from your own coursework or job five times: on three chat tools, once more in Claude with one setting changed, and once more in Claude with nothing changed.
 
-**Submit:**
+**What to produce:**
 - A one-page comparison table covering all five runs.
 - A 400-word evaluation: which output you would actually use, why, and what the differences suggest about the tools.
 - All the prompts you used.
@@ -60,8 +58,7 @@ Run one realistic task from your own coursework or job five times: on three chat
 
 **Estimated time:** 3 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **AI Fluency: Framework and foundations**, lessons 8–9.
-- Optional: **AI Fluency for students**.
-- Write your first AI use journal entry.
+- **AI Fluency for students**.

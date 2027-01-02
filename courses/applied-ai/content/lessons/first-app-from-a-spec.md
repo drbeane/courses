@@ -38,7 +38,7 @@ Choose one of three one-page specifications: a personal **budget tracker**, a **
 
 Once your app works on your computer, deploy it so that other people can use it. Deployment is part of the assignment. Follow the steps under Deploying Your App in [The Development Environment and Claude Code](/lessons/the-development-environment/), and then open the web address and test the app again.
 
-Before you deploy, check that the repository holds no secrets and no real personal data, and use made-up examples in the app. A deployed page should be treated as public. If you have a reason not to publish your work publicly, talk with your instructor before you deploy.
+Before you deploy, check that the repository holds no secrets and no real personal data, and use made-up examples in the app. A deployed page should be treated as public. If you have a reason not to publish your work publicly, skip this step, or ask your instructor if you're doing the lab for a class.
 
 ## Share-Out
 
@@ -54,7 +54,7 @@ What did the plan get wrong? What did you accept **without understanding it**? D
 
 Build a small application from one of the provided specifications.
 
-**Submit:**
+**What to produce:**
 - A link to the repository, which must include an instruction file, at least five commits with meaningful messages, and a README.
 - A link to the deployed app.
 - A 300-word reflection on what you reviewed and what you accepted without understanding.
@@ -63,10 +63,9 @@ Build a small application from one of the provided specifications.
 
 **Estimated time:** 3–4 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Code in action**.
 - **The AI-native SDLC playbook**.
-- Optional: **Introduction to subagents**.
-- Start thinking about your **final project** and its proposal.
-- Journal entry.
+- **Introduction to subagents**.
+- If you plan to do [the Final Project](/lessons/the-final-project/), start thinking about a task for it.

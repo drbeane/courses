@@ -66,7 +66,7 @@ With all three, an injected instruction can read your private data and send it s
 
 ### Checking a Workflow
 
-Take a workflow a student might propose for the midterm: every morning, an agent reads new email, looks up any links in it on the web, and emails a summary to the student's study group.
+Take a workflow a student might propose for the [Midterm Project](/lessons/midterm-project/): every morning, an agent reads new email, looks up any links in it on the web, and emails a summary to the student's study group.
 
 | Capability | Present? | Why |
 |---|---|---|

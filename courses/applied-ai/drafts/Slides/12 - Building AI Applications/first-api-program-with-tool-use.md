@@ -54,15 +54,14 @@ Then print the messages, and trace one full round trip.
 
 ## Assignment: First API Program With Tool Use
 
-A program that uses a system prompt, returns JSON, and calls one tool you define. Submit code, 3 runs with token usage and cost, and 300 words explaining one tool-use round trip in your own words.
+A program that uses a system prompt, returns JSON, and calls one tool you define. Produce the code, 3 runs with token usage and cost, and 300 words explaining one tool-use round trip in your own words.
 
 - **500 extension:** run it on a local open model too; compare quality, speed, cost
 - About 3–4 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - **Building with the Claude API**: "Prompt evaluation", "RAG and agentic search", "Model Context Protocol" (watch)
-- Optional (500): **Model Context Protocol: Advanced topics**
-- Prepare your final project status update
+- For more depth: **Model Context Protocol: Advanced topics**

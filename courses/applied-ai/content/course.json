@@ -1,21 +1,19 @@
 {
   "title": "Applied AI Essentials",
   "code": "COSC 300 and COSC 500",
-  "term": "Spring 2027",
   "school": "Maryville University",
   "topicLabel": "Lesson",
   "homeLessonCounts": true,
   "draftLayout": "chapters",
-  "meets": "Tuesdays and Thursdays, 8:00 to 9:15",
-  "description": "Learn to use modern AI tools for real work: research, writing, analysis, coding, and automation.",
-  "stagesNote": "The chapters are grouped into five parts. They move from chatting with an AI, to agents that work on their own, to building software and AI programs.",
+  "description": "A resource for learning to use modern AI tools for real work: research, writing, analysis, coding, and automation.",
+  "stagesNote": "The chapters are grouped into five parts. They move from chatting with an AI, to agents that work on their own, to building software and AI programs. You can take them in any order.",
   "text": {
-    "lessons": "The full text for each lesson, grouped by chapter. Labs and assignments sit beside the lessons they draw on. Read a lesson before class or use it to review afterward.",
-    "slides": "The decks presented in class, one per lesson. Use the arrow keys to move through a deck press F for full screen, and press Esc to come back to this page.",
+    "lessons": "The full text for each lesson, grouped by chapter. Labs sit beside the lessons they draw on. You can start with any chapter.",
+    "slides": "Slide decks, one per lesson. Use the arrow keys to move through a deck, press F for full screen, and press Esc to come back to this page.",
     "resources": "Videos, short courses, articles, and standards that go with each chapter. Everything is free unless it says otherwise.",
     "labKicker": "Lab and Assignment",
-    "projects": "Longer projects that put several chapters of the course to work on something you will keep using. Each page says what the project involves and what you need to have covered first.",
-    "appendix": "Material outside the chapters, for background and further reading. Nothing here is assigned."
+    "projects": "Longer projects that put several chapters to work on something you will keep using. Each page says what the project involves and what you need to have covered first.",
+    "appendix": "Material outside the chapters, for background and further reading."
   },
   "stages": [
     { "n": 1, "name": "Start Here" },
@@ -27,8 +25,8 @@
     { "n": 7, "name": "Final Project and Wrap-Up" }
   ],
   "chapters": [
-    { "key": "course-information", "unnumbered": true, "stage": 1, "title": "Course Information", "lessons": [
-      { "id": "about-this-course", "title": "About This Course", "was": "w01-t1" }
+    { "key": "course-information", "unnumbered": true, "stage": 1, "title": "About This Site", "lessons": [
+      { "id": "about-this-course", "title": "About This Resource", "was": "w01-t1" }
     ] },
     { "key": "ai-models", "stage": 2, "title": "AI Models", "focus": "Delegation", "lessons": [
       { "id": "introduction-to-ai", "title": "Introduction to AI", "was": "w01-t2" },

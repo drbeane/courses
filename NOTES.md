@@ -15,6 +15,15 @@ merge on 15 November 2026. Their history was not carried over, so this log start
 - Reasoning and Choosing a Model: new section "A Map of Current Models" and a matching slide, with a new widget, `widgets/model-map.html`. It places 23 models by capability score, price, and open or closed weights.
 - Scores are from the Epoch Capabilities Index (CC BY 4.0, credited in the widget). Artificial Analysis scores are linked but not copied, because its terms don't allow republishing. Prices are from models.dev. To update the map, edit the list at the top of the widget's script and the date in its source line.
 
+## 2027-01-02: Applied AI becomes a resource, with grading removed
+
+- The site is now presented as a resource for COSC-300/500, not the course itself. It can hold more than the course uses, and the chapters can be read in any order. The lesson "About This Course" is rewritten as "About This Resource", at the same address, and its chapter is renamed "About This Site".
+- Removed: grade weights, due dates, mentions of the course schedule, project milestones listed as due in other labs, class logistics (presentation order, course evaluation), and wording that made Claude Academy courses or journal entries required. The home page no longer shows the term or meeting times.
+- The labs, the midterm project and the final project stay as activities. "Submit" is now "What to produce", and "What to Do Next" is "Suggested Next Steps".
+- The two labs that named old Claude 101 lessons now suggest the whole course.
+- Text that assumed the reader had just finished an earlier chapter now links to it. References to "the last lesson" within a chapter are unchanged.
+- The matching drafts and decks are updated. No `engine/` changes.
+
 ## 2027-01-02: Intro Python workload lightened, practice problems added
 
 - Git: Lesson 01-04 now teaches only the Source Control buttons (stage, commit, sync). The typed commands moved to a new short lesson, 02-05 "Habit: git in the terminal". Lab 1 is submitted with the buttons.

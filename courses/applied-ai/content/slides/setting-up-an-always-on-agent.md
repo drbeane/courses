@@ -77,4 +77,4 @@ Know how to stop it before you start it. Disconnecting in the agent's app doesn'
 - US adults **18+**
 - Payment card required at signup, even for the free tier
 
-Can't or won't sign up? Pair with the **instructor demo account**. You'll do the same planning, logging, and assessment.
+Can't or won't sign up? Watch a **demo account** run a task, and do the same planning, logging, and assessment.

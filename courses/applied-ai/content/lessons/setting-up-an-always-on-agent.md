@@ -34,7 +34,7 @@ A **throwaway account** is a new account created only for this exercise: a fresh
 
 ### Keep a Permission Record
 
-As you set up, write down each permission the agent asks for, whether you granted it, and why. You'll submit this with the assignment.
+As you set up, write down each permission the agent asks for, whether you granted it, and why. You'll need this record for the [field test](/lessons/always-on-agent-field-test/).
 
 | Permission requested | Granted? | Why |
 |---|---|---|
@@ -93,7 +93,7 @@ Stop at once if the agent takes an action you didn't expect, asks for a permissi
 
 ### Who Can Use It
 
-Muse is open to US adults 18 and older, and requires a payment card at signup, even for the free tier. If you can't or would prefer not to sign up, you'll work with the instructor's demo account and submit an observation log instead. There's no penalty either way.
+Muse is open to US adults 18 and older, and requires a payment card at signup, even for the free tier. If you can't or would prefer not to sign up, you can watch a demo account run a task and keep an observation log instead.
 
 ## Key Terms
 

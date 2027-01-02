@@ -67,16 +67,3 @@ You're practicing the review you'd do at work before a new tool is approved.
 - **Diligence**: what can it touch, and who answers for it?
 
 Be specific. "Good job" gives the presenter nothing.
-
----
-
-## Order of Presentations
-
-| # | Presenter | Topic |
-|---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| … | | |
-
-<!-- Fill in from the posted schedule. -->

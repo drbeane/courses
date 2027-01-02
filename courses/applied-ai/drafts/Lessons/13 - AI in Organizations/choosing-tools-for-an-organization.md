@@ -11,7 +11,7 @@
 - Plan a small pilot that tests a tool on an organization's own work.
 - Ask the right questions about a tool an employer provides.
 
-Over the term you've used nearly every kind of AI surface: chat, embedded copilots, local agents, browser and scheduled agents, coding assistants, APIs, and an always-on agent. Now step into the role of someone deciding which tools an organization should provide.
+The earlier chapters cover nearly every kind of AI surface: chat, embedded copilots, local agents, browser and scheduled agents, coding assistants, APIs, and an always-on agent. Now step into the role of someone deciding which tools an organization should provide.
 
 An IT office or a manager typically weighs:
 

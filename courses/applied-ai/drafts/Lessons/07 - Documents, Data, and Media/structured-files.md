@@ -91,7 +91,7 @@ JSON is a format for structured records. It is built from two things: **objects*
 
 A CSV can only hold a flat table. JSON can nest: this student has a list of majors, and an advisor who has their own name and office. That makes JSON the usual format for data passed between programs.
 
-You'll meet JSON in two ways. Settings files for the tools in the second half of the course are often JSON. And when you want a model's output to go into a program or a spreadsheet, asking for JSON with named fields gives you a predictable structure:
+You'll meet JSON in two ways. Settings files for agents and coding assistants are often JSON. And when you want a model's output to go into a program or a spreadsheet, asking for JSON with named fields gives you a predictable structure:
 
 > Read the job posting below and return JSON with these fields: `title`, `company`, `location`, `salary_min`, `salary_max`, and `required_skills` (a list). Use `null` for anything the posting doesn't state.
 

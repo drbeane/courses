@@ -39,7 +39,7 @@ For you, this suggests a deliberate approach to your first years of work:
 - **Take the tasks AI is weak at**: the ambiguous, the interpersonal, the ones where someone must be accountable.
 - **Keep learning the tools.** The specific products in this course will change. The habits of testing, verifying, and supervising will carry over to whatever replaces them.
 
-The skills you've practiced this term—writing a clear brief, reviewing a plan, checking output, limiting access, evaluating a system—are the skills this kind of work requires.
+The skills covered in these chapters—writing a clear brief, reviewing a plan, checking output, limiting access, evaluating a system—are the skills this kind of work requires.
 
 ## Organizational AI-Use Policy
 
@@ -89,9 +89,9 @@ Read your draft policy as three people would:
 - **Someone in a hurry**, with a deadline and a client file. Does the policy answer their question in under a minute?
 - **Someone looking for a loophole.** What does the policy fail to cover?
 
-Then try it on two cases from your final project organization. "Can I paste this customer's complaint into the assistant to draft a reply?" "Can I use it to summarize the board minutes?" If the policy doesn't give a clear answer, revise it.
+Then try it on two real cases from the organization. "Can I paste this customer's complaint into the assistant to draft a reply?" "Can I use it to summarize the board minutes?" If the policy doesn't give a clear answer, revise it.
 
-Your final project includes a **one-page draft AI-use policy** for the organization in your project.
+[The Final Project](/lessons/the-final-project/) includes a **one-page draft AI-use policy** for the organization in your project.
 
 ## Key Terms
 

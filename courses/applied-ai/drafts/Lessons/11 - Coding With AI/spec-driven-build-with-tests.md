@@ -24,23 +24,19 @@ Every package your code depends on is someone else's code. **Supply-chain risk**
 
 Using the provided specification and acceptance test suite, direct the assistant through the steps.
 
-**Submit:**
+**What to produce:**
 - The repository.
 - Test results at each step.
 - A review log of at least five AI-proposed changes you inspected: what it did, whether you accepted it, and why.
 
 **500 extension:** partway through, apply the provided requirement change and document how the assistant handled the existing tests.
 
-**Also due: final project proposal** (1 page).
-
 **Estimated time:** 4–5 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Platform 101**.
-- **Building with the Claude API**: watch the sections "Accessing Claude with the API" and "Tool use with Claude." Coding along is optional.
-- Instructions for API access will be posted.
-- Journal entry.
+- **Building with the Claude API**: watch the sections "Accessing Claude with the API" and "Tool use with Claude."
 
 ## Key Terms
 

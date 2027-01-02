@@ -89,7 +89,7 @@ Two warning signs that you've gone too far:
 - **The prompt has grown a rule for every case.** A long list of special instructions is hard to maintain, and the model gives each one less weight. If you find yourself adding the sixth "also, never…", step back and rewrite the description of what you want.
 - **You are tuning to the test set.** If a prompt passes all five inputs only because you wrote instructions about those five, it will fail on the sixth. Add a new input now and then to check.
 
-This habit of testing against a fixed set is the beginning of **evaluation**. It returns in the next chapter, when you judge whether output is correct, and becomes a full topic in [Evaluation](/lessons/evaluation/), when you'll build a test set for a program.
+This habit of testing against a fixed set is the beginning of **evaluation**. It returns in [Verification Habits](/lessons/verification-habits/), when you judge whether output is correct, and becomes a full topic in [Evaluation](/lessons/evaluation/), when you'll build a test set for a program.
 
 ## Key Terms
 

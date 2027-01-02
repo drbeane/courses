@@ -9,7 +9,7 @@
 
 ## The Midterm Project
 
-Your midterm is an **agent workflow** for a real recurring task. It must use:
+The midterm project is an **agent workflow** for a real recurring task. It must use:
 
 1. at least **one skill you wrote** (the one from [Write and Test a Skill](/lessons/write-and-test-a-skill/), or a new one);
 2. at least **one connector or browser step**;
@@ -17,7 +17,7 @@ Your midterm is an **agent workflow** for a real recurring task. It must use:
 
 You'll also write a 2-page design and risk report. Details are in the assignment below.
 
-## Workshop: Plan and Get Approval
+## Workshop: Plan and Get Feedback
 
 Use the planning sheet to answer:
 
@@ -26,7 +26,7 @@ Use the planning sheet to answer:
 - What will the agent be allowed to touch, and why?
 - How will you know if a run went badly?
 
-Get your plan signed off before you leave.
+Have someone else read your plan before you build.
 
 ## Midterm Lab
 
@@ -49,19 +49,18 @@ Connect only accounts you own. Keep secrets (passwords, keys) out of prompts and
 
 Build a working agent workflow for a real recurring task that uses (1) at least one skill you wrote, (2) at least one connector or browser step, and (3) a scheduled or handed-off run.
 
-**Submit:**
+**What to produce:**
 - The skills and instructions.
 - Evidence of two runs: outputs and screenshots.
 - A 2-page report covering the task, the design, what the agent is allowed to touch and why, how you would detect a bad run, and one prompt-injection risk with its mitigation.
 
 **500 extension:** a threat model for the workflow (assets, entry points, mitigations) and one controlled test of a mitigation.
 
-**Due:** see the course schedule. **Weight:** 15%. **Estimated time:** 6–8 hours.
+**Estimated time:** 6–8 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
-- Read the posted summary of Meta Muse (facts and privacy settings) and Meta's own Muse help pages.
+- Read [Always-On Agents](/lessons/always-on-agents/) and Meta's own Muse help pages.
 - Claude Academy: **Building effective human-agent teams** (beta).
-- Optional: **Introduction to Claude Tag**.
-- Optional: **AI Fluency: Framework and foundations**, lesson 12.
-- Journal entry.
+- **Introduction to Claude Tag**.
+- **AI Fluency: Framework and foundations**, lesson 12.

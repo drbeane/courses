@@ -25,11 +25,9 @@ Design, prototype, and evaluate an **AI-supported workflow** for a real or reali
 | Milestone | What it involves |
 |---|---|
 | Proposal | One page |
-| Checkpoint | Status update in class |
+| Checkpoint | A short status update |
 | Draft | Peer review, AI-use policy |
 | Final | Presentation and final report |
-
-Due dates are on the course schedule.
 
 Each milestone is a chance to narrow the scope. Most strong projects end up smaller than they were proposed.
 

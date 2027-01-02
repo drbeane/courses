@@ -75,7 +75,7 @@ A small open-weight model can run on a laptop. Nothing leaves the machine, and t
 
 Local models suit tasks that are simple, frequent, and sensitive: sorting documents that can't leave the building, pulling fields out of records, summarizing internal notes. For hard reasoning or long agent tasks, the gap in capability is still wide.
 
-There is a middle route. An organization can run an open-weight model, or a vendor's model, on servers it rents from a cloud provider under its own agreement. The data leaves the laptop but stays within systems the organization controls. The API route discussed in the last chapter was an example.
+There is a middle route. An organization can run an open-weight model, or a vendor's model, on servers it rents from a cloud provider under its own agreement. The data leaves the laptop but stays within systems the organization controls. The API route discussed in [From Chat to API](/lessons/from-chat-to-api/) is an example.
 
 Local doesn't mean safe in every respect. A local model still hallucinates, and it can still be given tools and be prompt-injected. It removes one risk, the data leaving, and keeps the others.
 

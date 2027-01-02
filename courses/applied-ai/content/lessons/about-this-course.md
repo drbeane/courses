@@ -1,36 +1,44 @@
-# About This Course
+# About This Resource
 
 **COSC-300/500 Applied AI Essentials** · 4D focus: Delegation
 
-This course teaches you to use modern AI tools for real professional work: research, writing, analysis, coding, communication, and automating routine tasks. You will use these tools every week. You will also learn something that matters more than any particular tool: how to decide what to hand to an AI, how to describe the work clearly, how to check what comes back, and how to take responsibility for the result.
-
-Much of this course is ordered by **autonomy**, meaning how much the AI does on its own. We start with chat, where you ask questions and it answers. Then we ground the AI in sources and files. Then we let it act directly on your computer, and after that we look at agents that keep working while you are away. The later chapters turn to building: first software made with an AI assistant, and then small AI programs of our own. The last chapter looks at how organizations choose and govern these tools. As the AI's autonomy grows, so do the supervision skills you need. By the end of the term you will be delegating multi-step work and reviewing it the way a manager reviews a capable but fallible colleague.
+This site is a resource on using modern AI tools for real professional work: research, writing, analysis, coding, communication, and automating routine tasks. It also covers something that matters more than any particular tool: how to decide what to hand to an AI, how to describe the work clearly, how to check what comes back, and how to take responsibility for the result.
 
 No prior coding experience is assumed. Some chapters involve developing software, but you will direct an AI to write the code; what you are learning is how to specify the work and check it.
 
-## How the Course Is Graded
+## How This Site Relates to the Course
 
-| Component | Weight |
-|---|---|
-| Assignments (12) | 40% |
-| Midterm project | 15% |
-| Final project | 25% |
-| AI use journal and reflections | 10% |
-| Claude Academy courses | 10% |
+The site was written for COSC-300/500 Applied AI Essentials at Maryville University and is used alongside that course, but it is not the course itself. It can hold more material than the course uses, and the course may take topics in a different order.
+
+If you are enrolled in the course, the syllabus and Canvas tell you what is assigned, when it is due, and how it is graded.
+
+## How the Material Is Organized
+
+The lessons are grouped into chapters, and the chapters into parts. Much of the material is ordered by **autonomy**, meaning how much the AI does on its own. The first chapters cover chat, where you ask questions and it answers. The next ones ground the AI in sources and files. Later chapters let it act directly on your computer, and then look at agents that keep working while you are away. After that, the chapters turn to building: first software made with an AI assistant, and then small AI programs. The last chapter looks at how organizations choose and govern these tools. As the AI's autonomy grows, so do the supervision skills you need.
+
+You don't have to follow that order. You can start with any chapter that fits what you need. Within a chapter, the lessons often build on one another, so a chapter is easiest to follow from its first lesson.
+
+Several other kinds of material go with the lessons:
+
+- **Labs** give you a task to try with the tools, and say what to produce.
+- **Projects** are longer and draw on several chapters.
+- **Slides** cover the main points of each lesson in brief.
+- **Demos** let you experiment with an idea, such as how a model picks its next word.
+- **The Glossary, Resources, and Appendix** hold definitions, outside reading, and background.
 
 ### Claude Academy
 
-[Claude Academy](https://academy.claude.com) (formerly Anthropic Academy) is Anthropic's free online training platform for Claude. Its self-paced courses range from everyday use of Claude to building with the API, and most award a completion certificate or badge when you finish. The Academy component of your grade is made up of a set of these courses, spread across the term. The list of required courses, and how to submit your certificates, will be posted here.
+[Claude Academy](https://academy.claude.com) (formerly Anthropic Academy) is Anthropic's free online training platform for Claude. Its self-paced courses range from everyday use of Claude to building with the API, and most award a completion certificate or badge when you finish. Many of the labs suggest an Academy course that goes with the topic.
 
-## The Course AI-Use Policy
+## Using AI Responsibly
 
-In many courses, AI use might be restricted. In this one, it is expected. That makes honesty about how you used it more important, not less.
+This site expects you to use AI, including in the labs and projects. That makes honesty about how you used it more important, not less.
 
 - **Disclose** which tools you used and what you used them for.
-- **You are responsible** for everything you submit, whoever or whatever drafted it.
+- **You are responsible** for everything you share or submit, whoever or whatever drafted it.
 - **Never paste other people's private data** into an AI tool.
-- **Every assignment asks for evidence of review**: logs, audits, test results. The output alone is never the whole submission.
+- **Keep evidence of your review**, such as logs, audits, and test results. The labs ask for it because the output alone doesn't show what you checked.
 
-## The AI Use Journal
+## Keeping an AI Use Journal
 
-Each week you'll write a short journal entry answering four questions: What did you delegate to AI? Which tools or skills covered in the course so far did you use? What did you check? What were the results: what worked well, and what didn't? The journal is worth 10% of your grade and ends with a 600-word reflection at the end of the term. Its purpose is to make your own habits visible to you. Most people who use AI heavily cannot say what they actually check; by the end of this course you will be able to.
+A short, regular journal is a good way to see your own habits. Each entry can answer four questions: What did you delegate to AI? Which tools or skills did you use? What did you check? What were the results: what worked well, and what didn't? Most people who use AI heavily cannot say what they actually check. A few weeks of entries will tell you.

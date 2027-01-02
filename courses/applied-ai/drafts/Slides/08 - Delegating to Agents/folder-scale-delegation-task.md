@@ -55,15 +55,15 @@ It's much easier to record these as you work than to reconstruct them afterward.
 
 ## Assignment: Folder-Scale Delegation Task
 
-Submit: brief, plan with edits, approvals log, outputs, 400-word review memo against your acceptance criteria
+Produce: brief, plan with edits, approvals log, outputs, 400-word review memo against your acceptance criteria
 
 - **500 extension:** same task twice (minimal vs detailed brief); compare quality, time, usage
 - About 4 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Introduction to agent skills**
 - **Introduction to Claude Cowork**, lessons 6–8
-- Keep your working folder. You'll build on it in the next chapter.
+- Keep your working folder. You can build on it in Customizing Agents.

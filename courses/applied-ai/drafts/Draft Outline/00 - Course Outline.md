@@ -2,6 +2,8 @@
 
 _Drafted 2026-10-21 by Claude for review; sessions corrected to 75 minutes and resources added the same day. Built from the draft course outlines and module detail in Claude Access/Drafts, the Evidence master list, the course promo, the provost talking points, and the Claude Academy catalog (academy.claude.com/courses). 🔴 marks anything that needs a decision. Reorganized from 15 weeks into 13 chapters on 2026-12-28._
 
+> **Status, 2027-01-02.** The site is now a resource for the course, not the course itself, and no longer carries grading, due dates or a schedule. The weights and required-badge wording in this file are out of date. The current weights are in the syllabus.
+
 ## Course description
 This course introduces students to the practical use of modern AI tools in professional settings. The course emphasizes AI literacy, responsible use, prompt design, workflow integration, output evaluation, and human-AI collaboration. Students learn to use modern tools and platforms to support research, writing, analysis, coding, communication, and task automation. They also examine limitations, risks, ethics, privacy, bias, and organizational considerations involved in deploying AI in real-world environments.
 

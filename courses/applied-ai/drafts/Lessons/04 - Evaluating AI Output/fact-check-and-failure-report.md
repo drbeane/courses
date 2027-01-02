@@ -64,7 +64,7 @@ Strategies that tend to work:
 
 ## The Failure Gallery
 
-Post your best failure to the class board, labeled with its error type from the list of six. As a class we'll look for patterns: which error types were most common, and which fields were most affected. We'll come back to this gallery later, when we discuss the risks of using AI in organizations.
+If you're working with a class or a group, share your best failure, labeled with its error type from the list of six. Look for patterns together: which error types were most common, and which fields were most affected. The gallery is also useful background for [Bias, Reliability, and Accountability](/lessons/bias-reliability-and-accountability/).
 
 ## Responsible Use
 
@@ -80,10 +80,9 @@ You are responsible for what you submit or send, regardless of who or what draft
 
 **Estimated time:** 3 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
-- Claude Academy: **Claude 101** (the lessons on projects and research).
+- Claude Academy: **Claude 101**.
 - Gather **5–10 sources** (PDFs, articles) on a topic you'd like to research for your research brief.
-- Journal entry.
 
 > **Instructor note.** The failure gallery is reused in the AI in Organizations chapter. Save a copy at the end of class.

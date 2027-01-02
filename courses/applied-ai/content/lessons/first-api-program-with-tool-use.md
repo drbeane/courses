@@ -8,7 +8,7 @@
 
 ## Guided Practice
 
-By the end of class, everyone should have a working first program that:
+By the end of this practice, you should have a working first program that:
 
 - uses a system prompt for a specific job you choose;
 - returns JSON;
@@ -38,7 +38,7 @@ What did the model do when your tool returned an error? Did it ever call the too
 
 Using Claude Code to write the code, build a small command-line or notebook program that (1) uses a system prompt for a specific job, (2) returns structured JSON, and (3) calls at least one tool you define.
 
-**Submit:**
+**What to produce:**
 - The code.
 - Three sample runs, each with its token usage and estimated cost.
 - A 300-word explanation, in your own words, of what happens in one tool-use round trip.
@@ -47,9 +47,7 @@ Using Claude Code to write the code, build a small command-line or notebook prog
 
 **Estimated time:** 3–4 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - **Building with the Claude API**: watch the sections "Prompt evaluation," "RAG and agentic search," and "Model Context Protocol."
-- Optional (500): **Model Context Protocol: Advanced topics**.
-- Prepare a short final project status update for the checkpoint.
-- Journal entry.
+- For more depth: **Model Context Protocol: Advanced topics**.

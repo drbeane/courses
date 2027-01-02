@@ -13,7 +13,7 @@
 
 ## The Problem Standing Instructions Solve
 
-In the last chapter you wrote task briefs. By now you've probably noticed that parts of every brief are the same: who you are, how your folder is organized, what format you want, what the agent should never do. Every time you leave one of those out, the agent guesses.
+[The Task Brief](/lessons/the-task-brief/) covered how to describe a single job. After you write a few briefs, you'll probably notice that parts of every brief are the same: who you are, how your folder is organized, what format you want, what the agent should never do. Every time you leave one of those out, the agent guesses.
 
 **Standing instructions** let you write those parts down once. They are added to the agent's context at the start of every task, so each brief only has to cover what is particular to that task. You met this idea in [Memory and Custom Instructions](/lessons/memory-and-custom-instructions/) and again in [Projects](/lessons/projects/). For agents it matters more, because an agent acts on what it assumes.
 

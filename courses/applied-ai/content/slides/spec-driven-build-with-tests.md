@@ -42,16 +42,14 @@ What failure patterns did you catch in review?
 
 ## Assignment: Spec-Driven Build With Tests
 
-Submit: repository, test results at each step, review log of 5+ AI-proposed changes (what, accepted?, why)
+Produce: repository, test results at each step, review log of 5+ AI-proposed changes (what, accepted?, why)
 
 - **500 extension:** a mid-project requirement change; document how the assistant handled existing tests
 - About 4–5 hours
-- **Also due: final project proposal**
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Platform 101**
 - **Building with the Claude API**: "Accessing Claude with the API" and "Tool use with Claude" (watch)
-- API access instructions will be posted

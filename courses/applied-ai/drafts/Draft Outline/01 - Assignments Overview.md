@@ -2,6 +2,8 @@
 
 _All assignments in one place. Details, including the COSC-500 extension for each, are on the assignment pages. Times are rough estimates of out-of-class work for COSC-300._
 
+> **Status, 2027-01-02.** The site is now a resource for the course, not the course itself, and no longer carries grading, due dates or a schedule. The weights and required-badge wording in this file are out of date. The current weights are in the syllabus.
+
 ## Assignments (40%, 12 assignments)
 
 | Chapter | Assignment | What students submit | 500 extension | Est. time |

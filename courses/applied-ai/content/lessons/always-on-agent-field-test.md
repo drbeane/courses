@@ -46,19 +46,18 @@ Before you leave, write down:
 
 Run a low-stakes task over 3–5 days.
 
-**Submit:**
+**What to produce:**
 - Your setup: the permissions you granted and refused, with reasons.
 - Your log of each check-in, approval, and error.
 - A 500-word assessment: Did it save effort? What went wrong? Would you trust it with more access, and why or why not?
 
 **500 extension:** run the same task as a scheduled task in Claude and compare reliability, effort, and risk.
 
-**Estimated time:** 3 hours, spread across the week.
+**Estimated time:** 3 hours, spread over the days the agent runs.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Code 101**.
 - Install **VS Code**, **Git**, and **Claude Code** using the setup guide.
 - Claim **GitHub Copilot Student** if you're eligible.
-- If setup gives you trouble, come to office hours **before** we start the Coding With AI chapter.
-- Journal entry.
+- Sort out any setup trouble **before** you start the Coding With AI chapter.

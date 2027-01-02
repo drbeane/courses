@@ -14,7 +14,7 @@
 
 ## From Answers to Grounded Work
 
-So far you have mostly worked with a model in a plain chat: you ask, it answers from what it learned in training. This chapter begins the second part of the course, where the model works from **your sources and files**. Writing is the place to start, because it is the knowledge work you already do most, and because it shows the central question of this stage clearly: which parts of the work are yours?
+In a plain chat, you ask and the model answers mostly from what it learned in training. This chapter begins the part of the site where the model works from **your sources and files**. Writing is the place to start, because it is the knowledge work you already do most, and because it shows the central question of this stage clearly: which parts of the work are yours?
 
 ## AI at Each Stage of Writing
 

@@ -5,7 +5,7 @@ COSC-300/500 Applied AI Essentials
 
 ## Back to the Start: AI Surfaces
 
-| Surface | Where we used it |
+| Surface | Where it's covered |
 |---|---|
 | Chat | The early chapters |
 | Embedded copilot | Documents, Data, and Media; AI in Organizations |
@@ -64,13 +64,13 @@ None of the early forms was replaced. A good spec still needs the prompt-writing
 
 ---
 
-## What Changed in the Tools This Term?
+## What Has Changed in the Tools Recently?
 
 - Which new models were released, and which ones did your tools quietly switch to?
-- Which features, limits, or prices changed since the start of the term?
-- Is anything we taught already out of date? How would you have found out?
+- Which features, limits, or prices have changed in the last few months?
+- Is anything on this site already out of date? How would you find out?
 
-Over the term, the products changed. Did any of the habits need to?
+The products keep changing. Do any of the habits need to?
 
 
 ---

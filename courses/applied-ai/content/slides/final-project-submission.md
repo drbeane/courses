@@ -3,15 +3,15 @@ COSC-300/500 Applied AI Essentials
 
 ---
 
-## Final AI Use Journal Entry
+## Closing Reflection
 
-600 words, drawing on your weekly entries:
+600 words. If you kept an AI use journal, draw on it:
 
-- How did your use of AI change this term?
+- How has your use of AI changed since you started?
 - What do you delegate now that you didn't at the start of the course?
 - What will you **never** delegate, and why?
 
-Reread your first few entries before you write. The change is easier to see side by side.
+If you have early entries, reread them before you write. The change is easier to see side by side.
 
 ---
 
@@ -22,11 +22,3 @@ Reread your first few entries before you write. The change is easier to see side
 - **500 extension:** quantitative evaluation results and a literature-grounded discussion
 
 Use the feedback from peer review and from your presentation.
-
----
-
-## Course Evaluation
-
-Thank you.
-
-Please complete the course evaluation. What should be kept, cut, or added next time?

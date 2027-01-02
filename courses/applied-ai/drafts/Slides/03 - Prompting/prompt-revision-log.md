@@ -65,8 +65,7 @@ The "Why" column should point to something you saw in the outputs, not a hunch.
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **AI Fluency**, lessons 10–11
-- Start **AI capabilities and limitations** (finish before Documents, Data, and Media)
-- Journal entry: what you delegated, what you checked, and how it went
+- **AI capabilities and limitations**

@@ -5,15 +5,15 @@
 ## What You Will Be Able to Do
 
 - Connect the course's surfaces and skills into one picture.
-- Trace how each of the four skills developed across the term.
+- Trace how each of the four skills develops across the chapters.
 - Approach an AI tool you've never seen with a set of questions.
 - Plan how you'll keep up as the tools change.
 
 ## AI Surfaces, Revisited
 
-In [AI Surfaces](/lessons/ai-surfaces/) you saw a map of AI surfaces. You've now used every one.
+In [AI Surfaces](/lessons/ai-surfaces/) you saw a map of AI surfaces. The chapters cover each of them.
 
-| Surface | Where we used it |
+| Surface | Where it's covered |
 |---|---|
 | Chat assistant | From AI Models through Documents, Data, and Media |
 | Embedded copilot | Documents, Data, and Media; AI in Organizations |
@@ -24,7 +24,7 @@ In [AI Surfaces](/lessons/ai-surfaces/) you saw a map of AI surfaces. You've now
 | Coding assistant | Coding With AI |
 | API and agent platforms | Building AI Applications |
 
-The course moved through these in a deliberate order, which the home page shows as five parts:
+The chapters take these up in a deliberate order, which the home page shows as five parts:
 
 | Part | What changed |
 |---|---|
@@ -50,12 +50,12 @@ A chat app, a coding assistant, and an always-on agent are different arrangement
 
 ## The 4D Framework, Revisited
 
-- **Delegation.** You learned what to hand off, and what not to: from choosing a task for a chatbot at the start of the course to deciding what an always-on agent may do unattended.
+- **Delegation.** You learned what to hand off, and what not to: from choosing a task for a chatbot to deciding what an always-on agent may do unattended.
 - **Description.** Your descriptions grew from prompts to task briefs, instruction files, skills, specifications, and tool definitions. Each is a more durable way of saying what you want.
 - **Discernment.** Your checking grew from fact-checks to citation audits, code review, and evaluation sets.
 - **Diligence.** Your responsibility grew from privacy settings to permissions, prompt injection, and organizational policy.
 
-| Skill | Early in the term | Midway | By the end |
+| Skill | Early chapters | Middle chapters | Later chapters |
 |---|---|---|---|
 | **Delegation** | Is this a job for a chatbot? | What may an agent do in my folder without asking? | What should run unattended, and what must a person decide? |
 | **Description** | A prompt with a goal and an audience | A task brief with acceptance criteria. An instruction file. A skill. | A specification with tests. A tool definition. A policy. |
@@ -73,7 +73,9 @@ Read down a column and you have a snapshot of what you could do at that point. R
 - **Grant the least access the task needs**.
 - **You are responsible for what goes out under your name**.
 
-## What Changed in the Tools This Term?
+## What Has Changed in the Tools Recently?
+
+AI products change often, so some details on this site may be out of date by the time you read them. Before you rely on one, check the vendor's documentation for the current models, features, limits, and prices.
 
 > **Instructor note.** Walk through your prepared list. Ask students what they noticed changing. The point: much of what was specific about the tools at the start of the term is already different.
 
@@ -105,13 +107,13 @@ Then try it on your own test set before you rely on it.
 - **The vendors' own documentation and release notes.** These are dull and accurate.
 - **Model cards and system cards**, which you first looked up in [Reasoning and Choosing a Model](/lessons/reasoning-and-choosing-a-model/), for what a new model is and isn't good at.
 - **People who test tools and show their method**, in preference to people who announce results.
-- **Your own records.** The journal you kept this term is a dated account of what worked for you. Keep adding to it.
+- **Your own records.** If you keep an [AI use journal](/lessons/about-this-course/#keeping-an-ai-use-journal), it gives you a dated account of what worked for you.
 
 Be skeptical of announcements, in both directions. Claims that a new release changes everything and claims that none of this works are both common, and both usually lack a test set.
 
 ## What Stays Yours
 
-The final journal entry asks what you'll never delegate, and why. It's the question the course began with, and it's worth a considered answer.
+A good question to finish with is what you'll never delegate, and why. It's worth a considered answer.
 
 The tools will keep getting more capable, and the list of tasks they can do will keep growing. What they can do is one question. What you want them to do is a different one, and it stays open however capable they become. Some work you'll keep because a mistake would be too costly. Some you'll keep because your name is on it. And some you'll keep because doing it yourself is how you learn, or because you'd simply rather do it.
 

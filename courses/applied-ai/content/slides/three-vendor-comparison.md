@@ -5,7 +5,7 @@ COSC-300/500 Applied AI Essentials
 
 ## Before the Lab
 
-- Complete Claude Academy: **AI Fluency: Framework and foundations**, lessons 1–5.
+- For background, try Claude Academy: **AI Fluency: Framework and foundations**, lessons 1–5.
 - Set up your tools: **Claude Pro**, Maryville **Copilot Chat**, and free **Gemini Notebook**.
 - Install the **Claude desktop app**. You'll need it when we start working with agents.
 - Go through the **Privacy Settings** lesson before you put your own work into a tool.
@@ -59,8 +59,7 @@ Start your comparison table now, while the outputs are in front of you.
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **AI Fluency**, lessons 8–9
-- Optional: **AI Fluency for students**
-- Journal entry #1: what you delegated this week, what you checked, and how it went
+- **AI Fluency for students**

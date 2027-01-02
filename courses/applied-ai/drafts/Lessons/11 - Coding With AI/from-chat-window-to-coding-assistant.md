@@ -13,7 +13,7 @@
 
 ## No Coding Experience Assumed
 
-This chapter is about software, but you won't be graded on writing code. You'll learn to **specify** software work, **supervise** an assistant while it does the work, and **check** the result. Those are the same skills you've been building with agents, applied to code.
+This chapter is about software, but you don't need to write the code yourself. You'll learn to **specify** software work, **supervise** an assistant while it does the work, and **check** the result. Those are the same skills you've been building with agents, applied to code.
 
 Why include this in a course for all majors? Small, useful software is now within reach of people who don't program: a budget tracker shaped to your own categories, a page that turns a spreadsheet into a schedule, a script that renames a semester's worth of files. The term **vibe coding** describes building something by describing what you want and accepting what the assistant produces. That works for a quick personal tool. It stops working when the thing has to be correct, has to keep working, or has to be trusted by someone else. This chapter is about the difference.
 

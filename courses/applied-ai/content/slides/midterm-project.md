@@ -15,14 +15,14 @@ Plus a 2-page design and risk report.
 
 ---
 
-## Workshop: Plan and Get Approval
+## Workshop: Plan and Get Feedback
 
 - What's the task, and who benefits from automating it?
 - Which skill and which connector will it use?
 - What will the agent be allowed to touch, and what will it be kept away from?
 - How will you know a run went badly?
 
-Get your plan signed off before you leave.
+Have someone else read your plan before you build.
 
 ---
 
@@ -52,18 +52,18 @@ Get your plan signed off before you leave.
 
 ---
 
-## Midterm Project: What to Submit
+## Midterm Project: What to Produce
 
-Submit: skills and instructions, evidence of two runs, 2-page report (task, design, permissions and why, detecting bad runs, one injection risk and mitigation)
+Produce: skills and instructions, evidence of two runs, 2-page report (task, design, permissions and why, detecting bad runs, one injection risk and mitigation)
 
 - **500 extension:** threat model (assets, entry points, mitigations) and one controlled test of a mitigation
 - About 6–8 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
-- Read: the posted Muse summary (facts and privacy settings) and Meta's Muse help pages
+- Read: **Always-On Agents** and Meta's Muse help pages
 - Claude Academy: **Building effective human-agent teams** (beta)
-- Optional: **Introduction to Claude Tag**
-- Optional: **AI Fluency**, lesson 12
+- **Introduction to Claude Tag**
+- **AI Fluency**, lesson 12

@@ -29,12 +29,11 @@ You'll work in groups of three. Read each draft against the rubric and give writ
 ## Presentation Logistics
 
 - **8 minutes** plus 3 minutes for questions.
-- The presentation order will be posted by Friday.
 - The audience completes a short feedback form for each talk.
 
 ## Assignment: Final Project Draft and Peer Review
 
-**Submit:**
+**What to produce:**
 - A complete final project draft.
 - Written peer feedback on two classmates' drafts, using the rubric.
 - A one-page draft AI-use policy for the organization in your final project, included in the draft.
@@ -43,9 +42,7 @@ You'll work in groups of three. Read each draft against the rubric and give writ
 
 **Estimated time:** 5 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Finish your final project materials.
-- Submit all required Claude Academy badges.
 - Rehearse your 8-minute presentation.
-- Journal entry.

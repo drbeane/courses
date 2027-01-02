@@ -22,7 +22,7 @@ Knowing which buttons to press in an AI tool is the easy part, and it goes out o
 
 The four work as a sequence. You decide what to hand over, describe it, judge the result, and answer for what you do with it. They also loop. What you find when you judge an answer usually sends you back to describe the task better.
 
-Each lesson in the course emphasizes one of the four, shown at the top of the page. Each skill returns several times over the term, applied to more capable tools. Description starts as a prompt in [Writing Strong Prompts](/lessons/writing-strong-prompts/), becomes a task brief for an agent in [The Task Brief](/lessons/the-task-brief/), and becomes a specification for software in [Specifications and Tests](/lessons/specifications-and-tests/).
+Each lesson in the course emphasizes one of the four, shown at the top of the page. Each skill returns in several chapters, applied to more capable tools. Description starts as a prompt in [Writing Strong Prompts](/lessons/writing-strong-prompts/), becomes a task brief for an agent in [The Task Brief](/lessons/the-task-brief/), and becomes a specification for software in [Specifications and Tests](/lessons/specifications-and-tests/).
 
 ## Starting With Delegation
 
@@ -63,7 +63,7 @@ The choice is wider than "AI does it" or "I do it". For most tasks you decide ho
 | **AI does it; you check** | AI reformats a reference list and you spot-check the entries |
 | **AI does it alone** | A scheduled digest arrives each morning without your involvement |
 
-Moving down the table, you hand over more of the work and take on more of the checking. The second half of this course is about the bottom two rows, where an agent does substantial work and your job becomes supervising it.
+Moving down the table, you hand over more of the work and take on more of the checking. The chapters on agents and coding are about the bottom two rows, where an agent does substantial work and your job becomes supervising it.
 
 A good default for anything you'll put your name on is to stay near the top of the table until you know how the tool performs on that kind of task.
 

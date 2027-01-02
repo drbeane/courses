@@ -13,7 +13,7 @@
 
 ## The Top of the Autonomy Ladder
 
-So far the course has moved from chat, to grounding in sources, to acting on your computer, to scheduled runs that you don't watch. An agent that keeps working while you're away is the top of that ladder.
+The chapters move from chat, to grounding in sources, to acting on your computer, to scheduled runs that you don't watch. An agent that keeps working while you're away is the top of that ladder.
 
 ## What Makes an Agent "Always-On"
 

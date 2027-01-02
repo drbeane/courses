@@ -49,9 +49,9 @@ Give agents access only to the folders they need. Keep them out of folders with 
 
 ## Assignment: Folder-Scale Delegation Task
 
-Complete one of the four tasks above (or your own, with approval).
+Complete one of the four tasks above, or one of your own.
 
-**Submit:**
+**What to produce:**
 - Your task brief.
 - The agent's plan, with your changes marked.
 - A log of the approvals you gave or refused.
@@ -62,12 +62,11 @@ Complete one of the four tasks above (or your own, with approval).
 
 **Estimated time:** 4 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Introduction to agent skills**.
 - **Introduction to Claude Cowork**, lessons 6–8.
 - Keep your working folder from this lab; you'll use it again.
-- Journal entry.
 
 ## Key Terms
 

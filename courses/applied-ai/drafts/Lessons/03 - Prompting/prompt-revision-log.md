@@ -47,7 +47,7 @@ Which change made the biggest difference? Did any change make things worse? Whic
 
 Choose a recurring task, create 5 test inputs, and take a prompt through at least three documented revisions.
 
-**Submit:**
+**What to produce:**
 - Your 5 test inputs.
 - Four prompt versions, each with its outputs, what you changed, and why.
 - Your final prompt and a 300-word reflection. In the reflection, say which change helped most, whether any change made things worse, which input was hardest and why, and what you would do differently on your next prompt.
@@ -56,8 +56,7 @@ Choose a recurring task, create 5 test inputs, and take a prompt through at leas
 
 **Estimated time:** 3 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **AI Fluency: Framework and foundations**, lessons 10–11.
-- Start **AI capabilities and limitations** (finish before the Documents, Data, and Media chapter).
-- Journal entry.
+- **AI capabilities and limitations**.

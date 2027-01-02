@@ -54,16 +54,16 @@ Fill it in every day, even when nothing happened. "No check-in today" is a resul
 
 ## Assignment: Always-On Agent Field Test
 
-Submit: setup (permissions granted and refused, with reasons), multi-day log, 500-word assessment (did it save effort, what went wrong, would you trust it with more?)
+Produce: setup (permissions granted and refused, with reasons), multi-day log, 500-word assessment (did it save effort, what went wrong, would you trust it with more?)
 
 - **500 extension:** same task as a scheduled task in Claude; compare reliability, effort, risk
-- About 3 hours across the week
+- About 3 hours, over the days the agent runs
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Claude Code 101**
 - Install **VS Code**, **Git**, and **Claude Code** (setup guide)
 - Claim **GitHub Copilot Student** if eligible
-- Setup trouble? Office hours **before** we start Coding With AI
+- Sort out setup trouble **before** you start Coding With AI

@@ -48,7 +48,7 @@ Then **revise** the skill and run it again. Keep a short change log: what you ch
 
 ## Share-Out and the Class Skill Library
 
-Add your skill to the class library and tell the class one thing that surprised you while testing it. The library is a resource for the **midterm project**, which asks you to build a workflow using at least one skill.
+If you're working with a class, add your skill to a shared library and describe one thing that surprised you while testing it. The library is a resource for the [Midterm Project](/lessons/midterm-project/), which asks you to build a workflow using at least one skill.
 
 ## Responsible Use
 
@@ -58,7 +58,7 @@ Skills are instructions that an agent will follow, which makes them a lot like c
 
 Write a skill for a task you do repeatedly.
 
-**Submit:**
+**What to produce:**
 - The skill files.
 - Three test inputs and the outputs from each run.
 - A short change log covering at least one revision.
@@ -67,9 +67,8 @@ Write a skill for a task you do repeatedly.
 
 **Estimated time:** 3–4 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
 - Claude Academy: **Introduction to Model Context Protocol** (the concept lessons).
 - **Introduction to Claude Cowork**, lessons 9–11.
-- Think about your **midterm project**: a real recurring task worth automating.
-- Journal entry.
+- If you plan to do the [Midterm Project](/lessons/midterm-project/), think about a real recurring task worth automating.

@@ -72,7 +72,7 @@ You ask for a new button and the assistant also reformats three files, renames s
 
 Two are common enough for everyone to know:
 
-- **Secrets in code.** An API key or password typed directly into a source file. Once committed, it's in the project's history, and if the repository is public, anyone can read it. You'll handle a real API key in the next chapter, so this matters soon.
+- **Secrets in code.** An API key or password typed directly into a source file. Once committed, it's in the project's history, and if the repository is public, anyone can read it. This matters most when you work with a real API key, as in [A First API Program and What It Costs](/lessons/a-first-api-program/).
 - **Unchecked input.** Whatever a user types into a form is untrusted, in the same sense as in [Prompt Injection and Defenses](/lessons/prompt-injection-and-defenses/). Code that takes it and uses it directly, in a file name or a database lookup, can be turned against the program.
 
 You don't have to find these by reading code. Ask the assistant to review its own change for security problems, or better, have a fresh reviewer do it, as the next lesson describes.

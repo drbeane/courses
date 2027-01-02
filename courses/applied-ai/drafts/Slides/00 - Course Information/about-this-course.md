@@ -1,29 +1,36 @@
 ---
 marp: true
-title: "About This Course"
+title: "About This Resource"
 paginate: true
 ---
 
-# About This Course
+# About This Resource
 COSC-300/500 Applied AI Essentials
 
 ---
 
-## What This Course Is
+## What This Site Is
 
-- You'll use modern AI tools for **real professional work**, not toy examples.
-- The work spans research, writing, analysis, coding, communication, and automation.
-- Over the term you move from *talking to* an AI to *delegating work* to one.
+- A resource on using modern AI tools for **real professional work**, not toy examples.
+- It spans research, writing, analysis, coding, communication, and automation.
+- The chapters move from *talking to* an AI to *delegating work* to one.
 - Whatever the tool produces, you check what comes back, every time.
-- You'll also learn to use these tools responsibly, with attention to privacy, bias, and risk.
-
-<!-- Open to all majors; no prerequisites. 300 and 500 share topics; 500 adds an extension to most assignments. -->
+- It also covers using these tools responsibly, with attention to privacy, bias, and risk.
 
 ---
 
-## How the Course Is Built
+## The Site and the Course
 
-**The course has five parts. The first three are ordered by how much autonomy the AI has.**
+- The site is used alongside COSC-300/500. It is not the course itself.
+- It can hold **more material** than the course uses.
+- The course may take topics in a **different order**.
+- The syllabus and Canvas tell you what is assigned, when it is due, and how it is graded.
+
+---
+
+## How the Material Is Organized
+
+**The chapters are grouped into five main parts. The first three are ordered by how much autonomy the AI has.**
 
 1. Chat With an AI
 2. Work With Sources and Files
@@ -31,43 +38,26 @@ COSC-300/500 Applied AI Essentials
 4. Build Software
 5. AI in the Workplace
 
-The more the AI does on its own, the more your supervision skills matter, so those skills grow alongside it.
+You can start with any chapter. Within a chapter, the lessons often build on one another.
 
 ---
 
-## How You'll Be Graded
+## Using AI Responsibly
 
-| Component | Weight |
-|---|---|
-| Assignments (12) | 40% |
-| Midterm project | 15% |
-| Final project | 25% |
-| AI use journal and reflections | 10% |
-| Claude Academy courses | 10% |
-
-COSC-300 and COSC-500 share the same topics. Graduate students complete an extension on most assignments.
-
----
-
-## Course AI-Use Policy
-
-- AI use is **expected** in this course. You'll be graded on how well you use it.
-- **Disclose** which tools you used and how you used them on each assignment.
-- You are responsible for everything you submit, including any errors the AI made.
+- **Disclose** which tools you used and how you used them.
+- You are responsible for everything you share or submit, including any errors the AI made.
 - Never paste other people's private data into an AI tool.
-- Every assignment includes **evidence of review** that shows what you checked, not just the output.
-
-<!-- Fill in the formal policy text and disclosure format before the first class. -->
+- Keep **evidence of your review** that shows what you checked, not just the output.
 
 ---
 
-## The AI Use Journal
+## Keeping an AI Use Journal
 
-Each week you'll write a short entry that answers four questions:
+A short, regular entry can answer four questions:
 
-- What did you **delegate** to AI this week, in this course or elsewhere?
-- Which **tools or skills** from the course did you use?
+- What did you **delegate** to AI?
+- Which **tools or skills** did you use?
 - What did you **check**, and how did you check it?
 - What were the **results**? What worked well, and what didn't?
 
-At the end of the term, the journal becomes the raw material for a final 600-word reflection.
+A few weeks of entries will show you your own habits.

@@ -14,7 +14,7 @@ COSC-300/500 Applied AI Essentials
 - Read each draft against the **rubric**, not against your own project.
 - Write feedback for **two** classmates, the other two members of your group.
 - Spend about 15 minutes per draft, and write as you read.
-- The author has a week to revise, so aim for feedback they can act on.
+- The author still has time to revise, so aim for feedback they can act on.
 
 ---
 
@@ -40,7 +40,6 @@ COSC-300/500 Applied AI Essentials
 ## Presentation Logistics
 
 - **8 minutes** plus 3 for questions
-- Order posted by Friday
 - Audience completes a feedback form for each talk
 
 Eight minutes goes fast. Plan for the task, the prototype in action, the evaluation results, and one key risk.
@@ -49,15 +48,14 @@ Eight minutes goes fast. Plan for the task, the prototype in action, the evaluat
 
 ## Assignment: Final Project Draft and Peer Review
 
-Submit: full final project draft, written peer feedback on two drafts, 1-page draft AI-use policy
+Produce: full final project draft, written peer feedback on two drafts, 1-page draft AI-use policy
 
 - **500 extension:** ground the risk and governance section in 3+ published sources (regulation, NIST AI RMF, research)
 - About 5 hours
 
 ---
 
-## What to Do Next
+## Suggested Next Steps
 
 - Final project materials ready
-- All required Claude Academy badges submitted
 - Rehearse your 8 minutes

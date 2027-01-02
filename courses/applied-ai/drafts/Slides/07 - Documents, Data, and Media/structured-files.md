@@ -42,7 +42,7 @@ All four are plain text: nothing is hidden.
 - Instruction files and skills **are** Markdown files.
 - Programs exchange data with models as JSON.
 
-Learning to read them now pays off for the rest of the term.
+Learning to read them now pays off in the chapters on agents and coding.
 
 ---
 

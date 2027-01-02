@@ -1,6 +1,6 @@
 # Build a Personal Assistant
 
-**Status:** Draft. The details below may change before the project is assigned.
+**Status:** Draft. The details below may change.
 
 ## What You'll Build
 
@@ -14,7 +14,7 @@ The assistant has three parts:
 
 ## What You Need First
 
-These are the parts of the course the project draws on. The final list will be set when the project is scheduled.
+These are the parts of the course the project draws on.
 
 | You'll need | Where it's covered |
 |---|---|

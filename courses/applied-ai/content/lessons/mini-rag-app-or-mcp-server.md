@@ -33,7 +33,7 @@ Continue your track. By the end of the lab you should have run your test set at 
 
 ## Final Project Checkpoint
 
-Each student gives a **3-minute** update:
+If you're doing [the Final Project](/lessons/the-final-project/), this is a good point to check your progress. Write or give a **3-minute** update:
 
 - what you're building;
 - what works so far;
@@ -48,17 +48,14 @@ Choose one track:
 - **Track B (MCP):** a small MCP server exposing two tools or resources, connected to Claude.
 - **Track C (analysis):** an evaluation of an existing tool on a 20-item test set.
 
-**All tracks submit:** a test set of at least 15 cases, the results, and a 400-word discussion of the failures.
+**All tracks produce:** a test set of at least 15 cases, the results, and a 400-word discussion of the failures.
 
 **500 extension:** use both model-based and code-based grading, and check the model grader's agreement with your own judgment on a sample.
 
-**Also due: final project checkpoint.**
-
 **Estimated time:** 4–5 hours.
 
-## What to Do Next
+## Suggested Next Steps
 
-- Claude Academy: **Deploying Claude Enterprise with confidence** (selected lessons, to be posted).
+- Claude Academy: **Deploying Claude Enterprise with confidence** (selected lessons).
 - One field course that fits your interests: **AI Fluency for** small businesses, nonprofits, educators, or creative work.
-- Work on your **final project draft**.
-- Journal entry.
+- If you're doing [the Final Project](/lessons/the-final-project/), work on your draft.

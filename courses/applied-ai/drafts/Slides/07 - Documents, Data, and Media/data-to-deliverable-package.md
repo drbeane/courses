@@ -42,7 +42,7 @@ Open every file in its real application before you call it done.
 
 ## Looking Ahead: The Big Shift
 
-In the next chapter we stop **chatting** and start **delegating**: an agent that works on files on your computer.
+The **Delegating to Agents** chapter moves from **chatting** to **delegating**: an agent that works on files on your computer.
 
 - Claude Academy: **Introduction to Claude Cowork**, lessons 1–5
 - **AI Fluency**, lessons 6–7

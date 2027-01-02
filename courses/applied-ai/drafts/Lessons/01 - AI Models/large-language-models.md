@@ -43,7 +43,7 @@ This is a simple mechanism with surprising results. To predict text well across 
 
 A model doesn't store the text it was trained on. The training process involves adjusting billions of numbers inside the model, called **parameters** or weights, until its predictions are good. What the model "knows" is spread across those numbers as patterns. It keeps no list or database of facts that it could look through.
 
-This explains several things you'll see throughout this term. A model can explain a famous novel's plot well and still misquote its first line, because it kept the gist and not the wording. It can't tell you where it learned something. And it has no reliable sense of which things it knows, which is why it can state a wrong detail as smoothly as a right one.
+This explains several things you'll see when you use these tools. A model can explain a famous novel's plot well and still misquote its first line, because it kept the gist and not the wording. It can't tell you where it learned something. And it has no reliable sense of which things it knows, which is why it can state a wrong detail as smoothly as a right one.
 
 ## Trained in Two Stages
 

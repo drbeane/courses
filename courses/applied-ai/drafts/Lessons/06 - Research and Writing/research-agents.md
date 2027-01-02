@@ -23,7 +23,7 @@ A chat with web search runs a search or two, reads the top results, and answers.
 
 Most major products have this feature, usually called Research or Deep Research. A run takes minutes instead of seconds and can read far more sources than you could in the same time.
 
-This is your first look at an **agent**: a model that works through a multi-step task by choosing its own next actions, in this case which searches to run and which pages to read. Agents are the subject of the second half of the course. For now, notice what changes when a tool takes many steps on its own. You see the question and the finished report, and you don't see most of the decisions in between.
+This is your first look at an **agent**: a model that works through a multi-step task by choosing its own next actions, in this case which searches to run and which pages to read. Agents are the subject of several later chapters, beginning with [From Chat to Agent](/lessons/from-chat-to-agent/). For now, notice what changes when a tool takes many steps on its own. You see the question and the finished report, and you don't see most of the decisions in between.
 
 | | Chat with web search | Research agent |
 |---|---|---|

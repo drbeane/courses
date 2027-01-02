@@ -11,7 +11,7 @@ COSC-300/500 Applied AI Essentials
 
 ## No Coding Experience Assumed
 
-You won't be graded on writing code.
+You don't need to write the code yourself.
 
 You **will** learn to:
 - specify software work clearly enough that an assistant can build it

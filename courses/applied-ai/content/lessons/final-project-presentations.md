@@ -49,7 +49,7 @@ A live demo of an AI system has a risk that other demos don't: the output varies
 
 - **Record a backup video** of a successful run.
 - **Prepare the starting state.** Have the folder, the file, or the project open and ready, so that no time goes to setup.
-- **If it fails live, say what happened** and switch to the recording. How you explain a failure shows the audience that you understand the system, which is part of what's being assessed.
+- **If it fails live, say what happened** and switch to the recording. How you explain a failure shows the audience that you understand the system.
 
 ### Answering Questions
 
@@ -75,18 +75,3 @@ Listen to each talk with the four Ds in mind:
 | **Diligence** | What can the system touch, and who answers for its output? |
 
 Feedback that helps is specific. "Good job" gives the presenter nothing. "Your test set had no case where the notes were empty, and I'd want to know what happens then" gives them something to act on before the final report.
-
-## Order of Presentations
-
-| # | Presenter | Topic |
-|---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-
-## Remaining Presentations
-
-The second half of the presentations runs the same way as the first half: 8 minutes plus 3 for questions, with a feedback form for each.

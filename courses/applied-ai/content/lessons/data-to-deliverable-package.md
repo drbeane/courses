@@ -38,7 +38,7 @@ Complete the deliverable from the analysis you did in the guided practice:
 1. A **2-page report** with charts.
 2. A **5-slide** summary deck.
 3. **One generated image or diagram**, labeled as AI-generated.
-4. A **verification log**: three numbers you recomputed independently, and one error you caught and fixed. If you found no errors, describe one likely error you tested for and how you ruled it out. That earns the same credit.
+4. A **verification log**: three numbers you recomputed independently, and one error you caught and fixed. If you found no errors, describe one likely error you tested for and how you ruled it out.
 
 ## Assignment: Data-to-Deliverable Package
 
@@ -50,12 +50,11 @@ Take the provided dataset, or one you found yourself with at least 500 rows and 
 
 ## Looking Ahead: The Big Shift
 
-In the next chapter we stop chatting with AI and start **delegating work** to an agent that acts on files on your computer.
+The [Delegating to Agents](/lessons/from-chat-to-agent/) chapter moves from chatting with AI to **delegating work** to an agent that acts on files on your computer. To get ready for it:
 
 - Claude Academy: **Introduction to Claude Cowork**, lessons 1–5.
 - **AI Fluency: Framework and foundations**, lessons 6–7.
 - **Make a backup copy** of the practice folder you plan to use.
-- Journal entry.
 
 ## Key Terms
 
