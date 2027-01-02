@@ -39,32 +39,30 @@ When an answer is poor, ask which **model** produced it. When a feature such as 
 
 A model's **weights** are the billions of numbers it learned in training. When the model processes text, formulas that use these weights determine the probability it assigns to each possible next token. The weights are what make it that model. Companies take one of two approaches toward releasing them:
 
-- **Closed-weight models** stay on the vendor's computers. You use them through the vendor's products, or through API access. Claude, GPT, Gemini, Grok, and Meta's Muse models are closed.
+- **Closed-weight models** stay on the vendor's computers. You use them through the vendor's products, or through API access. Claude, GPT, Gemini, and most of Grok are closed.
 - **Open-weight models** are released publicly for anyone to download, run on their own hardware, and modify.
 
-Companies known for open-weight models include DeepSeek, Alibaba, Moonshot AI, Z.ai, Mistral, and Meta. They appear in the table in the next section.
-
-Some closed-weight vendors also release smaller open models, such as Google's Gemma and OpenAI's gpt-oss.
+Companies known for open-weight models include DeepSeek, Alibaba, Moonshot AI, Z.ai, and Mistral. Many companies release both kinds. Google keeps Gemini closed and releases Gemma, OpenAI keeps GPT closed and releases gpt-oss, and Meta has closed and open models in its Muse family. The table in the next section lists the two kinds in separate columns.
 
 Open weights matter most for privacy and control. An organization can run an open model on its own computers, so its data never leaves the building, and it doesn't pay per message. The trade-offs are that the largest open models need expensive hardware to run well, and the strongest closed models are usually somewhat ahead. Open weights are also not the same as open source: you get the trained model, but usually not the data or code used to train it, and the license may limit how you can use it.
 
 ## Who Makes the Models and Products
 
-A handful of companies build most of the AI models and products you will meet. The table below lists several of the major ones as of November 2026. It begins with Anthropic, whose Claude is the main tool in this course, and ends with companies known mainly for open-weight models.
+A handful of companies build most of the AI models and products you will meet. The table below lists several of the major ones as of January 2027, and it separates each company's closed-weight models from its open-weight ones. A dash means that we don't know of a current main model of that kind. It begins with Anthropic, whose Claude is the main tool in this course, and ends with companies known mainly for open-weight models.
 
-| Company | Models | Products |
-|---|---|---|
-| Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | Claude app (including Cowork), Claude Code |
-| OpenAI | GPT (Luna, Terra, Sol, Astra), gpt-oss | ChatGPT, Codex |
-| Google | Gemini (Flash, Pro), Gemma | Gemini app, Gemini Notebook, Antigravity |
-| Microsoft | MAI (MAI Code, MAI Image) | Copilot |
-| Meta | Muse (Muse Spark), Llama | Muse personal agent |
-| SpaceX | Grok, Composer | Grok app, Cursor |
-| DeepSeek | DeepSeek | DeepSeek app |
-| Alibaba | Qwen | Qwen app |
-| Moonshot AI | Kimi | Kimi app |
-| Z.ai | GLM | Z.ai chat |
-| Mistral | Mistral | Vibe (formerly Le Chat) |
+| Company | Closed-weight models | Open-weight models | Products |
+|---|---|---|---|
+| Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | — | Claude app (including Cowork), Claude Code |
+| OpenAI | GPT (Luna, Terra, Sol, Astra) | gpt-oss | ChatGPT, Codex |
+| Google | Gemini (Flash, Pro) | Gemma | Gemini app, Gemini Notebook, Antigravity |
+| Microsoft | MAI (MAI Code, MAI Image) | Phi | Copilot |
+| Meta | Muse (Muse Spark) | Muse Spark Open, Muse Glimmer, Llama | Muse personal agent |
+| SpaceX | Grok, Composer | Grok 2.5, an older version | Grok app, Cursor |
+| DeepSeek | — | DeepSeek | DeepSeek app |
+| Alibaba | Qwen (Max, Plus) | Qwen (most other sizes) | Qwen app |
+| Moonshot AI | — | Kimi | Kimi app |
+| Z.ai | — | GLM | Z.ai chat |
+| Mistral | — | Mistral | Vibe (formerly Le Chat) |
 
 DeepSeek, Alibaba, Moonshot AI, and Z.ai are based in China, and Mistral is based in France. The companies behind these tools change hands and change course, and the tool your employer gives you may not be the one you'd choose, so it helps to know who makes what.
 

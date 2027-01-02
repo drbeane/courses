@@ -4,6 +4,12 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Applied AI, open-weight column in the companies table
+
+- Companies, Models, and Products (lesson and deck): the table now lists closed-weight and open-weight models in separate columns. This answers the open request in Course Edits for a way to mark open-weight models.
+- Corrected the statement that Meta's Muse models are closed. Meta released Muse Glimmer (August 2026) and Muse Spark Open (October 2026) with open weights.
+- The model tiers table and its version numbers were not rechecked.
+
 ## 2027-01-02: Applied AI services appendix and new outside resources
 
 - New appendix page, Services That Support AI Work (`/appendix/ai-services/`): 22 services in seven groups, with student steps for GitHub Copilot and for Claude Code through Amazon Bedrock. Prices and limits were checked on 2027-01-02 and will need rechecking.

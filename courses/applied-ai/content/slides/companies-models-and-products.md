@@ -42,7 +42,7 @@ Poor answer? Ask about the **model**. Missing feature? That's the **product**.
 ## Open and Closed Weights
 
 - **Weights**: the numbers a model learned in training
-- **Closed**: stay with the vendor (Claude, GPT, Gemini, Grok, Muse)
+- **Closed**: stay with the vendor (Claude, GPT, Gemini, most of Grok)
 - **Open**: download and run them yourself
 - Why it matters: your data stays in-house, and there's no per-message cost
 - Open weights ≠ open source: you get the finished numbers, usually not the training data or code
@@ -52,26 +52,26 @@ Poor answer? Ask about the **model**. Missing feature? That's the **product**.
 
 ## Who Makes the Models and Products
 
-| Company | Models | Products |
-|---|---|---|
-| Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | Claude app (including Cowork), Claude Code |
-| OpenAI | GPT (Luna, Terra, Sol, Astra), gpt-oss | ChatGPT, Codex |
-| Google | Gemini (Flash, Pro), Gemma | Gemini app, Gemini Notebook, Antigravity |
-| Microsoft | MAI (MAI Code, MAI Image) | Copilot |
-| Meta | Muse (Muse Spark), Llama | Muse personal agent |
-| SpaceX | Grok, Composer | Grok app, Cursor |
+| Company | Closed-weight models | Open-weight models | Products |
+|---|---|---|---|
+| Anthropic | Claude (Haiku, Sonnet, Opus, Fable) | — | Claude app (including Cowork), Claude Code |
+| OpenAI | GPT (Luna, Terra, Sol, Astra) | gpt-oss | ChatGPT, Codex |
+| Google | Gemini (Flash, Pro) | Gemma | Gemini app, Gemini Notebook, Antigravity |
+| Microsoft | MAI (MAI Code, MAI Image) | Phi | Copilot |
+| Meta | Muse (Muse Spark) | Muse Spark Open, Muse Glimmer, Llama | Muse personal agent |
+| SpaceX | Grok, Composer | Grok 2.5 | Grok app, Cursor |
 
-As of November 2026. Copilot also runs on OpenAI and Anthropic models.
+As of January 2027. Copilot also runs on OpenAI and Anthropic models.
 
 
 ---
 
-## Open-Weight Providers
+## Companies Known for Open Weights
 
-| Company | Models | Products |
+| Company | Open-weight models | Products |
 |---|---|---|
 | DeepSeek | DeepSeek | DeepSeek app |
-| Alibaba | Qwen | Qwen app |
+| Alibaba | Qwen (most sizes; Max and Plus are closed) | Qwen app |
 | Moonshot AI | Kimi | Kimi app |
 | Z.ai | GLM | Z.ai chat |
 | Mistral | Mistral | Vibe (formerly Le Chat) |
