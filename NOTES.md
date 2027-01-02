@@ -11,7 +11,7 @@ merge on 15 November 2026. Their history was not carried over, so this log start
 - 03-04 uses the credit card data throughout and holds out a test set. Its outputs were computed with scikit-learn 1.10.
 - Lab 1 moves from Week 2 to Week 3 (`w03-lab`) and is a new lab on the heart disease data. Its notebooks are not in this repo.
 - `course.json`, the Resources page, and the course outline are updated. No `engine/` changes.
-- On the review branch `ml-weeks-2-3` until Robbie approves it.
+- Reviewed on the branch `ml-weeks-2-3` and merged to main on 2027-01-02.
 
 ## 2026-12-28: Applied AI dataset for the Data-to-Deliverable lab
 
