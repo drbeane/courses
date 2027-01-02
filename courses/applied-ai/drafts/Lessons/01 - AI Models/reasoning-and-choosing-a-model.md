@@ -127,6 +127,22 @@ Scores are useful for a rough comparison. Read them with a few cautions:
 
 The most useful benchmark is your own work. Give two models the same real task and compare the results, as you will in the lab for this chapter.
 
+### A Map of Current Models
+
+The map below places 23 current models by three things: how capable they are, what they cost, and whether their weights are open. The rows run from the highest scores to the lowest. The scores come from the Epoch Capabilities Index, which the research group Epoch AI calculates by combining results from more than 50 benchmarks into one number. Select a model to see its details.
+
+{{widget model-map}}
+
+Three patterns stand out:
+
+- **The strongest models are closed.** Every model on the map that scores 165 or higher is closed. The best open-weight models score about the same as some of the closed companies' smaller models.
+- **Price does not track the score closely.** Muse Wonder and Muse Ember 1.1, both from Meta, score within two points of each other, yet Muse Wonder costs more than 50 times as much per token.
+- **Many neighbors are effectively tied.** Each score is an estimate with a range. When two ranges overlap, as those of Claude Opus 5.6 and GPT-6.3 Astra do, the scores alone don't show which model is stronger.
+
+A single score also averages over many kinds of tasks, so the cautions about benchmarks above still apply. Scores and prices change with each release. For current scores, see the [Epoch Capabilities Index](https://epoch.ai/eci). Another independent ranking is the [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/leaderboards/models), which uses a different scale and may order the models differently.
+
+> **Instructor note.** Recheck the map before class. Its data is in `content/widgets/model-map.html`. Scores are from Epoch's `eci_scores.csv` and prices from models.dev, both read 2027-01-02. GPT-Ada (limited access) is left out, and Grok 5 had no Epoch score yet. Epoch listed GLM-5.4 as API access and DeepSeek V4.1 Flash 1214 as unknown; models.dev links to downloadable weights for both, so the map shows them as open.
+
 ## Key Terms
 
 - **Reasoning model**: a model that works through a problem in writing before answering.

@@ -4,6 +4,11 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Applied AI model map
+
+- Reasoning and Choosing a Model: new section "A Map of Current Models" and a matching slide, with a new widget, `widgets/model-map.html`. It places 23 models by capability score, price, and open or closed weights.
+- Scores are from the Epoch Capabilities Index (CC BY 4.0, credited in the widget). Artificial Analysis scores are linked but not copied, because its terms don't allow republishing. Prices are from models.dev. To update the map, edit the list at the top of the widget's script and the date in its source line.
+
 ## 2027-01-02: Intro Python workload lightened, practice problems added
 
 - Git: Lesson 01-04 now teaches only the Source Control buttons (stage, commit, sync). The typed commands moved to a new short lesson, 02-05 "Habit: git in the terminal". Lab 1 is submitted with the buttons.

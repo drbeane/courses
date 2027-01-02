@@ -1,0 +1,93 @@
+<style>
+.wx{margin:1.75rem 0 2rem;border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;background:var(--paper);font:400 0.95rem/1.45 var(--display);color:var(--ink)}
+.wx [hidden]{display:none!important}
+.wx .wx-head{padding:0.7rem 1rem;background:var(--wash);border-bottom:1px solid var(--rule);border-radius:0 5px 0 0}
+.wx .wx-head b{display:block;font-size:1rem}
+.wx .wx-head span{color:var(--muted);font-size:0.88rem}
+.wx .wx-body{padding:1rem;display:grid;gap:0.9rem}
+.wx .wx-fine{margin:0;padding-top:0.8rem;border-top:1px solid var(--rule);color:var(--muted);font-size:0.84rem}
+.wx .wx-out{margin:0;padding:0.7rem 0.85rem;border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:6px;background:var(--wash)}
+.wx .wx-out b{display:block;font-size:1.05rem;margin-bottom:0.15rem}
+.wx .mm-grid{display:grid;grid-template-columns:4.3rem minmax(0,1fr) minmax(0,1fr);gap:0.4rem}
+.wx .mm-col{padding:0 0.2rem 0.1rem}
+.wx .mm-col b{display:block}
+.wx .mm-col span{color:var(--muted);font-size:0.84rem}
+.wx .mm-band{align-self:center;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.wx .mm-cell{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:center;gap:0.35rem;min-height:3.6rem;padding:0.4rem;border-radius:6px;background:var(--wash)}
+.wx .mm-none{grid-column:1/-1;margin:auto;color:var(--muted);font-size:0.86rem}
+.wx button.mm-card{min-width:0;padding:0.35rem 0.4rem;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);font:400 0.78rem/1.3 var(--display);text-align:left;cursor:pointer}
+.wx button.mm-card:hover{border-color:var(--c)}
+.wx button.mm-card:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.wx button.mm-card[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
+.wx .mm-card b{display:block;font-size:0.82rem;line-height:1.2}
+.wx .mm-card span{display:block;color:var(--muted);font-variant-numeric:tabular-nums}
+.wx .mm-card .mm-run{color:var(--c);font-weight:600}
+@media (max-width:620px){.wx .mm-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wx .mm-corner{display:none}.wx .mm-band{grid-column:1/-1;margin-top:0.3rem}.wx .mm-cell{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wx" data-widget="model-map">
+  <div class="wx-head"><b>A Map of AI Models</b><span>Selected models by capability score, price, and whether you can download them. Select one for details.</span></div>
+  <div class="wx-body">
+    <div class="mm-grid"></div>
+    <p class="wx-out mm-out" aria-live="polite"></p>
+    <p class="wx-fine">Scores are from Epoch AI, <a href="https://epoch.ai/eci">Epoch Capabilities Index</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), rounded, as of January 2, 2027. Prices are in US dollars per million tokens, input / output, from <a href="https://github.com/sst/models.dev">models.dev</a> on the same date.</p>
+  </div>
+</div>
+<script>
+(() => {
+  const root = document.currentScript.previousElementSibling;
+  // To update: change the scores and ranges (Epoch's eci, eci_ci_low, eci_ci_high), the prices, and
+  // the date in the source line above. A model with `run` is open-weight: home, work, or server.
+  // `host: 1` marks a price charged by other companies (OpenRouter), not by the model's maker.
+  const MODELS = [
+    { name: 'Claude Opus 5.6', by: 'Anthropic', s: 176.46, lo: 171.72, hi: 181.76, in: 4, out: 20 },
+    { name: 'GPT-6.3 Astra', by: 'OpenAI', s: 174.5, lo: 170.65, hi: 178.84, in: 8, out: 40 },
+    { name: 'Claude Fable 5.2', by: 'Anthropic', s: 172.61, lo: 169.23, hi: 176.51, in: 8, out: 40 },
+    { name: 'Gemini 4 Neon', by: 'Google', s: 171.15, lo: 167.94, hi: 174.73, in: 3, out: 15 },
+    { name: 'Claude Sonnet 5.6', by: 'Anthropic', s: 169.65, lo: 166.25, hi: 173.52, in: 2, out: 10 },
+    { name: 'GPT-6.2 Sol', by: 'OpenAI', s: 169.64, lo: 166.48, hi: 173.18, in: 2, out: 10 },
+    { name: 'GPT-6.1 Terra', by: 'OpenAI', s: 167.61, lo: 164.76, hi: 170.85, in: 1, out: 5 },
+    { name: 'Gemini Helium', by: 'Google', s: 167, lo: 163.98, hi: 170.43, in: 1.5, out: 7.5 },
+    { name: 'Muse Wonder', by: 'Meta', s: 161.68, lo: 159.4, hi: 164.28, in: 4, out: 20 },
+    { name: 'Claude Haiku 5.5', by: 'Anthropic', s: 160.03, lo: 157.92, hi: 162.4, in: 0.1, out: 0.5 },
+    { name: 'Muse Ember 1.1', by: 'Meta', s: 159.89, lo: 157.52, hi: 162.58, in: 0.07, out: 0.35 },
+    { name: 'Qwen4 Max', by: 'Alibaba', s: 159.61, lo: 157.44, hi: 162.01, in: 1.41, out: 4.24 },
+    { name: 'GPT-6 Luna', by: 'OpenAI', s: 156.89, lo: 155.02, hi: 158.98, in: 0.1, out: 0.5 },
+    { name: 'Grok 4.7', by: 'SpaceX', s: 156.37, lo: 154.45, hi: 158.48, in: 2, out: 6 },
+    { name: 'Kimi K3.1 Pro', by: 'Moonshot AI', s: 161.21, lo: 159.02, hi: 163.71, in: 2, out: 10, run: 'server' },
+    { name: 'DeepSeek V4.1 Flash', by: 'DeepSeek', s: 160.33, lo: 157.49, hi: 163.56, in: 0.15, out: 0.6, run: 'server' },
+    { name: 'Mistral 5 Flash', by: 'Mistral', s: 160.05, lo: 157.7, hi: 162.75, in: 0.21, out: 0.6, run: 'server' },
+    { name: 'GLM-5.4', by: 'Z.ai', s: 157.48, lo: 155.31, hi: 159.84, in: 1.4, out: 4.4, run: 'server' },
+    { name: 'Mistral 5 Nano', by: 'Mistral', s: 156.97, lo: 154.75, hi: 159.42, in: 0.11, out: 0.3, run: 'work' },
+    { name: 'Muse Glimmer 1.5', by: 'Meta', s: 156.39, lo: 154.21, hi: 158.76, in: 0.3, out: 1.2, run: 'home', host: 1 },
+    { name: 'Qwen4 35B', by: 'Alibaba', s: 150.69, lo: 148.6, hi: 152.84, in: 0.06, out: 0.36, run: 'home' },
+    { name: 'Gemma 4 31B', by: 'Google', s: 145.9, lo: 144.1, hi: 147.73, in: 0.08, out: 0.14, run: 'home', host: 1 },
+    { name: 'gpt-oss-120b', by: 'OpenAI', s: 139.6, lo: 137.79, hi: 141.35, in: 0.09, out: 0.36, run: 'work', host: 1 },
+  ];
+  const RUN = {
+    home: ['Home PC', 'A compressed copy can run on a home computer with a powerful graphics card or plenty of memory.'],
+    work: ['Workstation', 'A compressed copy needs a workstation, a more powerful desktop computer with well over 48 GB of memory for the model.'],
+    server: ['Server', 'It needs a server with several specialized processors, so most people use it through a company that hosts it.'],
+  };
+  const BANDS = [['170+', 170, 999], ['165–169', 165, 169], ['160–164', 160, 164], ['155–159', 155, 159], ['Under 155', 0, 154]];
+  const usd = (n) => `$${n % 1 ? n.toFixed(2) : n}`;
+  const price = (m) => `${usd(m.in)} / ${usd(m.out)}`;
+  const card = (m) => `<button type="button" class="mm-card" aria-pressed="false" data-i="${MODELS.indexOf(m)}"><b>${m.name}</b><span>Score ${Math.round(m.s)}</span><span>${price(m)}</span>${m.run ? `<span class="mm-run">${RUN[m.run][0]}</span>` : ''}</button>`;
+  const cell = (list) => `<div class="mm-cell">${list.map(card).join('') || '<span class="mm-none">None on this map</span>'}</div>`;
+  root.querySelector('.mm-grid').innerHTML =
+    '<div class="mm-corner"></div><div class="mm-col"><b>Closed weights</b><span>Used through a product or an API</span></div><div class="mm-col"><b>Open weights</b><span>Can be downloaded; the label says what runs it</span></div>' +
+    BANDS.map(([label, lo, hi]) => {
+      const inBand = MODELS.filter((m) => Math.round(m.s) >= lo && Math.round(m.s) <= hi);
+      return `<div class="mm-band">${label}</div>${cell(inBand.filter((m) => !m.run))}${cell(inBand.filter((m) => m.run))}`;
+    }).join('');
+  const cards = [...root.querySelectorAll('.mm-card')];
+  const show = (i) => {
+    const m = MODELS[i];
+    cards.forEach((c) => c.setAttribute('aria-pressed', c.dataset.i === String(i) ? 'true' : 'false'));
+    root.querySelector('.wx-out').innerHTML = `<b>${m.name} (${m.by})</b>Its score is ${Math.round(m.s)}, and Epoch AI's estimated range is ${Math.round(m.lo)} to ${Math.round(m.hi)}. ` +
+      `Reading a million tokens costs ${usd(m.in)}, and writing a million costs ${usd(m.out)}${m.host ? ', as charged by companies that host the model' : ''}. ` +
+      (m.run ? RUN[m.run][1] : 'The weights are not released, so you use it through a product or an API.');
+  };
+  cards.forEach((c) => { c.onclick = () => show(+c.dataset.i); });
+  show(0);
+})();
+</script>
