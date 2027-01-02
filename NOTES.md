@@ -4,6 +4,14 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Intro Python, trial of Run buttons in Lesson 01-03
+
+- Eight examples in "Input and output" now sit in a console-style box with a Run button. Four show saved output. The four that call `input()` run real Python in the browser (Pyodide 314.0.8 from jsDelivr, about 6 MB, downloaded at the first Run), so the reader can type answers.
+- Left as they were: two examples that depend on variables from an earlier one, the `age + 1` error that the text below it explains, and the "fix the bug" exercise.
+- The paragraph after the first `input()` example is reworded to tell the reader to select Run.
+- How to add one is in `README.md`. `tools/check-runs.mjs` checks the saved output against Python.
+- Engine: new `runs.mjs`, `run.js` and `run.css`, loaded only on pages that have a Run button. No other page changed in any course.
+
 ## 2027-01-02: Applied AI, outdated content corrected
 
 - The hands-on always-on agent is now Claude Duet instead of Meta Muse (Robbie's decision). Muse stays as the comparison and as the option for people on a free Claude account. Changed in the three always-on lessons, the field test, the midterm project, their decks, the glossary, resources, and the draft outline.

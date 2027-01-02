@@ -8,7 +8,7 @@ Programs become useful when they can take in information and report back. This l
 
 You have already used `print()` to show one value. It can show several at once, separated by commas, and it puts a space between them.
 
-```python
+```python run profile.py
 name = "Ada"
 age = 36
 print("Name:", name, "Age:", age)
@@ -22,7 +22,7 @@ Unlike `+`, the commas work with values of any type, so there is no need to conv
 
 Two optional settings change how `print()` behaves. `sep` sets what goes between the values, and `end` sets what goes after the last one. By default, `sep` is a space and `end` starts a new line.
 
-```python
+```python run separators.py
 print(2026, 12, 2, sep="-")
 print("Loading", end="...")
 print("done")
@@ -39,7 +39,7 @@ A `print()` with nothing in the parentheses prints an empty line, which is handy
 
 Building a sentence out of variables with commas or `+` gets clumsy quickly. An **f-string** is a cleaner way. Put the letter `f` just before the opening quote, then write the text with variables inside curly braces.
 
-```python
+```python run notebook.py
 item = "notebook"
 price = 3.5
 print(f"The {item} costs ${price}.")
@@ -75,7 +75,7 @@ The notebook costs $3.50.
 
 A comma in the specifier adds thousands separators, and you can combine the two.
 
-```python
+```python run population.py
 population = 8336817
 salary = 72500
 print(f"Population: {population:,}")
@@ -93,17 +93,17 @@ Formatting changes only how the value is displayed. The variable itself is not c
 
 The `input()` function shows a message, waits for the user to type something and press Enter, and gives back what they typed as a string.
 
-```python
+```python run greeting.py
 name = input("What is your name? ")
 print(f"Nice to meet you, {name}!")
 ```
 
-```text
+```text typed="Grace"
 What is your name? Grace
 Nice to meet you, Grace!
 ```
 
-In the output above, `Grace` is what the user typed. Notice the space at the end of the prompt `"What is your name? "`. Without it, the user's typing would start right against the question mark.
+Select **Run**, type a name after the question, and press Enter. What you type appears in a different color from the program's own output. Notice the space at the end of the prompt `"What is your name? "`. Without it, your typing would start right against the question mark.
 
 When you run a program that uses `input()` in the terminal, the program pauses at that line until you type a response. If a program seems to hang, check whether it is waiting for you.
 
@@ -127,12 +127,12 @@ TypeError: can only concatenate str (not "int") to str
 
 The last line of the error message says what went wrong. The variable `age` holds the string `"19"`, and Python will not add a number to a string. The fix is to convert the input with `int()` or `float()` as soon as you read it.
 
-```python
+```python run age.py
 age = int(input("How old are you? "))
 print(f"Next year you will be {age + 1}.")
 ```
 
-```text
+```text typed="19"
 How old are you? 19
 Next year you will be 20.
 ```
@@ -145,7 +145,7 @@ If the user types something that is not a number, such as `nineteen`, the conver
 
 Most small programs have the same three-part shape: get the input, do the calculation, show the output. Here is a complete program that converts a temperature.
 
-```python
+```python run temperature.py
 # temperature.py: convert a temperature from Fahrenheit to Celsius
 
 # Input
@@ -158,7 +158,7 @@ temp_celsius = (temp_fahrenheit - 32) * 5 / 9
 print(f"{temp_fahrenheit:.1f} F is {temp_celsius:.1f} C")
 ```
 
-```text
+```text typed="98.6"
 Temperature in Fahrenheit: 98.6
 98.6 F is 37.0 C
 ```
@@ -172,7 +172,7 @@ When you test a program like this, try a few inputs whose answers you already kn
 Write a program, `tip.py`, that asks for the cost of a meal and the tip percentage, then prints the tip and the total, each with two decimal places. Use the variable names `meal_cost`, `tip_percent`, `tip`, and `total`. Test it with a meal of $40.00 and a tip of 20 percent, which should give a tip of $8.00 and a total of $48.00.
 
 :::solution Show a sample solution
-```python
+```python run tip.py
 # tip.py: work out the tip and total for a meal
 
 meal_cost = float(input("Cost of the meal: $"))
@@ -185,7 +185,7 @@ print(f"Tip: ${tip:.2f}")
 print(f"Total: ${total:.2f}")
 ```
 
-```text
+```text typed="40|20"
 Cost of the meal: $40
 Tip percentage: 20
 Tip: $8.00

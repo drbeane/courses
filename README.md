@@ -27,6 +27,7 @@ Live site: https://drbeane.vercel.app/
   - `style.css` (optional): rules this course adds to the shared styles.
 - `tools/sync.mjs`: copies a course's drafts into its `content/`.
 - `tools/serve.mjs`: serves the built site locally.
+- `tools/check-runs.mjs`: runs every example that has a Run button and checks its saved output.
 
 ## Common tasks
 
@@ -49,9 +50,18 @@ Live site: https://drbeane.vercel.app/
 | `lessonNumbers` | Numbers lessons `NN-LL` and links those numbers, and "A1" style assessment numbers, in text. |
 | `math` | Turns `$...$` and `$$...$$` into typeset math. |
 | `sentenceCase` | Uses sentence case for built-in labels such as "On this page". |
+| `runFolder` | The folder shown in error messages from examples with a Run button. `{week}` is the lesson's week number. |
 | `demoHelper` | Loads `engine/demo.js` on demo pages. |
 | `chapters` | Used in place of `weeks` to organize a course in chapters. See below. |
 | `draftLayout` | How the drafts folder is laid out: `weeks` (the default), `chapters` or `modules`. |
+
+## Examples with a Run button
+
+In a lesson, start the code block with ```` ```python run total.py ```` and follow it with a ```` ```text ```` block holding its output. The page shows a console-style box, and the Run button reveals the saved output. After adding or changing one, run `node tools/check-runs.mjs`, which needs Python.
+
+If the code calls `input()`, the button runs real Python in the reader's browser, so the reader can type answers. The output block is then a sample run, used in print and if Python can't load. List its answers in order, as in ```` ```text typed="40|20" ````. The program runs again from the top after each answer, so don't use this for programs that use random numbers.
+
+`engine/runs.mjs` has the details.
 
 ## Courses in chapters
 

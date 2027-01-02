@@ -4,6 +4,7 @@
   "topicLabel": "Lesson",
   "lessonNumbers": true,
   "sentenceCase": true,
+  "runFolder": "/workspaces/cosc-python-week{week}/",
   "description": "A first course in programming, in Python. Over eight weeks you will learn to write programs that make decisions, repeat work, and organize data, and you will build the habits working programmers rely on: version control, reading errors, debugging, and testing.",
   "stagesNote": "Each week teaches a part of the Python language and one working habit. The habit lessons have titles that begin with \"Habit\", and every lab puts that week's habit to use. Each week also has a short set of practice problems that you can check yourself.",
   "text": {

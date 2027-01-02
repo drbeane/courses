@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 import katex from 'katex';
+import { replaceRuns, runHtml } from './runs.mjs';
 
 const root = path.join(import.meta.dirname, '..');
 const dist = path.join(root, 'dist');
@@ -67,6 +68,11 @@ ${scripts}</body>
 // A ```mermaid code block is drawn as a diagram in the reader's browser by engine/diagrams.js.
 // To show Mermaid source as code instead, mark the block ```text.
 const diagrams = (html) => html.replace(/<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g, '<pre class="mermaid">$1</pre>');
+// Runnable examples (engine/runs.mjs): the style and script, only for a page that has one. The class
+// tells the style that scripts work, so it can hide the output until the reader selects Run.
+const hasRuns = (html) => html.includes('<div class="run-bar">');
+const runHead = (html) => hasRuns(html) ? `\n<link rel="stylesheet" href="/assets/run.css">\n<script>document.documentElement.classList.add('can-run');</script>` : '';
+const runScript = (html) => hasRuns(html) ? '<script src="/assets/run.js" defer></script>\n' : '';
 const diagramScript = (html) => html.includes('<pre class="mermaid">') ? '<script type="module" src="/assets/diagrams.js"></script>\n' : '';
 
 function buildCourse(base) {
@@ -148,14 +154,14 @@ function buildCourse(base) {
   function page({ title, section, body, mainClass }) {
     return shell({
       title: title ? `${title} | ${course.title}` : course.title,
-      head: `${body.includes('class="katex') ? KATEX_CSS : ''}${COLORS}${STYLE}`,
+      head: `${body.includes('class="katex') ? KATEX_CSS : ''}${runHead(body)}${COLORS}${STYLE}`,
       brand: `<a class="brand" href="/">${esc(course.title)}</a>`,
       nav: NAV.map(([s, label]) => `<a href="/${s}/"${s === section ? ' aria-current="page"' : ''}>${label}</a>`).join(''),
       search: SEARCH,
       foot: `${[course.code, course.school, course.term].filter(Boolean).map(esc).join(', ')} <a class="all" href="@ROOT@">All courses</a>${appendix.length ? `<a class="all" href="/appendix/">Appendix</a>` : ''}`,
       body,
       mainClass,
-      scripts: `<script>addEventListener('beforeprint', () => document.querySelectorAll('details.callout, details.wfold').forEach((d) => { d.open = true; }));</script>\n${diagramScript(body)}`,
+      scripts: `<script>addEventListener('beforeprint', () => document.querySelectorAll('details.callout, details.wfold').forEach((d) => { d.open = true; }));</script>\n${diagramScript(body)}${runScript(body)}`,
     });
   }
 
@@ -254,6 +260,11 @@ ${frag}
   // math, widgets, and links for lesson and assessment numbers.
   function render(md, where) {
     const toc = [];
+    // Runnable examples are set aside while the rest is converted. Their files are shown as being in
+    // the course's "runFolder", where "{week}" is the lesson's week.
+    const runs = [];
+    const folder = (course.runFolder || '').replace('{week}', () => Number((where.match(/w(\d\d)-/) || [])[1]) || '');
+    md = replaceRuns(md, (run) => `<div data-run="${runs.push(runHtml(run, folder, (m) => console.warn(`${base} ${where}: ${m}`))) - 1}"></div>`);
     let html = mdToHtml(callouts(md), where);
     html = html.replace(/<h2>(.*?)<\/h2>/g, (_, t) => {
       const a = hasAssess && t.match(/^A(\d)\./);
@@ -265,6 +276,7 @@ ${frag}
     html = html.replace(/<a href="http/g, '<a rel="noopener" href="http');
     html = widgets(html);
     if (course.lessonNumbers) html = crossLinks(html);
+    html = html.replace(/<div data-run="(\d+)"><\/div>/g, (_, i) => runs[+i]);
     return { html, toc };
   }
 
@@ -600,6 +612,8 @@ ${terms.length ? `<div class="gfilter">
     .replace(/^>\s*\*\*Instructor note[\s\S]*?(?:\n\n|$)/gm, '')
     .replace(/^\{\{widget [^}]*\}\}$/gm, '')
     .replace(/```mermaid[\s\S]*?```/g, '')
+    .replace(/^(```python) run .*$/gm, '$1')
+    .replace(/^(```text) typed=.*$/gm, '$1')
     .replace(/^:::.*$/gm, '')
     .replace(/^\s*(?:[-*+]|\d+\.) +/gm, '')
     .replace(/^\|?[\s|:-]+\|?$/gm, '')

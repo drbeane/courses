@@ -1,0 +1,22 @@
+/* Runnable examples (engine/runs.mjs). Loaded only on pages that have one. */
+.prose .run { margin: 0 0 1.25rem; border: 1px solid #2b3245; border-radius: 8px; overflow: hidden; background: #1c2233; color: #e6e9f2; }
+.run-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.4rem 0.5rem 0.4rem 1.1rem; background: #2b3245; }
+.run-file { font: 400 0.85rem/1.4 ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; color: #c3cadb; overflow-wrap: anywhere; }
+.run-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-width: 5.2rem; min-height: 2rem; padding: 0.25rem 0.8rem; border: 1px solid transparent; border-radius: 5px; background: #7fe0a7; color: #10241a; font: 600 0.88rem/1.3 var(--display); cursor: pointer; }
+.run-btn::before { content: ""; border-left: 0.6em solid currentColor; border-top: 0.38em solid transparent; border-bottom: 0.38em solid transparent; }
+.run-btn:hover { background: #a3edc0; }
+.run-btn:focus-visible { outline-color: #fff; outline-offset: -4px; }
+.run.on .run-btn { background: transparent; border-color: #7f8aa5; color: #e6e9f2; }
+.run.on .run-btn::before { display: none; }
+.run.on .run-btn:hover { background: #3a435b; }
+.prose .run pre.run-code { margin: 0; border: 0; border-radius: 0; background: none; color: inherit; }
+.run-out { padding: 0.9rem 1.1rem; border-top: 1px solid #2b3245; background: #0d111b; color: #e6e9f2; font: 400 0.9rem/1.55 ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.run-cmd, .run-note { color: #98a3bb; }
+.run-out kbd { font: inherit; font-weight: 600; color: #ffd166; }
+.run-out form { display: inline; }
+/* At least 16px, or iPhones zoom the page when the box is tapped. */
+.run-out input { width: min(16rem, 100%); margin: 0; padding: 0 0.2rem; border: 0; border-bottom: 2px solid #ffd166; border-radius: 0; background: #1c2233; color: #ffd166; font: inherit; font-size: max(1em, 16px); font-weight: 600; }
+.run-out input:focus { outline: 2px solid #ffd166; outline-offset: 1px; }
+/* The output is hidden only once the page knows scripts work, and always prints. */
+@media screen { html.can-run .run:not(.on) .run-out { display: none; } html:not(.can-run) .run-btn { display: none; } }
+@media print { .run-btn { display: none; } .prose .run, .prose .run * { background: none; color: #000; border-color: #999; } }
