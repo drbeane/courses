@@ -5,7 +5,7 @@ paginate: true
 ---
 
 # K-fold cross-validation
-### Week 3 · Lesson 2
+### Week 3 · Lesson 3
 DSCI 408/508 Machine Learning
 
 ---
@@ -22,6 +22,7 @@ Train $K$ models, each validated on a different fold. The **CV score** is the av
 
 - Every observation is used for validation.
 - Less dependence on one lucky or unlucky split.
+- No separate validation set is needed, so more data is used for training.
 - The spread of the $K$ scores shows how uncertain the estimate is.
 - Cost: $K$ models instead of one.
 - Common choices: $K = 5$ or $10$. $K = n$ is **leave-one-out**.
@@ -37,6 +38,8 @@ Train $K$ models, each validated on a different fold. The **CV score** is the av
 ---
 
 ## Where it fits
+
+CV takes over the job of the validation set, not the test set.
 
 1. Set aside a test set, if the data allows.
 2. Compare models and settings by CV score.

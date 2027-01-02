@@ -4,6 +4,15 @@ Log of site edits. Add an entry whenever you change the site. The courses came f
 repos, `drbeane/cosc-300`, `drbeane/math-309` and `drbeane/cosc-443`, which were deleted after the
 merge on 15 November 2026. Their history was not carried over, so this log starts at the merge.
 
+## 2027-01-02: Machine Learning Weeks 2 and 3 revised, new Lab 1
+
+- New lesson and deck 03-02, Validation sets, with a new figure `ml-train-val-test.png`. K-fold cross-validation moves to 03-03 (`w03-t3`) and the code lesson to 03-04 (`w03-t4`), now titled "In code: validation sets and cross-validation". No redirects were added for the two moved addresses.
+- 02-02 and 02-03 compare a shallow and a deep tree. The scaling step and logistic regression were removed from 02-03.
+- 03-04 uses the credit card data throughout and holds out a test set. Its outputs were computed with scikit-learn 1.10.
+- Lab 1 moves from Week 2 to Week 3 (`w03-lab`) and is a new lab on the heart disease data. Its notebooks are not in this repo.
+- `course.json`, the Resources page, and the course outline are updated. No `engine/` changes.
+- On the review branch `ml-weeks-2-3` until Robbie approves it.
+
 ## 2026-12-28: Applied AI dataset for the Data-to-Deliverable lab
 
 - Added `content/files/workshop-attendance.csv`, 612 rows of synthetic data, with a description on the lab page. The Research Brief lab and Data Analysis lesson link to it. The answer key is not in this repo.

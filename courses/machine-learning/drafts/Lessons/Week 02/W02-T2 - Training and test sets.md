@@ -31,20 +31,22 @@ A few details make the split more reliable.
 
 ## Comparing training and test scores
 
-Looking at the training and test scores together tells us more than either one alone. The table below shows two models trained on the credit card data, one a logistic regression and one a decision tree with a maximum depth of 20.
+Looking at the training and test scores together tells us more than either one alone. The table below shows two decision trees trained on the credit card data. The first is limited to a maximum depth of 3, and the second is allowed a maximum depth of 20.
 
 | Model | Training accuracy | Test accuracy |
 |---|---|---|
-| Logistic regression | 0.811 | 0.806 |
-| Decision tree, depth 20 | 0.949 | 0.768 |
+| Decision tree, depth 3 | 0.823 | 0.818 |
+| Decision tree, depth 20 | 0.949 | 0.767 |
 
-The decision tree looks far better on the training data, but it is worse on the test set. The large gap between its two scores is a sign of overfitting. The logistic regression's scores are close together, which suggests its training score is a fair guide to its performance on new data. Neither model beats the 78% baseline by much, which is itself useful to know.
+The deep tree looks far better on the training data, but it is worse on the test set, where it falls below the 78% baseline. The large gap between its two scores is a sign of overfitting. The shallow tree's scores are close together, which suggests that its training score is a fair guide to its performance on new data. It beats the baseline by about four percentage points, which is a modest gain and is itself useful to know.
 
 ## Using the test set to choose settings
 
 Many learning algorithms have settings that must be chosen before training, such as the maximum depth of a decision tree. These settings are called **hyperparameters**. A natural approach is to train one model for each candidate value, score each on the test set, and keep the best.
 
-This works, but it has a subtle flaw. Once the test set has been used to choose among models, it is no longer completely unseen. The winning model was picked partly because it happened to do well on those particular test observations, so its test score is now a little optimistic. With many candidates, the effect can be noticeable. Next week, we will introduce cross-validation, which lets us compare settings without spending the test set.
+This approach will usually find a reasonable value, but it has a subtle flaw. Once the test set has been used to choose among models, it is no longer completely unseen. The winning model was picked partly because it happened to do well on those particular test observations, so its test score is now somewhat optimistic. With many candidates or a small test set, the effect can be noticeable.
+
+For this week, we will accept that flaw so that we can see the whole workflow once. Next week, we will measure how large the effect is and look at two ways to avoid it. The first is to hold back a third part of the data, called a validation set, and the second is cross-validation.
 
 ## The final model
 

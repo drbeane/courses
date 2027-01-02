@@ -1,16 +1,16 @@
 # DSCI 408/508 Machine Learning: course outline
 
-Drafted 2026-11-30 from the 21 lesson notebooks and 11 completed lab notebooks in `Dropbox/Courses/DSCI 408/ML Notebooks`. This file is for the instructor and is not published.
+Drafted 2026-11-30 from the 21 lesson notebooks and 11 completed lab notebooks in `Dropbox/AI-Hub/work/courses/dsci-408-508/notebooks`. This file is for the instructor and is not published.
 
 ## Structure
 
-The course runs for 15 weeks, with 55 lessons and 8 labs. Most weeks have two or three lessons on how a method works, followed by one lesson titled "In code: ..." that carries it out in Python. This separates the theory from the code presentations, while keeping them in the same week.
+The course runs for 15 weeks, with 56 lessons and 8 labs. Most weeks have two or three lessons on how a method works, followed by one lesson titled "In code: ..." that carries it out in Python. This separates the theory from the code presentations, while keeping them in the same week.
 
 | Week | Topic | Lessons | Lab | Source notebooks |
 |---|---|---|---|---|
 | 1 | Introduction to machine learning | 4 | | Lesson 01 |
-| 2 | The supervised learning workflow | 3 | Lab 1 | Lessons 02, 03 |
-| 3 | Validating models | 3 | | Lessons 03, 06 |
+| 2 | The supervised learning workflow | 3 | | Lessons 02, 03 |
+| 3 | Validating models | 4 | Lab 1 | Lessons 03, 06 |
 | 4 | Linear regression | 4 | Lab 2 | Lesson 04 |
 | 5 | Logistic regression | 4 | | Lesson 05 |
 | 6 | Evaluating classifiers | 4 | Lab 3 | Lesson 07 |
@@ -39,7 +39,7 @@ Each lab page describes the lab's goal, data, and parts. The notebooks themselve
 
 | Lab | Week | Data | Change from the old lab |
 |---|---|---|---|
-| 1 | 2 | Diabetes | Adds a baseline and two reflection questions on test-set reuse |
+| 1 | 3 | Heart disease | Rewritten 2027-01-02 as an experiment: measures how optimistic a score is when the test set or a validation set chooses the depth. Notebooks written and tested. |
 | 2 | 4 | California housing, Diamonds | Replaces Boston Housing |
 | 3 | 6 | Heart disease | Fixes a 5:1 cost ratio for threshold choice; adds a recommendation |
 | 4 | 8 | Census income | Adds coefficient inspection and a leakage question |
@@ -47,6 +47,16 @@ Each lab page describes the lab's goal, data, and parts. The notebooks themselve
 | 6 | 12 | Forest cover | Adds LightGBM, an optional SVM part for 508 students, and timing |
 | 7 | 13 | Ames housing | Adds an Optuna-tuned LightGBM model |
 | 8 | 15 | Forest cover, Fashion-MNIST | Adds a dense baseline and a reflection |
+
+## Revision of 2027-01-02 (Weeks 2 and 3)
+
+Robbie asked for more theory, lessons decoupled from code, less repetitive labs, and a slower start on train/test, validation, and cross-validation. The plan for the whole term is in `AI-Hub/brain/projects/curriculum/drafts/dsci-408-508-spring-2027-plan-v1.md`. Weeks 1 to 3 were revised first.
+
+- **Week 1.** No change.
+- **Week 2.** The scaling step and logistic regression are gone from 02-03, which now compares a shallow tree with a deep one. 02-02 uses the same two trees. Scaling waits for Week 7.
+- **Week 3.** New lesson 03-02, Validation sets, explains why the best of several scores is optimistic and introduces the three-way split. K-fold cross-validation is now 03-03. The code lesson is 03-04 and uses the credit card data throughout: a three-way split, then cross-validation, with a test set held out.
+- **Lab 1.** Moved to Week 3 and rewritten.
+- Numbers in the changed lessons were computed with scikit-learn 1.10 on the course package's data.
 
 ## Still to do
 

@@ -25,7 +25,7 @@ The books, course, and documentation below are free to read online. They are lis
 
 | Resource | Type | Goes with |
 |---|---|---|
-| [Cross-validation: evaluating estimator performance](https://scikit-learn.org/stable/modules/cross_validation.html) | Documentation | [Lesson 2: K-fold cross-validation](/lessons/w03-t2/) |
+| [Cross-validation: evaluating estimator performance](https://scikit-learn.org/stable/modules/cross_validation.html) | Documentation | [Lesson 3: K-fold cross-validation](/lessons/w03-t3/) |
 
 ## Week 4: Linear regression
 

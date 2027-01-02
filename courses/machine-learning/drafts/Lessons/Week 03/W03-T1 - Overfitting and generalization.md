@@ -24,7 +24,7 @@ A good model captures the signal and ignores the noise. An underfit model fails 
 
 ## Training and validation scores
 
-We cannot see the signal directly, so we detect over- and underfitting by comparing scores. As a model is made more flexible, its training score almost always improves, because a more flexible model can match the training data more closely. Its score on held-out data, which we will call its **validation score**, usually behaves differently. It improves at first, then levels off, and then gets worse once the model starts fitting noise.
+We cannot see the signal directly, so we detect over- and underfitting by comparing scores. As a model is made more flexible, its training score almost always improves, because a more flexible model can match the training data more closely. Its score on data held back from training, which we will call its **validation score**, usually behaves differently. It improves at first, then levels off, and then gets worse once the model starts fitting noise.
 
 The pattern looks roughly like the table below, which is typical of how the scores move.
 
@@ -47,9 +47,12 @@ Several factors make overfitting more or less likely. They are listed below in n
 
 Much of this course is about tools for controlling overfitting: choosing hyperparameters with validation scores (Weeks 3 and 10), averaging many models (Week 11), and penalizing complexity (Week 13).
 
-## The need for a better estimate
+## Two problems with a single test set
 
-Last week, we estimated performance with a single test set. That estimate depends on which observations happened to land in the test set. With a different random split, the score might be noticeably higher or lower, especially for small datasets. And as we saw, using the test set to choose hyperparameters makes it less trustworthy. The next lesson introduces cross-validation, which addresses both problems.
+Last week, we used one test set for everything. That leaves two problems, and the rest of this week takes them one at a time.
+
+- **The test set was doing two jobs.** We used it to choose a tree depth, and then we reported the winning test score as our estimate of performance. As we noted, choosing with the test set makes that estimate optimistic. The next lesson explains why, and separates the two jobs by adding a validation set.
+- **One split depends on luck.** A score from a single split depends on which observations happened to land in the held-back set. With a different random split, the score might be noticeably higher or lower, especially for small datasets. The lesson after next introduces cross-validation, which averages over several splits.
 
 ## Key terms
 

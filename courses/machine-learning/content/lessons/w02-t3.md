@@ -20,8 +20,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-from sklearn.linear_model import LogisticRegression
 from sklearn.tree import DecisionTreeClassifier, export_text
 ```
 
@@ -117,30 +115,25 @@ print(X_train.shape, X_test.shape)
 
 ## Compare two models
 
-Logistic regression works best when features are on similar scales, so we first standardize them. Notice that the scaler is fit on the training set only and then applied to both sets. Week 7 explains why.
+We now train two decision trees on the training set, one with a maximum depth of 3 and one with a maximum depth of 20, and score each of them on both sets.
 
 ```python
-scaler = StandardScaler()
-scaler.fit(X_train)
-X_train_sc = scaler.transform(X_train)
-X_test_sc = scaler.transform(X_test)
+shallow = DecisionTreeClassifier(max_depth=3, random_state=1)
+shallow.fit(X_train, y_train)
 
-lr_model = LogisticRegression()
-lr_model.fit(X_train_sc, y_train)
+deep = DecisionTreeClassifier(max_depth=20, random_state=1)
+deep.fit(X_train, y_train)
 
-dt_model = DecisionTreeClassifier(max_depth=20, random_state=1)
-dt_model.fit(X_train, y_train)
-
-print(f'LR train: {lr_model.score(X_train_sc, y_train):.4f}  test: {lr_model.score(X_test_sc, y_test):.4f}')
-print(f'DT train: {dt_model.score(X_train, y_train):.4f}  test: {dt_model.score(X_test, y_test):.4f}')
+print(f'Depth  3  train: {shallow.score(X_train, y_train):.4f}  test: {shallow.score(X_test, y_test):.4f}')
+print(f'Depth 20  train: {deep.score(X_train, y_train):.4f}  test: {deep.score(X_test, y_test):.4f}')
 ```
 
 ```text
-LR train: 0.8111  test: 0.8058
-DT train: 0.9494  test: 0.7675
+Depth  3  train: 0.8231  test: 0.8183
+Depth 20  train: 0.9493  test: 0.7668
 ```
 
-The deep tree overfits badly. Its test accuracy is below the 77.9% baseline.
+The shallow tree's two scores are close together. The deep tree overfits badly: it is far ahead on the training set, but its test accuracy is below the 77.9% baseline.
 
 ## Choose a tree depth
 
@@ -165,7 +158,7 @@ print(f'Best depth: {depths[best]}, accuracy: {scores[best]:.4f}')
 Best depth: 5, accuracy: 0.8198
 ```
 
-Accuracy rises at first and then falls as deeper trees begin to overfit. Remember the caution from the previous lesson: because we chose the depth using the test set, the 0.8198 is a slightly optimistic estimate.
+Accuracy rises at first and then falls as deeper trees begin to overfit. Remember the caution from the previous lesson: because we chose the depth using the test set, the 0.8198 is a somewhat optimistic estimate. Next week's code lesson repeats this search without using the test set to choose.
 
 ## Train the final model and apply it
 

@@ -2,7 +2,7 @@
 
 **DSCI 408/508 Machine Learning** · Foundations
 
-Cross-validation estimates how well a model will perform on new data by training and scoring it several times, each time holding back a different part of the data. This lesson explains how it works and how it fits into the workflow.
+The previous lesson ended with two weaknesses of a single validation set: it takes data away from training, and the choice it leads to depends on the luck of one split. Cross-validation reduces both. It estimates how well a model will perform on new data by training and scoring it several times, each time holding back a different part of the data. This lesson explains how it works and how it fits into the workflow.
 
 ## How K-fold cross-validation works
 
@@ -20,9 +20,10 @@ Common choices for $K$ are 5 and 10. When $K$ equals the number of observations,
 
 ## Why it helps
 
-Cross-validation improves on a single train/test split in two ways.
+Cross-validation improves on a single validation set in three ways.
 
 - **Every observation is used for validation.** The CV score averages over the whole dataset, so it depends much less on the luck of one particular split.
+- **More data is used for training.** With $K = 5$, each model is trained on 80% of the data that is not in the test set, and no separate validation set has to be carved out of it.
 - **We also see the spread of scores.** If the $K$ scores vary a great deal, our estimate is uncertain, and small differences between models should not be taken too seriously.
 
 The cost is computation. K-fold cross-validation trains $K$ models instead of one.
@@ -33,7 +34,7 @@ For classification, scikit-learn uses **stratified** folds by default. Each fold
 
 ## Where cross-validation fits in the workflow
 
-Cross-validation is used mainly to compare models and to choose hyperparameters. A common workflow is described below.
+Cross-validation is used mainly to compare models and to choose hyperparameters. In other words, it takes over the job of the validation set. It does not take over the job of the test set. A common workflow is described below.
 
 1. Split off a test set, if the dataset is large enough to spare one, and set it aside.
 2. Use cross-validation on the remaining data to compare learning algorithms and hyperparameter values.
@@ -41,9 +42,9 @@ Cross-validation is used mainly to compare models and to choose hyperparameters.
 4. If you kept a test set, score the chosen model on it once. This gives an unbiased final estimate, because the test set played no part in any choice.
 5. Retrain the chosen model on all of the labeled data for use on new observations.
 
-With smaller datasets, it is common to skip the separate test set and report the best CV score as the estimate of performance. That estimate is slightly optimistic for the same reason a reused test set is: the winning model was chosen partly because it did well on these folds. The effect is usually small when only a few models are compared.
+With smaller datasets, it is common to skip the separate test set and report the best CV score as the estimate of performance. That estimate is somewhat optimistic because of the selection bias described in the previous lesson: the winning model was chosen partly because it did well on these folds. The effect is usually small when only a few models are compared, and it is smaller than with a single validation set, because a CV score is an average over all of the data and so is less noisy.
 
-> **Instructor note**: The old lessons alternated between "CV on all data" and train/test split. This lesson recommends a held-out test set when data allows, and the code lessons mostly use CV on all labeled data for brevity. Adjust if you prefer one convention throughout.
+> **Instructor note**: The old lessons alternated between "CV on all data" and train/test split. This lesson recommends a held-out test set when data allows. The Week 3 code lesson now follows that convention. Code lessons from Week 4 on still use CV on all labeled data for brevity. Adjust if you prefer one convention throughout.
 
 ## Out-of-sample predictions
 

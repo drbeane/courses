@@ -31,8 +31,8 @@ DSCI 408/508 Machine Learning
 
 | Model | Training accuracy | Test accuracy |
 |---|---|---|
-| Logistic regression | 0.811 | 0.806 |
-| Decision tree, depth 20 | 0.949 | 0.768 |
+| Decision tree, depth 3 | 0.823 | 0.818 |
+| Decision tree, depth 20 | 0.949 | 0.767 |
 
 A big gap between training and test scores signals overfitting. Baseline: 0.779.
 
@@ -43,7 +43,7 @@ A big gap between training and test scores signals overfitting. Baseline: 0.779.
 - **Hyperparameters**, such as a tree's maximum depth, are chosen before training.
 - Picking the depth with the best test score works, but...
 - ...once the test set has helped choose, its score is slightly **optimistic**.
-- Next week: cross-validation.
+- Next week: validation sets and cross-validation.
 
 ---
 

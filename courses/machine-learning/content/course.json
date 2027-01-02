@@ -28,12 +28,12 @@
       "topics": ["What is machine learning?", "Types of machine learning", "Regression and classification", "In code: tools for machine learning"]
     },
     {
-      "n": 2, "stage": 1, "topic": "The supervised learning workflow", "assignment": "Lab 1",
+      "n": 2, "stage": 1, "topic": "The supervised learning workflow",
       "topics": ["Features, labels, and models", "Training and test sets", "In code: a first model with scikit-learn"]
     },
     {
-      "n": 3, "stage": 1, "topic": "Validating models",
-      "topics": ["Overfitting and generalization", "K-fold cross-validation", "In code: cross-validation"]
+      "n": 3, "stage": 1, "topic": "Validating models", "assignment": "Lab 1",
+      "topics": ["Overfitting and generalization", "Validation sets", "K-fold cross-validation", "In code: validation sets and cross-validation"]
     },
     {
       "n": 4, "stage": 2, "topic": "Linear regression", "assignment": "Lab 2",

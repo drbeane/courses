@@ -64,6 +64,14 @@ ax.text(40, 0, 'Training set (80%)', ha='center', va='center', fontsize=12)
 ax.text(90, 0, 'Test set (20%)', ha='center', va='center', fontsize=12)
 ax.axis('off'); save('ml-train-test.png')
 
+# Week 3: train/validation/test split
+fig, ax = plt.subplots(figsize=[9, 1.4])
+ax.barh(0, 60, color=C1, edgecolor='k'); ax.barh(0, 20, left=60, color='#f2cf7a', edgecolor='k'); ax.barh(0, 20, left=80, color=C0, edgecolor='k')
+ax.text(30, 0, 'Training set (60%)', ha='center', va='center', fontsize=12)
+ax.text(70, 0, 'Validation set (20%)', ha='center', va='center', fontsize=11)
+ax.text(90, 0, 'Test set (20%)', ha='center', va='center', fontsize=12)
+ax.axis('off'); save('ml-train-val-test.png')
+
 fig, ax = plt.subplots(figsize=[9, 3.4])
 for i in range(5):
     for j in range(5):
